@@ -1,0 +1,59 @@
+{
+  "resumeId": "bench-t1-aiops-1p",
+  "version": 2,
+  "targetPages": 1,
+  "source": "proposal",
+  "proposalId": "proposal_aiops_1p_v2",
+  "baseVersion": 2,
+  "current": {
+    "pages": 1,
+    "style": {
+      "fontSize": 10.5,
+      "lineHeight": 1.35,
+      "sectionGap": 10,
+      "pageMargin": 30
+    },
+    "usedHeight": 796,
+    "availableHeight": 808.87,
+    "layoutUnsafe": false
+  },
+  "onePage": {
+    "fits": true,
+    "recommendedStyle": {
+      "fontSize": 10.5,
+      "lineHeight": 1.35,
+      "sectionGap": 10,
+      "pageMargin": 30
+    },
+    "attempts": [
+      {
+        "style": {
+          "fontSize": 10.5,
+          "lineHeight": 1.35,
+          "sectionGap": 10,
+          "pageMargin": 30
+        },
+        "pages": 1,
+        "usedHeight": 796,
+        "availableHeight": 808.87,
+        "layoutUnsafe": false
+      }
+    ],
+    "estimatedOverflowPx": 0,
+    "suggestedReductionLines": 0,
+    "constraintsAtMinimum": [],
+    "readabilityFloor": {
+      "fontSize": 10,
+      "lineHeight": 1.35,
+      "sectionGap": 10,
+      "pageMargin": 30
+    }
+  },
+  "sectionUsage": {
+    "basic": 0.128,
+    "education": 0.114,
+    "experience": 0.486,
+    "projects": 0.196,
+    "skills": 0.076
+  }
+}

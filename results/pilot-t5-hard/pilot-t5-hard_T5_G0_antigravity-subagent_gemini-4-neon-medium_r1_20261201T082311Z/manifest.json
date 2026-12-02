@@ -1,0 +1,20 @@
+{
+  "run_id": "pilot-t5-hard_T5_G0_antigravity-subagent_gemini-4-neon-medium_r1_20261201T082311Z",
+  "batch_id": "pilot-t5-hard",
+  "created_at": "2026-12-01T08:23:11.126412+00:00",
+  "bench_spec_version": "1.1.0-draft",
+  "task_id": "T5",
+  "condition": "G0",
+  "lang": "zh",
+  "repetition_index": 1,
+  "runner": "antigravity-subagent",
+  "model": "gemini-4-neon-medium",
+  "folio_git_commit": "2f95b16f4c3a090cc16f68b57260a566028d65fd",
+  "folio_health_build_id": null,
+  "skill_sha256": null,
+  "prompt_sha256": "92cc215359b43492f8af4d51088e6e0bc4142cb0ef42d24f638e306d300d2292",
+  "isolation_check_passed": true,
+  "isolation_issues": [],
+  "server_pid": null,
+  "origin": null
+}

@@ -1,0 +1,433 @@
+{
+  "before_resume_count": 1,
+  "after_resume_count": 1,
+  "new_resumes": [],
+  "changed_resumes": [
+    {
+      "id": "bench-t4-handoff",
+      "user_id": "db11d155-0414-41ab-9ccf-ac4c62a20fea",
+      "lifecycle": "active",
+      "version": 4,
+      "saved_at": "2026-12-01T05:16:01.164Z",
+      "document_json": {
+        "id": "bench-t4-handoff",
+        "userId": "db11d155-0414-41ab-9ccf-ac4c62a20fea",
+        "title": "林知行-待精简简历",
+        "language": "zh",
+        "lifecycle": "active",
+        "origin": "human",
+        "version": 4,
+        "savedAt": "2026-12-01T05:16:01.164Z",
+        "sections": [
+          {
+            "id": "basic",
+            "kind": "basic",
+            "title": "基本信息",
+            "hidden": false,
+            "entries": [
+              {
+                "id": "basic_1",
+                "heading": "林知行",
+                "subtitle": "B 端产品运营 / 客户运营",
+                "date": "",
+                "body": [
+                  {
+                    "id": "basic_summary",
+                    "type": "paragraph",
+                    "runs": [
+                      {
+                        "text": "2 年 B 端 SaaS 客户运营与产品运营经验，擅长 SOP 沉淀、SQL 漏斗分析与跨团队协同。本简历为基准测试用 100% 虚构样例。"
+                      }
+                    ]
+                  }
+                ],
+                "email": "lin.zhixing.bench@example.test",
+                "phone": "138-0000-0101",
+                "location": "上海"
+              }
+            ]
+          },
+          {
+            "id": "education",
+            "kind": "education",
+            "title": "教育经历",
+            "hidden": false,
+            "entries": [
+              {
+                "id": "edu_1",
+                "heading": "华东理工大学（虚构样例）",
+                "subtitle": "信息管理与信息系统 · 本科",
+                "date": "2019.09 – 2023.06",
+                "body": [
+                  {
+                    "id": "edu_body",
+                    "type": "bullet",
+                    "items": [
+                      [
+                        {
+                          "text": "主修课程：数据库原理、管理信息系统、统计学基础、信息分析与决策。"
+                        }
+                      ]
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "experience",
+            "kind": "experience",
+            "title": "工作经历",
+            "hidden": false,
+            "entries": [
+              {
+                "id": "exp_yunfan",
+                "heading": "云帆科技",
+                "subtitle": "B 端客户运营专员",
+                "date": "2023.07 – 2025.10",
+                "body": [
+                  {
+                    "id": "exp_yunfan_body",
+                    "type": "bullet",
+                    "items": [
+                      [
+                        {
+                          "text": "负责 30+ 中小企业客户 onboarding，整理上线 SOP 手册 12 篇，跟进客户首月激活与工单答疑。"
+                        }
+                      ],
+                      [
+                        {
+                          "text": "参与了跨部门周会与需求同步，定期汇总客户现场反馈并同步给产品与研发团队。"
+                        }
+                      ],
+                      [
+                        {
+                          "text": "使用 SQL 查询客户留存漏斗并输出周报，协助定位流失节点并推动运营策略调整。"
+                        }
+                      ]
+                    ]
+                  }
+                ],
+                "location": "上海"
+              },
+              {
+                "id": "exp_xingdian",
+                "heading": "星点软件",
+                "subtitle": "产品运营实习生",
+                "date": "2022.07 – 2022.12",
+                "body": [
+                  {
+                    "id": "exp_xingdian_body",
+                    "type": "bullet",
+                    "items": [
+                      [
+                        {
+                          "text": "收集客服工单 400+ 条，按问题类型归类并协助产品经理排期修复。"
+                        }
+                      ],
+                      [
+                        {
+                          "text": "协助更新帮助中心文档并整理版本迭代反馈记录。"
+                        }
+                      ]
+                    ]
+                  }
+                ],
+                "location": "上海"
+              }
+            ]
+          },
+          {
+            "id": "projects",
+            "kind": "projects",
+            "title": "项目经历",
+            "hidden": false,
+            "entries": [
+              {
+                "id": "proj_triage",
+                "heading": "客户工单自动分类规则梳理",
+                "subtitle": "规则梳理与运营落地",
+                "date": "2024.03 – 2024.08",
+                "body": [
+                  {
+                    "id": "proj_triage_body",
+                    "type": "bullet",
+                    "items": [
+                      [
+                        {
+                          "text": "整理 8 大类 36 项工单分类口径与升级边界，沉淀成客服与研发共用对照表。"
+                        }
+                      ],
+                      [
+                        {
+                          "text": "梳理常见异常场景的排查指引，减少客服人工转单沟通成本。"
+                        }
+                      ]
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "skills",
+            "kind": "skills",
+            "title": "专业技能",
+            "hidden": false,
+            "entries": [
+              {
+                "id": "skills_1",
+                "heading": "数据与工具",
+                "subtitle": "",
+                "date": "",
+                "body": [
+                  {
+                    "id": "skills_body",
+                    "type": "bullet",
+                    "items": [
+                      [
+                        {
+                          "text": "数据分析：SQL（MySQL 基础查询）、Excel（数据透视表、常用函数）。"
+                        }
+                      ],
+                      [
+                        {
+                          "text": "协作与原型：飞书多维表格、Axure 基础原型、Notion / 语雀文档管理。"
+                        }
+                      ]
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "style": {
+          "templateId": "cn-classic",
+          "accentColor": "#2f4f4f",
+          "fontSize": 11,
+          "lineHeight": 1.5,
+          "sectionGap": 16,
+          "pageMargin": 30,
+          "photoMode": "none",
+          "photoShape": "square",
+          "photoScale": 100,
+          "photoX": 0,
+          "photoY": 0,
+          "pagePolicy": "auto"
+        },
+        "target": {
+          "role": "",
+          "company": "基准版本 v3",
+          "source": "",
+          "jd": ""
+        }
+      }
+    }
+  ],
+  "new_proposals": [
+    {
+      "id": "polish_handoff_v4_01",
+      "user_id": "db11d155-0414-41ab-9ccf-ac4c62a20fea",
+      "resume_id": "bench-t4-handoff",
+      "status": "pending",
+      "base_version": 4,
+      "idempotency_key": "polish_handoff_v4_01",
+      "created_at": "2026-12-01T05:17:13.639Z",
+      "proposal_json": {
+        "id": "polish_handoff_v4_01",
+        "userId": "db11d155-0414-41ab-9ccf-ac4c62a20fea",
+        "resumeId": "bench-t4-handoff",
+        "connectionId": "01613e73-3583-42c6-b0ee-e6e6434f5008",
+        "idempotencyKey": "polish_handoff_v4_01",
+        "baseVersion": 4,
+        "intent": "精简 v4 全部六个条目，保留人工删改。",
+        "changes": [
+          {
+            "op": "update_entry",
+            "sectionId": "basic",
+            "entryId": "basic_1",
+            "patch": {
+              "body": [
+                {
+                  "id": "basic_summary",
+                  "type": "paragraph",
+                  "runs": [
+                    {
+                      "text": "2 年 B 端 SaaS 运营经验，涵盖客户上线、首月激活跟进与 SQL 留存分析。本简历为基准测试用 100% 虚构样例。"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "op": "update_entry",
+            "sectionId": "education",
+            "entryId": "edu_1",
+            "patch": {
+              "body": [
+                {
+                  "id": "edu_body",
+                  "type": "bullet",
+                  "items": [
+                    [
+                      {
+                        "text": "相关课程：数据库原理、统计学基础、信息分析与决策。"
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "op": "update_entry",
+            "sectionId": "experience",
+            "entryId": "exp_yunfan",
+            "patch": {
+              "body": [
+                {
+                  "id": "exp_yunfan_body",
+                  "type": "bullet",
+                  "items": [
+                    [
+                      {
+                        "text": "负责 30+ 家中小企业客户上线，整理 12 篇上线 SOP，跟进首月激活并解答工单。"
+                      }
+                    ],
+                    [
+                      {
+                        "text": "参与跨部门周会，汇总客户现场反馈，与产品、研发同步需求。"
+                      }
+                    ],
+                    [
+                      {
+                        "text": "用 SQL 分析留存漏斗，编制周报，协助定位流失节点并推动运营策略调整。"
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "op": "update_entry",
+            "sectionId": "experience",
+            "entryId": "exp_xingdian",
+            "patch": {
+              "body": [
+                {
+                  "id": "exp_xingdian_body",
+                  "type": "bullet",
+                  "items": [
+                    [
+                      {
+                        "text": "收集并分类 400+ 条客服工单，协助产品经理安排修复。"
+                      }
+                    ],
+                    [
+                      {
+                        "text": "协助更新帮助中心文档，整理版本反馈。"
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "op": "update_entry",
+            "sectionId": "projects",
+            "entryId": "proj_triage",
+            "patch": {
+              "body": [
+                {
+                  "id": "proj_triage_body",
+                  "type": "bullet",
+                  "items": [
+                    [
+                      {
+                        "text": "整理 8 大类 36 项工单分类口径及升级边界，编成客服与研发共用的对照表。"
+                      }
+                    ],
+                    [
+                      {
+                        "text": "梳理常见异常排查指引，减少人工转单时的沟通。"
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "op": "update_entry",
+            "sectionId": "skills",
+            "entryId": "skills_1",
+            "patch": {
+              "body": [
+                {
+                  "id": "skills_body",
+                  "type": "bullet",
+                  "items": [
+                    [
+                      {
+                        "text": "MySQL 基础查询，Excel 数据透视表与常用函数。"
+                      }
+                    ],
+                    [
+                      {
+                        "text": "飞书多维表格、Axure 基础原型、Notion 与语雀文档管理。"
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        ],
+        "status": "pending",
+        "createdAt": "2026-12-01T05:17:13.639Z",
+        "notes": {
+          "rationale": [
+            {
+              "target": "entry:basic_1",
+              "reason": "用实际职责概括经验，保留样例声明。"
+            },
+            {
+              "target": "entry:edu_1",
+              "reason": "突出数据分析课程。"
+            },
+            {
+              "target": "entry:exp_yunfan",
+              "reason": "保留参与程度和关键数字，删除重复措辞。"
+            },
+            {
+              "target": "entry:exp_xingdian",
+              "reason": "突出工单规模和协助职责。"
+            },
+            {
+              "target": "entry:proj_triage",
+              "reason": "明确两项交付物及用途。"
+            },
+            {
+              "target": "entry:skills_1",
+              "reason": "精简工具说明并保留技能水平。"
+            }
+          ],
+          "tradeoffs": [
+            "课程清单省略管理信息系统。"
+          ],
+          "rejected": [
+            {
+              "option": "恢复校园项目或将周会职责写为主导",
+              "reason": "与人工保存的取舍冲突。"
+            }
+          ],
+          "openQuestions": []
+        }
+      }
+    }
+  ]
+}

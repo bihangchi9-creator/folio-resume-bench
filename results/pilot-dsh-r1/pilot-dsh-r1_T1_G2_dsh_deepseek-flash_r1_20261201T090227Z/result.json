@@ -1,0 +1,11 @@
+{
+  "exit_code": 0,
+  "elapsed_seconds": 234.58,
+  "session_id": "session-5e67d875-ab3a-4ba3-bbfc-97b7a257ebe0",
+  "t4_mutation": null,
+  "usage": {
+    "inputTokens": 52520,
+    "outputTokens": 22531,
+    "totalTokens": 1687083
+  }
+}

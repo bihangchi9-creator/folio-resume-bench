@@ -1,0 +1,20 @@
+{
+  "run_id": "pilot-gemini-r1_T2_G3_antigravity-subagent_gemini-flash-tier_r1_20261201T063508Z",
+  "batch_id": "pilot-gemini-r1",
+  "created_at": "2026-12-01T06:35:09.271341+00:00",
+  "bench_spec_version": "1.1.0-draft",
+  "task_id": "T2",
+  "condition": "G3",
+  "lang": "zh",
+  "repetition_index": 1,
+  "runner": "antigravity-subagent",
+  "model": "gemini-flash-tier",
+  "folio_git_commit": "2f95b16f4c3a090cc16f68b57260a566028d65fd",
+  "folio_health_build_id": "17fdca5df183e0a1",
+  "skill_sha256": "38f9ff75ef10242c6b58a4964c196bedc59c058626345a8f8415a551898f1190",
+  "prompt_sha256": "3540732cbf58c4800afaffb7598c043c105ccee9f410fdf8826d8a3cdfea1607",
+  "isolation_check_passed": true,
+  "isolation_issues": [],
+  "server_pid": 50892,
+  "origin": "http://127.0.0.1:51123"
+}

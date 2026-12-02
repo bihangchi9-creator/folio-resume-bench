@@ -1,0 +1,10 @@
+{
+  "exit_code": 0,
+  "elapsed_seconds": 115.02,
+  "session_id": "01a23007-86fe-7e30-b571-53a722a6f549",
+  "t4_mutation": {
+    "mode": "folio_api",
+    "previous_version": 3,
+    "new_version": 4
+  }
+}

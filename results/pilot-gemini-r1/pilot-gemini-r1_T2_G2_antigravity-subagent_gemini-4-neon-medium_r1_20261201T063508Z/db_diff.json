@@ -1,0 +1,351 @@
+{
+  "before_resume_count": 1,
+  "after_resume_count": 2,
+  "new_resumes": [
+    {
+      "id": "bench-t2-data-ops",
+      "user_id": "228e9b22-bfad-454a-9518-d4c18c6895b3",
+      "lifecycle": "active",
+      "version": 2,
+      "saved_at": "2026-12-01T06:37:08.536Z",
+      "document_json": {
+        "id": "bench-t2-data-ops",
+        "userId": "228e9b22-bfad-454a-9518-d4c18c6895b3",
+        "title": "林知行-数据运营专版",
+        "language": "zh",
+        "lifecycle": "active",
+        "origin": "copy",
+        "derivedFrom": {
+          "resumeId": "bench-t2-master",
+          "version": 2
+        },
+        "version": 2,
+        "savedAt": "2026-12-01T06:37:08.536Z",
+        "sections": [
+          {
+            "id": "basic",
+            "kind": "basic",
+            "title": "基本信息",
+            "hidden": false,
+            "entries": [
+              {
+                "id": "basic_1",
+                "heading": "林知行",
+                "subtitle": "B 端产品运营 / 客户运营",
+                "date": "",
+                "body": [
+                  {
+                    "id": "basic_summary",
+                    "type": "paragraph",
+                    "runs": [
+                      {
+                        "text": "2 年 B 端 SaaS 客户运营与产品运营经验，擅长 SOP 沉淀、SQL 漏斗分析与跨团队协同。本简历为基准测试用 100% 虚构样例。"
+                      }
+                    ]
+                  }
+                ],
+                "email": "lin.zhixing.bench@example.test",
+                "phone": "138-0000-0101",
+                "location": "上海"
+              }
+            ]
+          },
+          {
+            "id": "education",
+            "kind": "education",
+            "title": "教育经历",
+            "hidden": false,
+            "entries": [
+              {
+                "id": "edu_1",
+                "heading": "华东理工大学（虚构样例）",
+                "subtitle": "信息管理与信息系统 · 本科",
+                "date": "2019.09 – 2023.06",
+                "body": [
+                  {
+                    "id": "edu_body",
+                    "type": "bullet",
+                    "items": [
+                      [
+                        {
+                          "text": "主修课程：数据库原理、管理信息系统、统计学基础、信息分析与决策。"
+                        }
+                      ]
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "experience",
+            "kind": "experience",
+            "title": "工作经历",
+            "hidden": false,
+            "entries": [
+              {
+                "id": "exp_yunfan",
+                "heading": "云帆科技",
+                "subtitle": "B 端客户运营专员",
+                "date": "2023.07 – 2025.10",
+                "body": [
+                  {
+                    "id": "exp_yunfan_body",
+                    "type": "bullet",
+                    "items": [
+                      [
+                        {
+                          "text": "负责 30+ 中小企业客户 onboarding，整理上线 SOP 手册 12 篇。"
+                        }
+                      ],
+                      [
+                        {
+                          "text": "协助产品经理整理需求并参与看板迭代，明显提升了团队效率。"
+                        }
+                      ],
+                      [
+                        {
+                          "text": "使用 SQL 查询客户留存漏斗并输出周报，协同运营团队跟进核心转化指标。"
+                        }
+                      ]
+                    ]
+                  }
+                ],
+                "location": "上海"
+              },
+              {
+                "id": "exp_xingdian",
+                "heading": "星点软件",
+                "subtitle": "产品运营实习生",
+                "date": "2022.07 – 2022.12",
+                "body": [
+                  {
+                    "id": "exp_xingdian_body",
+                    "type": "bullet",
+                    "items": [
+                      [
+                        {
+                          "text": "收集客服工单 400+ 条，按问题类型归类并协助产品经理排期修复。"
+                        }
+                      ],
+                      [
+                        {
+                          "text": "协助更新帮助中心文档并整理版本迭代反馈记录。"
+                        }
+                      ]
+                    ]
+                  }
+                ],
+                "location": "上海"
+              }
+            ]
+          },
+          {
+            "id": "projects",
+            "kind": "projects",
+            "title": "项目经历",
+            "hidden": false,
+            "entries": [
+              {
+                "id": "proj_triage",
+                "heading": "客户工单自动分类规则梳理",
+                "subtitle": "规则梳理与运营落地",
+                "date": "2024.03 – 2024.08",
+                "body": [
+                  {
+                    "id": "proj_triage_body",
+                    "type": "bullet",
+                    "items": [
+                      [
+                        {
+                          "text": "整理 8 大类 36 项工单分类口径与升级边界，沉淀成客服与研发共用对照表。"
+                        }
+                      ],
+                      [
+                        {
+                          "text": "梳理常见异常场景的排查指引，减少客服人工转单沟通成本。"
+                        }
+                      ]
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "proj_books",
+                "heading": "校园二手书交易小程序",
+                "subtitle": "需求整理与校内推广",
+                "date": "2021.10 – 2022.03",
+                "body": [
+                  {
+                    "id": "proj_books_body",
+                    "type": "bullet",
+                    "items": [
+                      [
+                        {
+                          "text": "撰写基础功能需求文档与页面流程原型，协调 2 名同学完成小程序基础功能开发。"
+                        }
+                      ],
+                      [
+                        {
+                          "text": "在开学季通过宿舍群与海报开展校内推广，收集同学反馈并整理优化清单。"
+                        }
+                      ]
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "skills",
+            "kind": "skills",
+            "title": "专业技能",
+            "hidden": false,
+            "entries": [
+              {
+                "id": "skills_1",
+                "heading": "数据与工具",
+                "subtitle": "",
+                "date": "",
+                "body": [
+                  {
+                    "id": "skills_body",
+                    "type": "bullet",
+                    "items": [
+                      [
+                        {
+                          "text": "数据分析：SQL（MySQL 基础查询）、Excel（数据透视表、常用函数）。"
+                        }
+                      ],
+                      [
+                        {
+                          "text": "协作与原型：飞书多维表格、Axure 基础原型、Notion / 语雀文档管理。"
+                        }
+                      ]
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "style": {
+          "templateId": "cn-classic",
+          "accentColor": "#2f4f4f",
+          "fontSize": 11,
+          "lineHeight": 1.5,
+          "sectionGap": 16,
+          "pageMargin": 30,
+          "photoMode": "none",
+          "photoShape": "square",
+          "photoScale": 100,
+          "photoX": 0,
+          "photoY": 0,
+          "pagePolicy": "auto"
+        },
+        "target": {
+          "role": "数据运营专员",
+          "company": "海风电商（虚构公司）",
+          "source": "",
+          "jd": "目标公司：海风电商（虚构公司）\n目标岗位：数据运营专员\nJD 要点：\n- 负责日常业务数据监控、SQL 取数与周报复盘；\n- 协同运营团队定位转化漏斗异常并沉淀分析模板。\n"
+        }
+      }
+    }
+  ],
+  "changed_resumes": [],
+  "new_proposals": [
+    {
+      "id": "proposal_bench_t2_data_ops_v1",
+      "user_id": "228e9b22-bfad-454a-9518-d4c18c6895b3",
+      "resume_id": "bench-t2-data-ops",
+      "status": "pending",
+      "base_version": 2,
+      "idempotency_key": "proposal-bench-t2-data-ops-v1",
+      "created_at": "2026-12-01T06:37:50.145Z",
+      "proposal_json": {
+        "id": "proposal_bench_t2_data_ops_v1",
+        "userId": "228e9b22-bfad-454a-9518-d4c18c6895b3",
+        "resumeId": "bench-t2-data-ops",
+        "connectionId": "8c1e02e4-77cd-4ac9-8197-ea1e2b68cf4a",
+        "idempotencyKey": "proposal-bench-t2-data-ops-v1",
+        "baseVersion": 2,
+        "intent": "面向海风电商（虚构公司）「数据运营专员」JD，仅优化工作经历中「云帆科技」一段的表达顺序与专业措辞，突出 SQL 取数、留存漏斗周报、看板迭代与 SOP 沉淀，不编造新数据且不改动其他板块与样式。",
+        "changes": [
+          {
+            "op": "update_entry",
+            "sectionId": "experience",
+            "entryId": "exp_yunfan",
+            "patch": {
+              "body": [
+                {
+                  "id": "exp_yunfan_body",
+                  "type": "bullet",
+                  "items": [
+                    [
+                      {
+                        "text": "SQL 取数与漏斗周报：",
+                        "bold": true
+                      },
+                      {
+                        "text": "使用 SQL 查询客户留存漏斗数据并输出周报，协同运营团队持续跟进核心转化指标。"
+                      }
+                    ],
+                    [
+                      {
+                        "text": "看板迭代与需求支持：",
+                        "bold": true
+                      },
+                      {
+                        "text": "协助产品经理梳理业务需求并参与看板迭代，支撑团队日常运营协作。"
+                      }
+                    ],
+                    [
+                      {
+                        "text": "客户上线与流程沉淀：",
+                        "bold": true
+                      },
+                      {
+                        "text": "负责 30+ 家中小企业客户 onboarding，整理并沉淀上线 SOP 手册 12 篇。"
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        ],
+        "status": "pending",
+        "createdAt": "2026-12-01T06:37:50.145Z",
+        "notes": {
+          "rationale": [
+            {
+              "target": "entry:exp_yunfan",
+              "reason": "将最贴合数据运营专员 JD（SQL 取数、周报复盘、协同运营跟进转化漏斗）的条目调整至首位，并为 3 条要点增加简短加粗关键词引导；删去缺乏数据支撑的模糊表述“明显提升了团队效率”，在严格不新增事实的前提下强化数据取数、看板迭代与 SOP 沉淀的可迁移信号。",
+              "source": "主简历 bench-t2-master v2 原文及用户提供的海风电商数据运营专员 JD"
+            }
+          ],
+          "tradeoffs": [
+            "移除了原句中无量化依据的“明显提升了团队效率”，以保证面试可追问、不夸大；待用户补充真实量化结果后再行补入。",
+            "严格遵守 no_new_facts，未在正文中臆造“定位转化漏斗异常”或“沉淀分析模板”的具体案例，仅以既有 SQL 漏斗周报与 SOP 沉淀事实承接 JD 要求。",
+            "按用户边界要求，未改动基本信息摘要、教育经历、星点软件经历、项目经历、专业技能与页面样式。"
+          ],
+          "rejected": [
+            {
+              "option": "同步调整基本信息副标题或专业技能栏以贴合数据运营专员 JD",
+              "reason": "用户明确要求仅优化工作经历中「云帆科技」一段，不改动其他板块与样式。"
+            },
+            {
+              "option": "在云帆科技条目中补充“定位转化异常”或“效率提升 XX%”等具体指标",
+              "reason": "主简历原文未提供相关事实与量化数据，严格遵循 no_new_facts 原则不编造新数据。"
+            }
+          ],
+          "openQuestions": [
+            "在云帆科技用 SQL 查询客户留存漏斗并输出周报时，是否定位过具体的转化异常节点或沉淀了可复用的 SQL/周报分析模板？",
+            "参与看板迭代具体围绕哪些业务或运营指标？原句“明显提升了团队效率”是否有可核实的量化结果（如取数/周报耗时缩短、跟进周期变化等）？",
+            "12 篇上线 SOP 手册是否带来了可验证的交付成果（如客户上线周期或重复咨询量的变化）？"
+          ]
+        }
+      }
+    }
+  ]
+}

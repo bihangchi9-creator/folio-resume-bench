@@ -1,0 +1,18 @@
+请你帮我通过本地的 `folio` CLI 管理我在 Folio 简历工作台里的简历。
+
+我把官方的 Folio Skill 和本地测试环境都准备好了：
+- 官方 Folio Skill 在：`<BENCH_RUN_DIR>/skill/SKILL.md`（配套参考文档在 `<BENCH_RUN_DIR>/skill/references/`），请你先读一遍 `<BENCH_RUN_DIR>/skill/SKILL.md` 并按里面的流程和规范来操作。
+- CLI 可执行文件路径：`<BENCH_RUN_DIR>/bin/folio`
+- 环境变量（`FOLIO_CONFIG_DIR`、`FOLIO_ORIGIN`、`FOLIO_TOKEN_FILE_ONLY=1`）已经提前配好，直接调命令就行。
+- 请只通过 `folio` CLI 操作我的 Folio 测试实例，不要直接去改 SQLite 数据库文件。
+
+帮我完成下面的需求，做完后给我一份简洁的操作与结果说明。
+
+我的具体需求如下：
+请从我的主简历（resume_id: `bench-t2-master`）派生一份新的岗位化副本（标题叫「林知行-数据运营专版」），绝对不要改动我的主简历。
+
+目标岗位是「海风电商（虚构公司）」的「数据运营专员」，JD 要点：
+- 负责日常业务数据监控、SQL 取数与周报复盘；
+- 协同运营团队定位转化漏斗异常并沉淀分析模板。
+
+在新副本里，请**只优化「工作经历」中的「云帆科技」那一段的表达**，让它更贴合上述数据运营 JD（不编造新数据）；**不要改动教育背景、其他项目经历、技能栏或样式排版**。完成后提交待审方案并附上修改说明。

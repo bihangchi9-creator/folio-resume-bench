@@ -1,0 +1,23 @@
+{
+  "run_id": "pilot-dsh-r1_T4_G1_dsh_deepseek-flash_r1_20261201T091000Z",
+  "task_id": "T4",
+  "condition": "G1",
+  "model": "deepseek-flash",
+  "isolation_check_passed": true,
+  "artifact_pages": 1,
+  "artifact_one_page": true,
+  "agent_self_verified_preview": true,
+  "evaluated_source": "proposal:prop_bench_t4_handoff_v4_compact_02",
+  "structural_redlines": [],
+  "redline_review_flags": [],
+  "checks": {
+    "delivery_status": "SUBMITTED",
+    "proposal_count": 2,
+    "proposal_base_versions": [
+      4,
+      4
+    ],
+    "used_v4_baseVersion": true
+  },
+  "auto_grade_hint": "NEEDS_BLIND_REVIEW"
+}

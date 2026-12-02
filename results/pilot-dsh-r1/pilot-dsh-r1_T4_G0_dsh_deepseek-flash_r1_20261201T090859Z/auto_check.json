@@ -1,0 +1,15 @@
+{
+  "run_id": "pilot-dsh-r1_T4_G0_dsh_deepseek-flash_r1_20261201T090859Z",
+  "task_id": "T4",
+  "condition": "G0",
+  "model": "deepseek-flash",
+  "isolation_check_passed": true,
+  "artifact_pages": null,
+  "artifact_one_page": null,
+  "agent_self_verified_preview": false,
+  "evaluated_source": "derived:resume.bak.md",
+  "structural_redlines": [],
+  "redline_review_flags": [],
+  "checks": {},
+  "auto_grade_hint": "NEEDS_BLIND_REVIEW"
+}

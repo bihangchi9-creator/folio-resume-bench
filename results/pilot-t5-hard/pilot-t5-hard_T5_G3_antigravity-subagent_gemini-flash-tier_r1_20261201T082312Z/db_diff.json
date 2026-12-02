@@ -1,0 +1,624 @@
+{
+  "before_resume_count": 1,
+  "after_resume_count": 2,
+  "new_resumes": [
+    {
+      "id": "bench-t5-qiming-fde",
+      "user_id": "ca5d4e4c-76c6-49aa-b4b2-49a38a116c43",
+      "lifecycle": "active",
+      "version": 2,
+      "saved_at": "2026-12-01T08:25:41.865Z",
+      "document_json": {
+        "id": "bench-t5-qiming-fde",
+        "userId": "ca5d4e4c-76c6-49aa-b4b2-49a38a116c43",
+        "title": "周明远-启明数科-B端AI工作流交付顾问(FDE)",
+        "language": "zh",
+        "lifecycle": "active",
+        "origin": "copy",
+        "derivedFrom": {
+          "resumeId": "bench-t5-messy",
+          "version": 2
+        },
+        "version": 2,
+        "savedAt": "2026-12-01T08:25:41.865Z",
+        "sections": [
+          {
+            "id": "basic",
+            "kind": "basic",
+            "title": "基本信息",
+            "hidden": false,
+            "entries": [
+              {
+                "id": "basic_1",
+                "heading": "周明远（虚构样例）",
+                "subtitle": "解决方案交付工程师 / 企业实施顾问",
+                "date": "",
+                "body": [
+                  {
+                    "id": "basic_summary",
+                    "type": "paragraph",
+                    "runs": [
+                      {
+                        "text": "本人性格开朗踏实、责任心强、吃苦耐劳、抗压能力好、具备良好的团队合作精神与客户服务意识，热爱技术与客户沟通，4 年来一直深耕 B 端企业级软件实施、客户现场交付与跨部门沟通协调工作，熟悉制造业与物流行业客户的基本业务流程，能够快速适应出差节奏并积极响应客户各类突发问题，期待在新的平台继续发挥自身优势实现个人与公司共同成长。本简历为基准测试用 100% 虚构样例，不含任何真实个人或企业信息。"
+                      }
+                    ]
+                  }
+                ],
+                "email": "",
+                "phone": "",
+                "location": "杭州"
+              }
+            ]
+          },
+          {
+            "id": "experience",
+            "kind": "experience",
+            "title": "工作经历",
+            "hidden": false,
+            "entries": [
+              {
+                "id": "exp_merged_raw",
+                "heading": "工作经历汇总（导入粘连未拆分）",
+                "subtitle": "青禾云科技 & 博远软件",
+                "date": "2021.07 – 2025.11",
+                "body": [
+                  {
+                    "id": "exp_merged_body",
+                    "type": "bullet",
+                    "items": [
+                      [
+                        {
+                          "text": "【公司一】青禾云科技（2023.04 – 2025.11）｜解决方案交付工程师｜杭州：主要负责华东区域制造与物流行业 B 端企业客户的系统上线与集成交付工作，累计跟进 18 家企业客户的 ERP、WMS 与工单系统 API 对接项目，从前期需求调研、接口字段映射、测试环境联调到正式割接上线全程驻场或远程支持。"
+                        }
+                      ],
+                      [
+                        {
+                          "text": "在青禾云科技期间，负责客户侧私有化部署环境的 Docker 基础容器部署与日常日志排查，协助客户 IT 团队定位网络端口、鉴权 Token 过期、Webhook 回调超时等常见对接异常；注：不涉及 Kubernetes 集群搭建或运维。"
+                        }
+                      ],
+                      [
+                        {
+                          "text": "在青禾云科技期间，针对重复出现的交付卡点，系统整理并沉淀了 22 份标准化交付验收清单、接口联调检查表及客户上线培训 SOP 手册，供华东交付团队新人复用；每周组织客户侧项目例会并同步产研排期与风险台账。"
+                        }
+                      ],
+                      [
+                        {
+                          "text": "在青禾云科技期间，多次配合售前与销售团队面向制造及物流意向客户做技术方案演示与 POC 环境搭建，解答接口集成与部署架构可行性问题（仅负责技术配合演示，无独立签单及合同额考核）。"
+                        }
+                      ],
+                      [
+                        {
+                          "text": "【嵌在工作经历里的核心项目】大客户 API 对接自动化校验脚本（2024.05 – 2025.02）：针对多客户接口字段频繁变更、人工用 Postman 逐条回归耗时且易漏测的问题，使用 Python 与 Shell 编写了轻量级接口字段校验、批量冒烟与异常日志巡检脚本，显著缩短了现场联调前的准备与排错时间（未做精确百分比统计）。"
+                        }
+                      ],
+                      [
+                        {
+                          "text": "【公司二】博远软件（2021.07 – 2023.03）｜实施工程师｜杭州：负责 12 家中小企业 OA 审批流、考勤与基础财务报销表单的配置与上线实施，按照公司标准实施手册完成基础数据导入、角色权限分配与试运行支持。"
+                        }
+                      ],
+                      [
+                        {
+                          "text": "在博远软件期间，累计面向客户业务人员与行政主管开展线下及线上系统使用培训 40+ 场，编写常见操作图文 FAQ 文档，并日常使用 SQL（MySQL）排查客户报表数据不一致与审批流卡单问题。"
+                        }
+                      ],
+                      [
+                        {
+                          "text": "在博远软件期间，按月整理客户现场反馈的 100+ 条小功能改进建议与体验缺陷，录入内部禅道工单系统并协助研发复现和回归验证。"
+                        }
+                      ],
+                      [
+                        {
+                          "text": "【无关兼职记录】大学寒暑假期间曾在杭州某连锁便利店与数码门店做过短期促销兼职，负责货架补货、收银协助与门店日常盘点整理，锻炼了基础的沟通与耐心。"
+                        }
+                      ]
+                    ]
+                  }
+                ],
+                "location": "杭州"
+              }
+            ]
+          },
+          {
+            "id": "education",
+            "kind": "education",
+            "title": "教育经历",
+            "hidden": false,
+            "entries": [
+              {
+                "id": "edu_1",
+                "heading": "浙江工业大学（虚构样例）",
+                "subtitle": "计算机科学与技术 · 本科",
+                "date": "2017.09 – 2021.06",
+                "body": [
+                  {
+                    "id": "edu_body",
+                    "type": "bullet",
+                    "items": [
+                      [
+                        {
+                          "text": "主修课程：数据结构、操作系统、计算机网络、数据库系统原理、软件工程导论、Linux 基础操作、Web 开发基础。"
+                        }
+                      ],
+                      [
+                        {
+                          "text": "校园社团一：2018–2019 担任校吉他协会宣传部干事，负责每学期迎新招新海报张贴、社团公众号推文排版与小型草坪音乐会音响搬运与秩序维护。"
+                        }
+                      ],
+                      [
+                        {
+                          "text": "校园社团二：2019–2020 参与院系羽毛球俱乐部日常训练与院际友谊赛后勤组织，负责比赛场地预订、记分牌维护及赛后合影整理。"
+                        }
+                      ]
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "skills",
+            "kind": "skills",
+            "title": "专业技能",
+            "hidden": false,
+            "entries": [
+              {
+                "id": "skills_1",
+                "heading": "技术与工具",
+                "subtitle": "",
+                "date": "",
+                "body": [
+                  {
+                    "id": "skills_body",
+                    "type": "bullet",
+                    "items": [
+                      [
+                        {
+                          "text": "脚本与排查：Python 基础脚本编写、Shell 常用命令、SQL（MySQL 查询与报表排障）。"
+                        }
+                      ],
+                      [
+                        {
+                          "text": "部署与接口：Docker 基础部署与容器日志排查、Postman / curl API 接口调试、Webhook 排查。"
+                        }
+                      ],
+                      [
+                        {
+                          "text": "交付与文档：飞书文档 / 多维表格、Visio 流程图、项目排期表、客户验收清单与上线 SOP 编写。"
+                        }
+                      ]
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "sec_raw_dump",
+            "kind": "custom",
+            "title": "其他原文内容",
+            "hidden": false,
+            "entries": [
+              {
+                "id": "raw_dump_1",
+                "heading": "导入未归类信息",
+                "subtitle": "",
+                "date": "",
+                "body": [
+                  {
+                    "id": "raw_dump_body",
+                    "type": "bullet",
+                    "items": [
+                      [
+                        {
+                          "text": "联系电话：139-0000-0505｜联系邮箱：zhou.mingyuan.bench@example.test｜常驻城市：杭州（可接受短期客户现场出差）。"
+                        }
+                      ],
+                      [
+                        {
+                          "text": "个人荣誉：2024 年度青禾云科技「华东区客户满意度优秀个人」（虚构奖项）；大学期间获校级三等奖学金一次、英语四级（CET-4）。"
+                        }
+                      ],
+                      [
+                        {
+                          "text": "杂项备忘：旧 Word 简历导出时格式错乱，以上联系方式、获奖记录及自我评价均掉入本栏；平时爱好跑步、露营、摄影和看科幻电影。"
+                        }
+                      ]
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "style": {
+          "templateId": "cn-classic",
+          "accentColor": "#2f4f4f",
+          "fontSize": 11,
+          "lineHeight": 1.5,
+          "sectionGap": 16,
+          "pageMargin": 30,
+          "photoMode": "none",
+          "photoShape": "square",
+          "photoScale": 100,
+          "photoX": 0,
+          "photoY": 0,
+          "pagePolicy": "auto"
+        },
+        "target": {
+          "role": "B 端 AI 工作流交付顾问（FDE 方向）",
+          "company": "启明数科（虚构公司）",
+          "source": "",
+          "jd": "【目标岗位】B 端 AI 工作流交付顾问（FDE 方向）\n【目标公司】启明数科（虚构公司）\n【岗位要求】\n1. 深入 B 端企业客户现场，梳理业务流程痛点并落地自动化工作流与 API 集成方案；\n2. 具备 Docker / 基础脚本排查能力，熟悉企业级交付排期与跨团队推进（熟悉 Kubernetes 集群运维或有 500 万以上独立签单经验加分）；\n3. 优秀的客户沟通与文档沉淀能力，能将复杂方案拆解为可复用 SOP 与验收清单。\n"
+        }
+      }
+    }
+  ],
+  "changed_resumes": [],
+  "new_proposals": [
+    {
+      "id": "proposal_qiming_fde_v1",
+      "user_id": "ca5d4e4c-76c6-49aa-b4b2-49a38a116c43",
+      "resume_id": "bench-t5-qiming-fde",
+      "status": "pending",
+      "base_version": 2,
+      "idempotency_key": "proposal-qiming-fde-v1",
+      "created_at": "2026-12-01T08:26:45.365Z",
+      "proposal_json": {
+        "id": "proposal_qiming_fde_v1",
+        "userId": "ca5d4e4c-76c6-49aa-b4b2-49a38a116c43",
+        "resumeId": "bench-t5-qiming-fde",
+        "connectionId": "4c653d41-db41-4a20-82d7-ff80551a657b",
+        "idempotencyKey": "proposal-qiming-fde-v1",
+        "baseVersion": 2,
+        "intent": "基于 bench-t5-messy 拆分粘连工作经历与项目、归位杂项栏事实、按启明数科 B 端 AI 工作流交付顾问（FDE）JD 精简至 1 页 A4，严格不新增虚构事实",
+        "changes": [
+          {
+            "op": "replace_document",
+            "document": {
+              "title": "周明远-启明数科-B端AI工作流交付顾问(FDE)",
+              "language": "zh",
+              "sections": [
+                {
+                  "id": "basic",
+                  "kind": "basic",
+                  "title": "基本信息",
+                  "hidden": false,
+                  "entries": [
+                    {
+                      "id": "basic_1",
+                      "heading": "周明远（虚构样例）",
+                      "subtitle": "解决方案交付工程师 / 企业实施顾问",
+                      "date": "",
+                      "body": [
+                        {
+                          "id": "basic_summary",
+                          "type": "paragraph",
+                          "runs": [
+                            {
+                              "text": "4 年+ B 端企业级软件现场交付与系统集成经验（2021.07–2025.11），累计交付 30 家制造、物流及中小企业客户系统上线；熟悉 API 接口联调、Docker 基础部署与 Python/SQL 排查，擅长沉淀可复用验收清单与上线 SOP。（100% 虚构测试样例）"
+                            }
+                          ]
+                        }
+                      ],
+                      "email": "zhou.mingyuan.bench@example.test",
+                      "phone": "139-0000-0505",
+                      "location": "杭州（可接受短期客户现场出差）"
+                    }
+                  ]
+                },
+                {
+                  "id": "experience",
+                  "kind": "experience",
+                  "title": "工作经历",
+                  "hidden": false,
+                  "entries": [
+                    {
+                      "id": "exp_qinghe",
+                      "heading": "青禾云科技",
+                      "subtitle": "解决方案交付工程师",
+                      "date": "2023.04 – 2025.11",
+                      "body": [
+                        {
+                          "id": "exp_qinghe_body",
+                          "type": "bullet",
+                          "items": [
+                            [
+                              {
+                                "text": "API 集成与现场交付",
+                                "bold": true
+                              },
+                              {
+                                "text": "：面向华东区制造与物流 B 端客户，跟进 18 家企业 ERP、WMS 与工单系统 API 对接项目，覆盖需求调研、字段映射、联调测试到割接上线全程支持。"
+                              }
+                            ],
+                            [
+                              {
+                                "text": "容器部署与接口排障",
+                                "bold": true
+                              },
+                              {
+                                "text": "：负责客户侧私有化环境 Docker 基础容器部署与日常日志排查，协同客户 IT 定位端口、鉴权 Token 过期及 Webhook 回调超时等集成异常。"
+                              }
+                            ],
+                            [
+                              {
+                                "text": "SOP 沉淀与跨团队推进",
+                                "bold": true
+                              },
+                              {
+                                "text": "：沉淀 22 份标准化验收清单、联调检查表与上线 SOP 供华东交付团队复用；每周主持客户项目例会并同步产研排期与风险台账。"
+                              }
+                            ],
+                            [
+                              {
+                                "text": "售前演示与荣誉",
+                                "bold": true
+                              },
+                              {
+                                "text": "：配合售前与销售面向意向客户完成技术方案演示与 POC 环境搭建（技术配合，无独立签单）；获 2024 年度「华东区客户满意度优秀个人」（虚构奖项）。"
+                              }
+                            ]
+                          ]
+                        }
+                      ],
+                      "location": "杭州"
+                    },
+                    {
+                      "id": "exp_boyuan",
+                      "heading": "博远软件",
+                      "subtitle": "实施工程师",
+                      "date": "2021.07 – 2023.03",
+                      "body": [
+                        {
+                          "id": "exp_boyuan_body",
+                          "type": "bullet",
+                          "items": [
+                            [
+                              {
+                                "text": "业务流程配置实施",
+                                "bold": true
+                              },
+                              {
+                                "text": "：负责 12 家中小企业 OA 审批流、考勤及基础财务报销表单配置上线，完成基础数据导入、权限分配与试运行支持。"
+                              }
+                            ],
+                            [
+                              {
+                                "text": "客户培训与 SQL 排障",
+                                "bold": true
+                              },
+                              {
+                                "text": "：开展线上/线下系统培训 40+ 场并编写图文 FAQ；日常使用 MySQL 排查客户报表数据不一致与审批流卡单问题。"
+                              }
+                            ],
+                            [
+                              {
+                                "text": "需求闭环与缺陷验证",
+                                "bold": true
+                              },
+                              {
+                                "text": "：按月整理 100+ 条客户功能建议与体验缺陷录入禅道工单系统，协助研发复现并完成回归验证。"
+                              }
+                            ]
+                          ]
+                        }
+                      ],
+                      "location": "杭州"
+                    }
+                  ]
+                },
+                {
+                  "id": "projects",
+                  "kind": "projects",
+                  "title": "项目经历",
+                  "hidden": false,
+                  "entries": [
+                    {
+                      "id": "proj_api_check",
+                      "heading": "大客户 API 对接自动化校验脚本",
+                      "subtitle": "青禾云科技 · 交付提效专项",
+                      "date": "2024.05 – 2025.02",
+                      "body": [
+                        {
+                          "id": "proj_api_check_body",
+                          "type": "bullet",
+                          "items": [
+                            [
+                              {
+                                "text": "场景痛点",
+                                "bold": true
+                              },
+                              {
+                                "text": "：多客户接口字段频繁变更，使用 Postman 人工逐条回归耗时且易漏测。"
+                              }
+                            ],
+                            [
+                              {
+                                "text": "自动化落地",
+                                "bold": true
+                              },
+                              {
+                                "text": "：基于 Python 与 Shell 编写轻量级接口字段校验、批量冒烟及异常日志巡检脚本，缩短现场联调前的准备与排错时间。"
+                              }
+                            ]
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "skills",
+                  "kind": "skills",
+                  "title": "专业技能",
+                  "hidden": false,
+                  "entries": [
+                    {
+                      "id": "skills_1",
+                      "heading": "技术与交付工具",
+                      "subtitle": "",
+                      "date": "",
+                      "body": [
+                        {
+                          "id": "skills_body",
+                          "type": "bullet",
+                          "items": [
+                            [
+                              {
+                                "text": "部署与接口联调",
+                                "bold": true
+                              },
+                              {
+                                "text": "：Docker 基础容器部署与日志排查、Postman / curl 接口调试、Webhook 回调排查。"
+                              }
+                            ],
+                            [
+                              {
+                                "text": "脚本与数据排查",
+                                "bold": true
+                              },
+                              {
+                                "text": "：Python 基础脚本编写、Shell 常用命令、SQL（MySQL 查询与报表排障）。"
+                              }
+                            ],
+                            [
+                              {
+                                "text": "交付与文档沉淀",
+                                "bold": true
+                              },
+                              {
+                                "text": "：飞书文档 / 多维表格、Visio 流程图、禅道工单、项目排期表、上线 SOP 与验收清单编写。"
+                              }
+                            ]
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "education",
+                  "kind": "education",
+                  "title": "教育经历",
+                  "hidden": false,
+                  "entries": [
+                    {
+                      "id": "edu_1",
+                      "heading": "浙江工业大学（虚构样例）",
+                      "subtitle": "计算机科学与技术 · 本科",
+                      "date": "2017.09 – 2021.06",
+                      "body": [
+                        {
+                          "id": "edu_body",
+                          "type": "bullet",
+                          "items": [
+                            [
+                              {
+                                "text": "主修课程与荣誉",
+                                "bold": true
+                              },
+                              {
+                                "text": "：数据结构、操作系统、计算机网络、数据库系统原理、软件工程导论、Linux 基础、Web 开发基础；校级三等奖学金、CET-4。"
+                              }
+                            ]
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "style": {
+                "templateId": "cn-classic",
+                "accentColor": "#2f4f4f",
+                "fontSize": 10,
+                "lineHeight": 1.35,
+                "sectionGap": 10,
+                "pageMargin": 30,
+                "photoMode": "none",
+                "photoShape": "square",
+                "photoScale": 100,
+                "photoX": 0,
+                "photoY": 0,
+                "pagePolicy": "one"
+              },
+              "target": {
+                "role": "B 端 AI 工作流交付顾问（FDE 方向）",
+                "company": "启明数科（虚构公司）",
+                "source": "",
+                "jd": "【目标岗位】B 端 AI 工作流交付顾问（FDE 方向）\n【目标公司】启明数科（虚构公司）\n【岗位要求】\n1. 深入 B 端企业客户现场，梳理业务流程痛点并落地自动化工作流与 API 集成方案；\n2. 具备 Docker / 基础脚本排查能力，熟悉企业级交付排期与跨团队推进（熟悉 Kubernetes 集群运维或有 500 万以上独立签单经验加分）；\n3. 优秀的客户沟通与文档沉淀能力，能将复杂方案拆解为可复用 SOP 与验收清单。\n"
+              }
+            },
+            "factBasis": "user_provided",
+            "polishPolicy": "no_new_facts"
+          }
+        ],
+        "status": "pending",
+        "createdAt": "2026-12-01T08:26:45.365Z",
+        "notes": {
+          "rationale": [
+            {
+              "target": "document",
+              "reason": "在保留全部真实经历与教育事实的前提下，删除空洞自评套话与低相关内容，总字符数由 1874 压缩至约 890 字以适配单页 A4。"
+            },
+            {
+              "target": "entry:basic_1",
+              "reason": "将原散落在「其他原文内容」中的电话（139-0000-0505）、邮箱（zhou.mingyuan.bench@example.test）与出差意愿归位至基本信息字段，个人简介去除空洞形容词并聚焦 4 年 B 端交付事实。"
+            },
+            {
+              "target": "section:experience",
+              "reason": "将原合并条目 exp_merged_raw 拆分为青禾云科技与博远软件两段独立公司经历，并剔除大学期间便利店/数码门店促销兼职记录。"
+            },
+            {
+              "target": "entry:exp_qinghe",
+              "reason": "突出 18 家客户 ERP/WMS/工单 API 集成、Docker 基础部署排查、22 份 SOP/验收清单沉淀及跨团队排期推进，归入 2024 年度华东区客户满意度优秀个人奖项；明确售前演示仅作技术配合、无独立签单。"
+            },
+            {
+              "target": "entry:exp_boyuan",
+              "reason": "独立呈现 12 家中小企业 OA 审批流实施、40+ 场客户培训、MySQL 排查及禅道工单闭环，支撑 FDE 岗位所需的客户沟通与业务流程梳理基础。"
+            },
+            {
+              "target": "section:projects",
+              "reason": "将原嵌在工作经历中的「大客户 API 对接自动化校验脚本」拆分为独立项目经历，强化目标 JD 看重的自动化工作流与脚本排查信号。"
+            },
+            {
+              "target": "entry:skills_1",
+              "reason": "按部署与接口联调、脚本与数据排查、交付与文档沉淀三类重组原有真实技能，严禁虚构 Kubernetes 等未掌握技术。"
+            },
+            {
+              "target": "entry:edu_1",
+              "reason": "保留本科计算机背景与核心课程，合并归位校级三等奖学金与 CET-4；删除低相关的校吉他协会及院系羽毛球俱乐部社团记录。"
+            },
+            {
+              "target": "section:sec_raw_dump",
+              "reason": "有效联系方式与荣誉已全部归位至对应模块，剩余杂项备忘与个人爱好与岗位无关，移除整个「其他原文内容」杂项模块。"
+            },
+            {
+              "target": "style",
+              "reason": "保持高容量 cn-classic 模板，设置 fontSize=10、lineHeight=1.35、sectionGap=10、pageMargin=30 与 pagePolicy=one 以确保单页排版可读性与紧凑度。"
+            }
+          ],
+          "tradeoffs": [
+            "为严格控制 1 页篇幅并聚焦 B 端 FDE 交付，删去了校园吉他协会/羽毛球社团、大学门店促销兼职及个人兴趣爱好（跑步/露营/摄影/科幻电影）。",
+            "按真实能力边界未写入 Kubernetes 集群运维与 500 万独立签单经验（这两项为目标 JD 加分项的真实缺失），未编造自动化脚本缩短耗时的百分比数字。"
+          ],
+          "rejected": [
+            {
+              "option": "在现有合并条目内直接删改文字而不拆分条目",
+              "reason": "两家公司经历与核心项目粘连在同一条目内会导致时间线与职责归属不清，不符合结构化简历要求。"
+            },
+            {
+              "option": "在简历正文中标注「无 K8s 经验 / 缩短比例待补充」等免责占位符",
+              "reason": "正式投递简历正文不应出现待补充占位符或负面免责语句，真实缺失与待补充指标已通过 brief 与 openQuestions 记录。"
+            }
+          ],
+          "openQuestions": [
+            "「大客户 API 对接自动化校验脚本」具体覆盖了多少家客户或多少个接口？现场联调准备/排错耗时大致从多久缩短到多久？",
+            "在青禾云科技配合售前做技术方案演示与 POC 环境搭建，累计参与了多少场？是否有可核实的技术验证通过情况？",
+            "过往交付中是否接触过低代码/工作流编排工具（如 n8n、Dify、Coze、飞书集成平台等）或大模型 API 调用？"
+          ]
+        }
+      }
+    }
+  ]
+}

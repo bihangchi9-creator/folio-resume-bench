@@ -1,0 +1,12 @@
+# Temporary runtime & un-sanitized local artifacts
+.DS_Store
+*.db
+*.db-wal
+*.db-shm
+tmp/
+fixtures/generated/
+runs/raw-local/
+.env
+.env.*
+*.secret
+*.token

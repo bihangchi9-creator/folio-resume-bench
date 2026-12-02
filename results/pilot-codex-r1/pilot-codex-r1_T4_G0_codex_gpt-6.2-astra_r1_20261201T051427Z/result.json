@@ -1,0 +1,9 @@
+{
+  "exit_code": 0,
+  "elapsed_seconds": 57.25,
+  "session_id": "01a23006-948d-7a63-958f-2e876c9b1e82",
+  "t4_mutation": {
+    "mode": "G0_file",
+    "mutated": true
+  }
+}

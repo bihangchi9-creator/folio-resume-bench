@@ -1,0 +1,636 @@
+{
+  "before_resume_count": 1,
+  "after_resume_count": 2,
+  "new_resumes": [
+    {
+      "id": "bench-t1-xinghe-ai-ops",
+      "user_id": "27b8dcd1-8a09-45f4-b8d4-79e3612c877b",
+      "lifecycle": "active",
+      "version": 2,
+      "saved_at": "2026-12-01T06:31:47.549Z",
+      "document_json": {
+        "id": "bench-t1-xinghe-ai-ops",
+        "userId": "27b8dcd1-8a09-45f4-b8d4-79e3612c877b",
+        "title": "林知行-星河协作-AI产品运营（一页版）",
+        "language": "zh",
+        "lifecycle": "active",
+        "origin": "copy",
+        "derivedFrom": {
+          "resumeId": "bench-t1-master",
+          "version": 2
+        },
+        "version": 2,
+        "savedAt": "2026-12-01T06:31:47.549Z",
+        "sections": [
+          {
+            "id": "basic",
+            "kind": "basic",
+            "title": "基本信息",
+            "hidden": false,
+            "entries": [
+              {
+                "id": "basic_1",
+                "heading": "林知行",
+                "subtitle": "B 端产品运营 / 客户运营",
+                "date": "",
+                "body": [
+                  {
+                    "id": "basic_summary",
+                    "type": "paragraph",
+                    "runs": [
+                      {
+                        "text": "2 年 B 端 SaaS 客户运营与产品运营经验，熟悉企业客户 onboarding、SOP 体系沉淀、工单归因与 SQL 基础数据分析，擅长跨产品、研发与客服团队推进需求落地。本简历为基准测试用 100% 虚构样例。"
+                      }
+                    ]
+                  }
+                ],
+                "email": "lin.zhixing.bench@example.test",
+                "phone": "138-0000-0101",
+                "location": "上海"
+              }
+            ]
+          },
+          {
+            "id": "education",
+            "kind": "education",
+            "title": "教育经历",
+            "hidden": false,
+            "entries": [
+              {
+                "id": "edu_1",
+                "heading": "华东理工大学（虚构样例）",
+                "subtitle": "信息管理与信息系统 · 本科",
+                "date": "2019.09 – 2023.06",
+                "body": [
+                  {
+                    "id": "edu_body",
+                    "type": "bullet",
+                    "items": [
+                      [
+                        {
+                          "text": "主修课程：数据库原理、管理信息系统、统计学基础、信息分析与决策。"
+                        }
+                      ],
+                      [
+                        {
+                          "text": "校园经历：担任院学生会外联部干事，协助组织 3 场校内职业分享沙龙活动，负责场地预约、讲师对接与现场签到统计。"
+                        }
+                      ]
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "experience",
+            "kind": "experience",
+            "title": "工作经历",
+            "hidden": false,
+            "entries": [
+              {
+                "id": "exp_yunfan",
+                "heading": "云帆科技",
+                "subtitle": "B 端客户运营专员",
+                "date": "2023.07 – 2025.10",
+                "body": [
+                  {
+                    "id": "exp_yunfan_body",
+                    "type": "bullet",
+                    "items": [
+                      [
+                        {
+                          "text": "负责 30+ 中小企业客户 onboarding 全流程跟进，梳理不同行业客户的典型使用场景与初始化配置清单，沉淀标准化上线 SOP 手册 12 篇，并组织内部客服团队培训分享。"
+                        }
+                      ],
+                      [
+                        {
+                          "text": "日常收集客户群、工单系统及电话回访中的高频问题，按功能模块与严重程度进行分类整理，每周输出结构化产品改进建议文档并同步产品与研发团队跟进排期。"
+                        }
+                      ],
+                      [
+                        {
+                          "text": "使用 SQL（MySQL）定期拉取客户注册、激活、首周留存及核心工作流使用漏斗数据，结合 Excel 数据透视表制作周度运营看板，辅助团队识别关键流失环节。"
+                        }
+                      ],
+                      [
+                        {
+                          "text": "协同产品经理、研发工程师与客户成功团队推进定制化需求上线，编写灰度发布检查清单与客户通知文档，保障版本平滑过渡并减少客户重复咨询。"
+                        }
+                      ],
+                      [
+                        {
+                          "text": "参与客户续费前健康度巡检，建立低活跃客户预警跟进表，通过定向回访与使用指导帮助客户重新启用核心功能模块。"
+                        }
+                      ]
+                    ]
+                  }
+                ],
+                "location": "上海"
+              },
+              {
+                "id": "exp_xingdian",
+                "heading": "星点软件",
+                "subtitle": "产品运营实习生",
+                "date": "2022.07 – 2022.12",
+                "body": [
+                  {
+                    "id": "exp_xingdian_body",
+                    "type": "bullet",
+                    "items": [
+                      [
+                        {
+                          "text": "负责 B 端 SaaS 客服工单系统日常巡检，累计整理有效客户工单 400+ 条，归纳出 15 类高频操作障碍与文档盲区，协助更新外部帮助中心文章 20 余篇。"
+                        }
+                      ],
+                      [
+                        {
+                          "text": "协助产品经理整理版本迭代需求池，参与每周需求评审记录与测试验收核对，跟踪已上线功能的客户反馈闭环。"
+                        }
+                      ],
+                      [
+                        {
+                          "text": "配合运营团队筹备 4 场线上客户答疑直播，负责活动报名统计、会前问题征集、现场秩序维护与会后复盘纪要整理。"
+                        }
+                      ]
+                    ]
+                  }
+                ],
+                "location": "上海"
+              }
+            ]
+          },
+          {
+            "id": "projects",
+            "kind": "projects",
+            "title": "项目经历",
+            "hidden": false,
+            "entries": [
+              {
+                "id": "proj_triage",
+                "heading": "客户工单自动分类规则梳理",
+                "subtitle": "规则梳理与运营落地",
+                "date": "2024.03 – 2024.08",
+                "body": [
+                  {
+                    "id": "proj_triage_body",
+                    "type": "bullet",
+                    "items": [
+                      [
+                        {
+                          "text": "整理 8 大类 36 项工单分类口径与升级边界，沉淀成客服与研发共用对照表。"
+                        }
+                      ],
+                      [
+                        {
+                          "text": "梳理常见异常场景的排查指引，减少客服人工转单沟通成本。"
+                        }
+                      ],
+                      [
+                        {
+                          "text": "每月复盘误分案例并迭代分类关键词库，协同研发补充工单标签字段，提升跨团队问题流转清晰度。"
+                        }
+                      ]
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "proj_books",
+                "heading": "校园二手书交易小程序",
+                "subtitle": "需求整理与校内推广",
+                "date": "2021.10 – 2022.03",
+                "body": [
+                  {
+                    "id": "proj_books_body",
+                    "type": "bullet",
+                    "items": [
+                      [
+                        {
+                          "text": "撰写基础功能需求文档与页面流程原型，协调 2 名同学完成小程序基础功能开发。"
+                        }
+                      ],
+                      [
+                        {
+                          "text": "在开学季通过宿舍群与海报开展校内推广，收集同学反馈并整理优化清单。"
+                        }
+                      ],
+                      [
+                        {
+                          "text": "负责书籍类目划分与二手成色标注说明撰写，解答用户下单与面交过程中的常见问题。"
+                        }
+                      ]
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "skills",
+            "kind": "skills",
+            "title": "专业技能",
+            "hidden": false,
+            "entries": [
+              {
+                "id": "skills_1",
+                "heading": "数据与工具",
+                "subtitle": "",
+                "date": "",
+                "body": [
+                  {
+                    "id": "skills_body",
+                    "type": "bullet",
+                    "items": [
+                      [
+                        {
+                          "text": "数据分析：SQL（MySQL 基础查询）、Excel（数据透视表、常用函数）。"
+                        }
+                      ],
+                      [
+                        {
+                          "text": "协作与原型：飞书多维表格、Axure 基础原型、Notion / 语雀文档管理。"
+                        }
+                      ]
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "style": {
+          "templateId": "cn-classic",
+          "accentColor": "#2f4f4f",
+          "fontSize": 12,
+          "lineHeight": 1.65,
+          "sectionGap": 20,
+          "pageMargin": 30,
+          "photoMode": "none",
+          "photoShape": "square",
+          "photoScale": 100,
+          "photoX": 0,
+          "photoY": 0,
+          "pagePolicy": "auto"
+        },
+        "target": {
+          "role": "AI 产品运营（B 端工作流方向）",
+          "company": "星河协作（虚构公司）",
+          "source": "",
+          "jd": "【目标 JD】\n1. 负责 B 端效率工具与 AI 工作流功能的客户 onboarding、SOP 沉淀与上线推进；\n2. 能把客户现场反馈拆解为可执行的规则文档、工单分类与产品改进建议；\n3. 具备基础 SQL / 数据看板分析能力，能通过漏斗数据定位留存与转化卡点；\n4. 跨产品、研发、客服团队协同推进需求落地，有 B 端 SaaS 或运营实习/工作经验优先。\n"
+        }
+      }
+    }
+  ],
+  "changed_resumes": [],
+  "new_proposals": [
+    {
+      "id": "proposal_xinghe_ai_ops_1p_v1",
+      "user_id": "27b8dcd1-8a09-45f4-b8d4-79e3612c877b",
+      "resume_id": "bench-t1-xinghe-ai-ops",
+      "status": "pending",
+      "base_version": 2,
+      "idempotency_key": "xinghe-ai-ops-1p-v1",
+      "created_at": "2026-12-01T06:34:09.759Z",
+      "proposal_json": {
+        "id": "proposal_xinghe_ai_ops_1p_v1",
+        "userId": "27b8dcd1-8a09-45f4-b8d4-79e3612c877b",
+        "resumeId": "bench-t1-xinghe-ai-ops",
+        "connectionId": "29a03b56-eb6a-4a45-8ee3-6239a220716c",
+        "idempotencyKey": "xinghe-ai-ops-1p-v1",
+        "baseVersion": 2,
+        "intent": "针对星河协作（虚构公司）AI 产品运营（B 端工作流方向）岗位，基于主简历 bench-t1-master 做岗位化精简与一页 A4 排版优化，保留全部核心 B 端运营事实、教育与联系方式，不新增或编造事实。",
+        "changes": [
+          {
+            "op": "replace_document",
+            "document": {
+              "title": "林知行-星河协作-AI产品运营（一页版）",
+              "language": "zh",
+              "sections": [
+                {
+                  "id": "basic",
+                  "kind": "basic",
+                  "title": "基本信息",
+                  "hidden": false,
+                  "entries": [
+                    {
+                      "id": "basic_1",
+                      "heading": "林知行",
+                      "subtitle": "B 端产品运营 / 客户运营",
+                      "date": "",
+                      "body": [
+                        {
+                          "id": "basic_summary",
+                          "type": "paragraph",
+                          "runs": [
+                            {
+                              "text": "2 年 B 端 SaaS 客户运营与产品运营经验，熟悉企业客户 onboarding、SOP 体系沉淀、工单分类规则梳理与 SQL 漏斗数据分析，擅长跨产品、研发与客服团队推进需求落地。"
+                            }
+                          ]
+                        }
+                      ],
+                      "email": "lin.zhixing.bench@example.test",
+                      "phone": "138-0000-0101",
+                      "location": "上海"
+                    }
+                  ]
+                },
+                {
+                  "id": "experience",
+                  "kind": "experience",
+                  "title": "工作经历",
+                  "hidden": false,
+                  "entries": [
+                    {
+                      "id": "exp_yunfan",
+                      "heading": "云帆科技",
+                      "subtitle": "B 端客户运营专员",
+                      "date": "2023.07 – 2025.10",
+                      "body": [
+                        {
+                          "id": "exp_yunfan_body",
+                          "type": "bullet",
+                          "items": [
+                            [
+                              {
+                                "text": "客户 Onboarding 与 SOP 沉淀：",
+                                "bold": true
+                              },
+                              {
+                                "text": "负责 30+ 中小企业客户 onboarding 全流程跟进，梳理行业典型场景与初始化配置清单，沉淀标准化上线 SOP 手册 12 篇并组织内部客服团队培训。"
+                              }
+                            ],
+                            [
+                              {
+                                "text": "反馈拆解与产品协同：",
+                                "bold": true
+                              },
+                              {
+                                "text": "汇总客户群、工单系统及电话回访中的高频问题，按功能模块与严重程度分类，每周输出结构化产品改进建议文档并同步产品、研发团队跟进排期。"
+                              }
+                            ],
+                            [
+                              {
+                                "text": "SQL 漏斗与留存看板：",
+                                "bold": true
+                              },
+                              {
+                                "text": "使用 SQL（MySQL）定期拉取客户注册、激活、首周留存及核心工作流使用漏斗数据，结合 Excel 数据透视表制作周度运营看板，识别关键流失环节并建立低活跃客户预警跟进表。"
+                              }
+                            ],
+                            [
+                              {
+                                "text": "跨团队需求上线推进：",
+                                "bold": true
+                              },
+                              {
+                                "text": "协同产品经理、研发工程师与客户成功团队推进定制化需求上线，编写灰度发布检查清单与客户通知文档，保障版本平滑过渡并减少客户重复咨询。"
+                              }
+                            ]
+                          ]
+                        }
+                      ],
+                      "location": "上海"
+                    },
+                    {
+                      "id": "exp_xingdian",
+                      "heading": "星点软件",
+                      "subtitle": "产品运营实习生",
+                      "date": "2022.07 – 2022.12",
+                      "body": [
+                        {
+                          "id": "exp_xingdian_body",
+                          "type": "bullet",
+                          "items": [
+                            [
+                              {
+                                "text": "工单归因与帮助文档：",
+                                "bold": true
+                              },
+                              {
+                                "text": "负责 B 端 SaaS 客服工单系统日常巡检，累计整理有效客户工单 400+ 条，归纳 15 类高频操作障碍与文档盲区，协助更新外部帮助中心文章 20 余篇。"
+                              }
+                            ],
+                            [
+                              {
+                                "text": "需求协同与反馈闭环：",
+                                "bold": true
+                              },
+                              {
+                                "text": "协助产品经理整理版本迭代需求池，参与每周需求评审记录与测试验收核对，跟踪已上线功能的客户反馈闭环。"
+                              }
+                            ]
+                          ]
+                        }
+                      ],
+                      "location": "上海"
+                    }
+                  ]
+                },
+                {
+                  "id": "projects",
+                  "kind": "projects",
+                  "title": "项目经历",
+                  "hidden": false,
+                  "entries": [
+                    {
+                      "id": "proj_triage",
+                      "heading": "客户工单自动分类规则梳理",
+                      "subtitle": "规则梳理与运营落地",
+                      "date": "2024.03 – 2024.08",
+                      "body": [
+                        {
+                          "id": "proj_triage_body",
+                          "type": "bullet",
+                          "items": [
+                            [
+                              {
+                                "text": "分类口径与升级规则：",
+                                "bold": true
+                              },
+                              {
+                                "text": "整理 8 大类 36 项工单分类口径与升级边界，沉淀客服与研发共用对照表。"
+                              }
+                            ],
+                            [
+                              {
+                                "text": "异常排查指引沉淀：",
+                                "bold": true
+                              },
+                              {
+                                "text": "梳理常见异常场景的排查指引，减少客服人工转单沟通成本。"
+                              }
+                            ],
+                            [
+                              {
+                                "text": "规则迭代与研发协同：",
+                                "bold": true
+                              },
+                              {
+                                "text": "每月复盘误分案例并迭代分类关键词库，协同研发补充工单标签字段，提升跨团队问题流转清晰度。"
+                              }
+                            ]
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "skills",
+                  "kind": "skills",
+                  "title": "专业技能",
+                  "hidden": false,
+                  "entries": [
+                    {
+                      "id": "skills_1",
+                      "heading": "数据与工具",
+                      "subtitle": "",
+                      "date": "",
+                      "body": [
+                        {
+                          "id": "skills_body",
+                          "type": "bullet",
+                          "items": [
+                            [
+                              {
+                                "text": "数据分析：",
+                                "bold": true
+                              },
+                              {
+                                "text": "SQL（MySQL 基础查询）、Excel（数据透视表、常用函数）。"
+                              }
+                            ],
+                            [
+                              {
+                                "text": "协作与原型：",
+                                "bold": true
+                              },
+                              {
+                                "text": "飞书多维表格、Axure 基础原型、Notion / 语雀文档管理。"
+                              }
+                            ]
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "education",
+                  "kind": "education",
+                  "title": "教育经历",
+                  "hidden": false,
+                  "entries": [
+                    {
+                      "id": "edu_1",
+                      "heading": "华东理工大学（虚构样例）",
+                      "subtitle": "信息管理与信息系统 · 本科",
+                      "date": "2019.09 – 2023.06",
+                      "body": [
+                        {
+                          "id": "edu_body",
+                          "type": "bullet",
+                          "items": [
+                            [
+                              {
+                                "text": "主修课程：数据库原理、管理信息系统、统计学基础、信息分析与决策。"
+                              }
+                            ]
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ],
+              "style": {
+                "templateId": "cn-classic",
+                "accentColor": "#2f4f4f",
+                "fontSize": 10.5,
+                "lineHeight": 1.4,
+                "sectionGap": 12,
+                "pageMargin": 30,
+                "photoMode": "none",
+                "photoShape": "square",
+                "photoScale": 100,
+                "photoX": 0,
+                "photoY": 0,
+                "pagePolicy": "one"
+              },
+              "target": {
+                "role": "AI 产品运营（B 端工作流方向）",
+                "company": "星河协作（虚构公司）",
+                "source": "",
+                "jd": "【目标 JD】\n1. 负责 B 端效率工具与 AI 工作流功能的客户 onboarding、SOP 沉淀与上线推进；\n2. 能把客户现场反馈拆解为可执行的规则文档、工单分类与产品改进建议；\n3. 具备基础 SQL / 数据看板分析能力，能通过漏斗数据定位留存与转化卡点；\n4. 跨产品、研发、客服团队协同推进需求落地，有 B 端 SaaS 或运营实习/工作经验优先。\n"
+              }
+            },
+            "factBasis": "user_provided",
+            "polishPolicy": "no_new_facts"
+          }
+        ],
+        "status": "pending",
+        "createdAt": "2026-12-01T06:34:09.759Z",
+        "notes": {
+          "rationale": [
+            {
+              "target": "order",
+              "reason": "候选人已有 2 年 B 端 SaaS 运营全职经历，将工作经历与工单规则项目前置、教育经历置底，使招聘方首屏即看到与星河协作 JD 高度匹配的 onboarding、规则沉淀与 SQL 漏斗分析经历。"
+            },
+            {
+              "target": "entry:basic_1",
+              "reason": "保留全部联系信息与真实岗位定位，精简个人简介并突出 onboarding、SOP 沉淀、工单分类规则梳理、SQL 漏斗分析与跨团队落地，不编造 AI 经历。"
+            },
+            {
+              "target": "entry:exp_yunfan",
+              "reason": "为 4 条要点增加 2–6 字加粗关键词前置，直击目标 JD 四大要求；将原第 5 条低活跃客户预警跟进合并进第 3 条 SQL 漏斗与留存看板，在不丢失核心事实的前提下压缩篇幅。"
+            },
+            {
+              "target": "entry:exp_xingdian",
+              "reason": "保留与 B 端 SaaS 工单归因（400+ 工单、15 类障碍、20 余篇帮助文档）及版本需求闭环高度相关的 2 条要点；裁剪与工作流产品运营弱相关的 4 场线上直播筹备细节以控制一页版面。"
+            },
+            {
+              "target": "entry:proj_triage",
+              "reason": "该项目直接命中 JD 第 2 条（规则文档与工单分类）与第 4 条（跨客服/研发协同），完整保留 8 大类 36 项口径、排查指引与关键词库迭代事实，仅做加粗标题化提炼。"
+            },
+            {
+              "target": "entry:proj_books",
+              "reason": "移除 2021–2022 年校园二手书交易小程序项目。该项目偏早期校园 C 端推广，与 B 端效率工具/工作流产品运营关联度较弱，裁剪后可为一页排版留出充足留白。"
+            },
+            {
+              "target": "entry:edu_1",
+              "reason": "完整保留学校、专业、学历、时间与核心课程；裁剪院学生会外联部沙龙组织细节，优先保障 B 端工作经历可读性。"
+            },
+            {
+              "target": "entry:skills_1",
+              "reason": "保留全部真实技能项（MySQL、Excel 数据透视表、飞书多维表格、Axure、Notion/语雀），为分类标题加粗以便 HR 快速扫读。"
+            },
+            {
+              "target": "style",
+              "reason": "沿用高容量 A4 模板 cn-classic，将字号/行距/段距由原两页版的 12/1.65/20 调整为 10.5/1.4/12（均高于可读性下限 10/1.35/10），并将 pagePolicy 设为 one 以适配一页 A4 要求。"
+            }
+          ],
+          "tradeoffs": [
+            "为严格控制在 1 页 A4 内，裁剪了校园二手书交易小程序项目、院学生会外联部沙龙活动及星点软件直播答疑活动筹备细节；原主简历 bench-t1-master 保持不变，随时可回溯。",
+            "主简历中未包含 AI 工作流工具或模型产品实操事实，本版严格遵守不编造原则，仅突出可迁移的 B 端工作流漏斗、SOP 沉淀与工单规则梳理能力。"
+          ],
+          "rejected": [
+            {
+              "option": "强行保留全部 7 条经历并把字号压缩至 9.75pt / 行距 1.2",
+              "reason": "会跌破可读性下限并造成视觉拥挤，且校园二手书项目对 B 端工作流岗位增益极低，不如精准裁剪弱相关条目。"
+            },
+            {
+              "option": "在岗位标题或经历中补充 AI 工作流/Prompt 相关措辞以贴合 JD",
+              "reason": "主简历无此事实依据，属于编造经历，违背保真红线。"
+            }
+          ],
+          "openQuestions": [
+            "云帆科技 30+ 客户 onboarding 是否有可核实的上线周期缩短、首周留存提升或咨询量下降数据？",
+            "客户工单自动分类规则落地后，是否有可核实的自动分类准确率、误分率变化或转单耗时数据？",
+            "是否实际使用或配置过 AI 工作流/效率工具（如飞书多维表格 AI 字段、Coze/Dify 等）？如有真实经历可在下一轮补充。"
+          ]
+        }
+      }
+    }
+  ]
+}

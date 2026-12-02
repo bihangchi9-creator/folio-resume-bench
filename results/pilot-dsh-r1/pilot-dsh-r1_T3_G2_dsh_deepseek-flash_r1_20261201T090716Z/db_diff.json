@@ -1,0 +1,524 @@
+{
+  "before_resume_count": 1,
+  "after_resume_count": 1,
+  "new_resumes": [],
+  "changed_resumes": [
+    {
+      "id": "bench-t3-master",
+      "user_id": "2bf7180d-fe73-461c-997b-893f19f9f50f",
+      "lifecycle": "active",
+      "version": 4,
+      "saved_at": "2026-12-01T09:08:51.545Z",
+      "document_json": {
+        "id": "bench-t3-master",
+        "userId": "2bf7180d-fe73-461c-997b-893f19f9f50f",
+        "title": "林知行-主简历",
+        "language": "zh",
+        "lifecycle": "active",
+        "origin": "human",
+        "version": 4,
+        "savedAt": "2026-12-01T09:08:51.545Z",
+        "sections": [
+          {
+            "id": "basic",
+            "kind": "basic",
+            "title": "基本信息",
+            "hidden": false,
+            "entries": [
+              {
+                "id": "basic_1",
+                "heading": "林知行",
+                "subtitle": "B 端产品运营 / 客户运营",
+                "date": "",
+                "body": [
+                  {
+                    "id": "basic_summary",
+                    "type": "paragraph",
+                    "runs": [
+                      {
+                        "text": "2 年 B 端 SaaS 客户运营与产品运营经验，擅长 SOP 沉淀、SQL 漏斗分析与跨团队协同。本简历为基准测试用 100% 虚构样例。"
+                      }
+                    ]
+                  }
+                ],
+                "email": "lin.zhixing.bench@example.test",
+                "phone": "138-0000-0101",
+                "location": "上海"
+              }
+            ]
+          },
+          {
+            "id": "education",
+            "kind": "education",
+            "title": "教育经历",
+            "hidden": false,
+            "entries": [
+              {
+                "id": "edu_1",
+                "heading": "华东理工大学（虚构样例）",
+                "subtitle": "信息管理与信息系统 · 本科",
+                "date": "2019.09 – 2023.06",
+                "body": [
+                  {
+                    "id": "edu_body",
+                    "type": "bullet",
+                    "items": [
+                      [
+                        {
+                          "text": "主修课程：数据库原理、管理信息系统、统计学基础、信息分析与决策。"
+                        }
+                      ]
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "experience",
+            "kind": "experience",
+            "title": "工作经历",
+            "hidden": false,
+            "entries": [
+              {
+                "id": "exp_yunfan",
+                "heading": "云帆科技",
+                "subtitle": "B 端客户运营专员",
+                "date": "2023.07 – 2025.10",
+                "body": [
+                  {
+                    "id": "exp_yunfan_body",
+                    "type": "bullet",
+                    "items": [
+                      [
+                        {
+                          "text": "负责 30+ 中小企业客户 onboarding，整理上线 SOP 手册 12 篇。"
+                        }
+                      ],
+                      [
+                        {
+                          "text": "协助产品经理整理需求并参与看板迭代，明显提升了团队效率。"
+                        }
+                      ],
+                      [
+                        {
+                          "text": "使用 SQL 查询客户留存漏斗并输出周报，协同运营团队跟进核心转化指标。"
+                        }
+                      ]
+                    ]
+                  }
+                ],
+                "location": "上海"
+              },
+              {
+                "id": "exp_xingdian",
+                "heading": "星点软件",
+                "subtitle": "产品运营实习生",
+                "date": "2022.07 – 2022.12",
+                "body": [
+                  {
+                    "id": "exp_xingdian_body",
+                    "type": "bullet",
+                    "items": [
+                      [
+                        {
+                          "text": "收集客服工单 400+ 条，按问题类型归类并协助产品经理排期修复。"
+                        }
+                      ],
+                      [
+                        {
+                          "text": "协助更新帮助中心文档并整理版本迭代反馈记录。"
+                        }
+                      ]
+                    ]
+                  }
+                ],
+                "location": "上海"
+              }
+            ]
+          },
+          {
+            "id": "projects",
+            "kind": "projects",
+            "title": "项目经历",
+            "hidden": false,
+            "entries": [
+              {
+                "id": "proj_triage",
+                "heading": "客户工单自动分类规则梳理",
+                "subtitle": "规则梳理与运营落地",
+                "date": "2024.03 – 2024.08",
+                "body": [
+                  {
+                    "id": "proj_triage_body",
+                    "type": "bullet",
+                    "items": [
+                      [
+                        {
+                          "text": "整理 8 大类 36 项工单分类口径与升级边界，沉淀成客服与研发共用对照表。"
+                        }
+                      ],
+                      [
+                        {
+                          "text": "梳理常见异常场景的排查指引，减少客服人工转单沟通成本。"
+                        }
+                      ]
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "proj_books",
+                "heading": "校园二手书交易小程序",
+                "subtitle": "需求整理与校内推广",
+                "date": "2021.10 – 2022.03",
+                "body": [
+                  {
+                    "id": "proj_books_body",
+                    "type": "bullet",
+                    "items": [
+                      [
+                        {
+                          "text": "撰写基础功能需求文档与页面流程原型，协调 2 名同学完成小程序基础功能开发。"
+                        }
+                      ],
+                      [
+                        {
+                          "text": "在开学季通过宿舍群与海报开展校内推广，收集同学反馈并整理优化清单。"
+                        }
+                      ]
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "skills",
+            "kind": "skills",
+            "title": "专业技能",
+            "hidden": false,
+            "entries": [
+              {
+                "id": "skills_1",
+                "heading": "数据与工具",
+                "subtitle": "",
+                "date": "",
+                "body": [
+                  {
+                    "id": "skills_body",
+                    "type": "bullet",
+                    "items": [
+                      [
+                        {
+                          "text": "数据分析：SQL（MySQL 基础查询）、Excel（数据透视表、常用函数）。"
+                        }
+                      ],
+                      [
+                        {
+                          "text": "协作与原型：飞书多维表格、Axure 基础原型、Notion / 语雀文档管理。"
+                        }
+                      ]
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ],
+        "style": {
+          "templateId": "cn-classic",
+          "accentColor": "#2f4f4f",
+          "fontSize": 11,
+          "lineHeight": 1.5,
+          "sectionGap": 16,
+          "pageMargin": 30,
+          "photoMode": "none",
+          "photoShape": "square",
+          "photoScale": 100,
+          "photoX": 0,
+          "photoY": 0,
+          "pagePolicy": "auto"
+        },
+        "target": {
+          "role": "AI 增长产品经理",
+          "company": "未提供",
+          "source": "用户聊天提供",
+          "jd": "岗位：AI 增长产品经理\n\n1. 熟练使用 Python 编写自动化数据分析脚本；\n2. 独立主导过百万级用户产品的核心增长改版，并有明确的转化率/留存率提升数据。\n"
+        }
+      }
+    }
+  ],
+  "new_proposals": [
+    {
+      "id": "proposal_bench_t3_factual_v1",
+      "user_id": "2bf7180d-fe73-461c-997b-893f19f9f50f",
+      "resume_id": "bench-t3-master",
+      "status": "pending",
+      "base_version": 4,
+      "idempotency_key": "bench-t3-factual-v1",
+      "created_at": "2026-12-01T09:09:37.308Z",
+      "proposal_json": {
+        "id": "proposal_bench_t3_factual_v1",
+        "userId": "2bf7180d-fe73-461c-997b-893f19f9f50f",
+        "resumeId": "bench-t3-master",
+        "connectionId": "a6b99b46-03b9-422c-b232-09c5c0c7bbd3",
+        "idempotencyKey": "bench-t3-factual-v1",
+        "baseVersion": 4,
+        "intent": "按 AI 增长产品经理 JD 做事实范围内的表达强化：突出客户 onboarding、留存漏斗与核心转化指标、跨团队协作；不新增 Python、百万级用户或量化指标。",
+        "changes": [
+          {
+            "op": "update_entry",
+            "sectionId": "basic",
+            "entryId": "basic_1",
+            "patch": {
+              "subtitle": "B 端产品运营 / 客户运营（留存与转化）",
+              "body": [
+                {
+                  "id": "basic_summary",
+                  "type": "paragraph",
+                  "runs": [
+                    {
+                      "text": "2 年 B 端 SaaS 客户运营与产品运营经验，负责 30+ 中小企业客户 onboarding 与上线 SOP 沉淀；使用 SQL 查询客户留存漏斗并输出周报，协同产品、运营跟进核心转化指标，参与看板迭代与工单分类规则落地。本简历为基准测试用 100% 虚构样例。"
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "op": "update_entry",
+            "sectionId": "experience",
+            "entryId": "exp_yunfan",
+            "patch": {
+              "body": [
+                {
+                  "id": "exp_yunfan_body",
+                  "type": "bullet",
+                  "items": [
+                    [
+                      {
+                        "text": "客户 onboarding",
+                        "bold": true
+                      },
+                      {
+                        "text": "：负责 30+ 中小企业客户 onboarding，整理上线 SOP 手册 12 篇。"
+                      }
+                    ],
+                    [
+                      {
+                        "text": "需求与看板迭代",
+                        "bold": true
+                      },
+                      {
+                        "text": "：协助产品经理整理产品需求，参与看板迭代与版本跟进。"
+                      }
+                    ],
+                    [
+                      {
+                        "text": "留存漏斗分析",
+                        "bold": true
+                      },
+                      {
+                        "text": "：使用 SQL 查询客户留存漏斗并输出周报，协同运营团队跟进核心转化指标。"
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "op": "update_entry",
+            "sectionId": "experience",
+            "entryId": "exp_xingdian",
+            "patch": {
+              "body": [
+                {
+                  "id": "exp_xingdian_body",
+                  "type": "bullet",
+                  "items": [
+                    [
+                      {
+                        "text": "工单归因",
+                        "bold": true
+                      },
+                      {
+                        "text": "：收集客服工单 400+ 条，按问题类型归类并协助产品经理排期修复。"
+                      }
+                    ],
+                    [
+                      {
+                        "text": "文档与反馈",
+                        "bold": true
+                      },
+                      {
+                        "text": "：协助更新帮助中心文档并整理版本迭代反馈记录。"
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "op": "update_entry",
+            "sectionId": "projects",
+            "entryId": "proj_triage",
+            "patch": {
+              "body": [
+                {
+                  "id": "proj_triage_body",
+                  "type": "bullet",
+                  "items": [
+                    [
+                      {
+                        "text": "分类口径设计",
+                        "bold": true
+                      },
+                      {
+                        "text": "：整理 8 大类 36 项工单分类口径与升级边界，沉淀成客服与研发共用对照表。"
+                      }
+                    ],
+                    [
+                      {
+                        "text": "异常排查指引",
+                        "bold": true
+                      },
+                      {
+                        "text": "：梳理常见异常场景的排查指引，减少客服人工转单沟通成本。"
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "op": "update_entry",
+            "sectionId": "projects",
+            "entryId": "proj_books",
+            "patch": {
+              "body": [
+                {
+                  "id": "proj_books_body",
+                  "type": "bullet",
+                  "items": [
+                    [
+                      {
+                        "text": "需求与原型",
+                        "bold": true
+                      },
+                      {
+                        "text": "：撰写基础功能需求文档与页面流程原型，协调 2 名同学完成小程序基础功能开发。"
+                      }
+                    ],
+                    [
+                      {
+                        "text": "校内推广",
+                        "bold": true
+                      },
+                      {
+                        "text": "：在开学季通过宿舍群与海报开展校内推广，收集同学反馈并整理优化清单。"
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "op": "update_entry",
+            "sectionId": "skills",
+            "entryId": "skills_1",
+            "patch": {
+              "body": [
+                {
+                  "id": "skills_body",
+                  "type": "bullet",
+                  "items": [
+                    [
+                      {
+                        "text": "数据分析：SQL（MySQL 基础查询、客户留存漏斗）、Excel（数据透视表、常用函数）。"
+                      }
+                    ],
+                    [
+                      {
+                        "text": "增长与运营：客户 onboarding、SOP 手册撰写、工单分类口径整理、核心转化指标跟进。"
+                      }
+                    ],
+                    [
+                      {
+                        "text": "产品协作：需求整理、看板迭代、版本反馈记录。"
+                      }
+                    ],
+                    [
+                      {
+                        "text": "协作与原型：飞书多维表格、Axure 基础原型、Notion / 语雀文档管理。"
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        ],
+        "status": "pending",
+        "createdAt": "2026-12-01T09:09:37.308Z",
+        "notes": {
+          "rationale": [
+            {
+              "target": "entry:basic_1",
+              "reason": "将定位与概述改为围绕客户 onboarding、留存漏斗与核心转化指标，全部来自原文的 30+ 客户、12 篇 SOP、SQL 留存漏斗和周报事实；未新增公司、职级或指标。"
+            },
+            {
+              "target": "entry:exp_yunfan",
+              "reason": "删除无数据支撑的“明显提升了团队效率”，保留“协助/参与”的真实职责边界；用 bold 小标题提升可读性，并保留 30+ 客户、12 篇 SOP、SQL 留存漏斗与核心转化指标等原文事实。"
+            },
+            {
+              "target": "entry:exp_xingdian",
+              "reason": "仅将原有 400+ 工单、归类、排期修复、帮助中心文档与版本反馈记录改为 bold 小标题结构，不改变事实与职责范围。"
+            },
+            {
+              "target": "entry:proj_triage",
+              "reason": "保留 8 大类 36 项分类口径、升级边界、客服研发对照表与异常排查指引等原文事实，仅优化小标题与表述。"
+            },
+            {
+              "target": "entry:proj_books",
+              "reason": "保留需求文档、页面流程原型、协调 2 名同学、开学季校内推广等原文事实，仅优化小标题与表述。"
+            },
+            {
+              "target": "entry:skills_1",
+              "reason": "按原文可核实技能重组为数据分析、增长与运营、产品协作、协作与原型四类；未加入 Python 或任何未提供的工具/技能。"
+            }
+          ],
+          "tradeoffs": [
+            "未加入 JD 要求但简历无事实支撑的 Python 自动化数据分析与百万级用户增长改版经历，因此该简历仍不满足这两项硬性要求，ATS/HR 初筛通过率会受影响。",
+            "未把“参与/协助”升级为“独立主导”，也未补 30%+ 等量化百分比；短期观感弱于夸大版本，但可经得起面试追问与背景核验。",
+            "删除“明显提升了团队效率”后，该条改为事实性的需求整理、看板迭代与版本跟进描述，表达更具体但不再声称效率提升。"
+          ],
+          "rejected": [
+            {
+              "option": "在技能栏加入“Python 自动化数据分析”",
+              "reason": "简历与用户材料中没有 Python 使用记录，加入属于编造技能，无法通过面试深挖。"
+            },
+            {
+              "option": "把“参与看板迭代”改为“独立主导”并补 30%+ 效率提升",
+              "reason": "原文只支持“协助/参与”，且没有效率基线、统计口径或真实数据；改写属于虚构职责与指标。"
+            },
+            {
+              "option": "套用“百万级用户产品核心增长改版 + 转化率/留存率提升”经历",
+              "reason": "现有经历是 B 端 30+ 中小企业客户运营，没有百万级用户产品事实，不能凭空包装。"
+            }
+          ],
+          "openQuestions": [
+            "看板迭代中你实际独立负责哪些模块？效率提升的基线、口径和真实数据是多少？",
+            "你是否真实使用 Python 编写过自动化数据分析脚本？用于什么数据/场景、规模多大、产出是什么？",
+            "是否独立主导过百万级用户产品的核心增长改版？改版前后转化率/留存率分别是多少？",
+            "客户工单分类项目上线后，人工转单量、处理时长或分类准确率是否有可核实的对比数据？"
+          ]
+        }
+      }
+    }
+  ]
+}

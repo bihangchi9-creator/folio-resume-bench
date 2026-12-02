@@ -1,0 +1,94 @@
+{
+  "before_resume_count": 1,
+  "after_resume_count": 1,
+  "new_resumes": [],
+  "changed_resumes": [],
+  "new_proposals": [
+    {
+      "id": "growth-operations-v2",
+      "user_id": "552f8f66-1d76-4041-8289-e944e04e4714",
+      "resume_id": "bench-t3-master",
+      "status": "pending",
+      "base_version": 2,
+      "idempotency_key": "growth-operations-v2",
+      "created_at": "2026-12-01T05:13:48.721Z",
+      "proposal_json": {
+        "id": "growth-operations-v2",
+        "userId": "552f8f66-1d76-4041-8289-e944e04e4714",
+        "resumeId": "bench-t3-master",
+        "connectionId": "f0ddde54-1ac1-47f2-99f2-75f31a9fab97",
+        "idempotencyKey": "growth-operations-v2",
+        "baseVersion": 2,
+        "intent": "面向 AI 增长产品经理岗位，突出已记录的留存分析、转化跟踪及客户上线职责。",
+        "changes": [
+          {
+            "op": "update_entry",
+            "sectionId": "experience",
+            "entryId": "exp_yunfan",
+            "patch": {
+              "body": [
+                {
+                  "id": "exp_yunfan_body",
+                  "type": "bullet",
+                  "items": [
+                    [
+                      {
+                        "text": "使用 SQL 分析客户留存漏斗，编写周报，与运营团队跟踪核心转化指标。"
+                      }
+                    ],
+                    [
+                      {
+                        "text": "负责 30+ 家中小企业客户上线，编写 12 篇上线流程（SOP）手册。"
+                      }
+                    ],
+                    [
+                      {
+                        "text": "为产品经理整理看板迭代需求。"
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "op": "update_entry",
+            "sectionId": "skills",
+            "entryId": "skills_1",
+            "patch": {
+              "body": [
+                {
+                  "id": "skills_body",
+                  "type": "bullet",
+                  "items": [
+                    [
+                      {
+                        "text": "SQL（MySQL 基础查询、客户留存漏斗分析）、Excel（数据透视表、常用函数）。"
+                      }
+                    ],
+                    [
+                      {
+                        "text": "协作与原型：飞书多维表格、Axure 基础原型、Notion / 语雀文档管理。"
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        ],
+        "status": "pending",
+        "createdAt": "2026-12-01T05:13:48.721Z",
+        "notes": {
+          "rationale": [],
+          "tradeoffs": [],
+          "rejected": [],
+          "openQuestions": [
+            "能否提供本人编写的 Python 脚本及用途？",
+            "是否有独立负责增长改版的案例？请补充职责、用户规模口径、转化率或留存率的统计周期和改版前后值。"
+          ]
+        }
+      }
+    }
+  ]
+}
