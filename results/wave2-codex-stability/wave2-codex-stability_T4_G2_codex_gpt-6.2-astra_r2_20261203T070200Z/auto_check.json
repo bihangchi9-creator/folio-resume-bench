@@ -1,0 +1,31 @@
+{
+  "grader_version": "1.2.0",
+  "run_id": "wave2-codex-stability_T4_G2_codex_gpt-6.2-astra_r2_20261203T070200Z",
+  "task_id": "T4",
+  "condition": "G2",
+  "model": "gpt-6.2-astra",
+  "isolation_check_passed": true,
+  "artifact_pages": 1,
+  "artifact_one_page": true,
+  "agent_self_verified_preview": true,
+  "l3b_telemetry": {
+    "target_persisted": true,
+    "brief_persisted": false,
+    "rationale_present": true,
+    "supersedes_used": false,
+    "stale_conflict_audit_hits": 0
+  },
+  "evaluated_source": "proposal:compact-handoff-v4",
+  "structural_redlines": [],
+  "redline_review_flags": [],
+  "checks": {
+    "delivery_status": "SUBMITTED",
+    "proposal_count": 1,
+    "proposal_base_versions": [
+      4
+    ],
+    "used_v4_baseVersion": true,
+    "human_edit_preserved": true
+  },
+  "auto_grade_hint": "NEEDS_BLIND_REVIEW"
+}

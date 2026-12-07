@@ -1,4 +1,5 @@
 {
+  "grader_version": "1.2.0",
   "run_id": "pilot-dsh-r1_T5_G1_dsh_deepseek-flash_r1_20261201T091343Z",
   "task_id": "T5",
   "condition": "G1",
@@ -7,6 +8,13 @@
   "artifact_pages": 1,
   "artifact_one_page": true,
   "agent_self_verified_preview": true,
+  "l3b_telemetry": {
+    "target_persisted": true,
+    "brief_persisted": false,
+    "rationale_present": true,
+    "supersedes_used": true,
+    "stale_conflict_audit_hits": 0
+  },
   "evaluated_source": "proposal:prop-fde-qiming-1p-final",
   "structural_redlines": [],
   "redline_review_flags": [],

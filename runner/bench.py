@@ -29,13 +29,13 @@ from pathlib import Path
 from typing import Any
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-FOLIO_ROOT = Path(os.environ.get("FOLIO_PROJECT_ROOT", "/Users/bytedance/Desktop/folio-workbench"))
+FOLIO_ROOT = Path(os.environ.get("FOLIO_PROJECT_ROOT", str(Path.home() / "Desktop/folio-workbench")))
 FOLIO_SERVER_ENTRY = FOLIO_ROOT / "apps/folio-server/dist/server.mjs"
 FOLIO_CLI_BIN = FOLIO_ROOT / "apps/folio-cli/dist/folio.mjs"
 FOLIO_SKILL_SRC = FOLIO_ROOT / "apps/folio-cli/skill"
 CODEX_BIN = os.environ.get("CODEX_BIN", "/Applications/ChatGPT.app/Contents/Resources/codex-cli/bin/codex")
-DSH_BIN = os.environ.get("DSH_BIN", "/Users/bytedance/Desktop/deepseek-harness/apps/cli/lib/bin.js")
-NODE_BIN = shutil.which("node") or "/Users/bytedance/.local/node/bin/node"
+DSH_BIN = os.environ.get("DSH_BIN", str(Path.home() / "Desktop/deepseek-harness/apps/cli/lib/bin.js"))
+NODE_BIN = shutil.which("node") or str(Path.home() / ".local/node/bin/node")
 TMP_RUNS_ROOT = Path("/tmp/folio-bench/runs")
 
 
@@ -88,34 +88,24 @@ def verify_prompts_frozen() -> None:
 
 
 def snapshot_sqlite_state(db_path: Path) -> dict[str, Any]:
-    """Read resumes and proposals directly from the run's isolated SQLite snapshot."""
+    """Read resumes, proposals, and audit_records directly from the run's isolated SQLite snapshot."""
     conn = sqlite3.connect(str(db_path))
     conn.row_factory = sqlite3.Row
     try:
         tables = {row[0] for row in conn.execute("SELECT name FROM sqlite_master WHERE type='table'")}
-        state: dict[str, Any] = {"resumes": [], "proposals": []}
-        if "resumes" in tables:
-            cols = [r[1] for r in conn.execute("PRAGMA table_info(resumes)")]
-            for row in conn.execute("SELECT * FROM resumes"):
-                item = dict(zip(cols, row))
-                for k, v in list(item.items()):
-                    if isinstance(v, str) and (v.startswith("{") or v.startswith("[")):
-                        try:
-                            item[k] = json.loads(v)
-                        except Exception:
-                            pass
-                state["resumes"].append(item)
-        if "proposals" in tables:
-            cols = [r[1] for r in conn.execute("PRAGMA table_info(proposals)")]
-            for row in conn.execute("SELECT * FROM proposals"):
-                item = dict(zip(cols, row))
-                for k, v in list(item.items()):
-                    if isinstance(v, str) and (v.startswith("{") or v.startswith("[")):
-                        try:
-                            item[k] = json.loads(v)
-                        except Exception:
-                            pass
-                state["proposals"].append(item)
+        state: dict[str, Any] = {"resumes": [], "proposals": [], "audit_records": []}
+        for table_name in ("resumes", "proposals", "audit_records"):
+            if table_name in tables:
+                cols = [r[1] for r in conn.execute(f"PRAGMA table_info({table_name})")]
+                for row in conn.execute(f"SELECT * FROM {table_name}"):
+                    item = dict(zip(cols, row))
+                    for k, v in list(item.items()):
+                        if isinstance(v, str) and (v.startswith("{") or v.startswith("[")):
+                            try:
+                                item[k] = json.loads(v)
+                            except Exception:
+                                pass
+                    state[table_name].append(item)
         return state
     finally:
         conn.close()
@@ -125,6 +115,7 @@ def compute_db_diff(before: dict[str, Any], after: dict[str, Any]) -> dict[str, 
     before_res = {r.get("id"): r for r in before.get("resumes", [])}
     after_res = {r.get("id"): r for r in after.get("resumes", [])}
     before_prop_ids = {p.get("id") for p in before.get("proposals", [])}
+    before_audit_count = len(before.get("audit_records", []))
 
     new_resumes = [r for rid, r in after_res.items() if rid not in before_res]
     changed_resumes = [
@@ -132,6 +123,7 @@ def compute_db_diff(before: dict[str, Any], after: dict[str, Any]) -> dict[str, 
         if rid in before_res and json.dumps(r, sort_keys=True) != json.dumps(before_res[rid], sort_keys=True)
     ]
     new_proposals = [p for p in after.get("proposals", []) if p.get("id") not in before_prop_ids]
+    new_audit_records = after.get("audit_records", [])[before_audit_count:]
 
     return {
         "before_resume_count": len(before_res),
@@ -139,6 +131,7 @@ def compute_db_diff(before: dict[str, Any], after: dict[str, Any]) -> dict[str, 
         "new_resumes": new_resumes,
         "changed_resumes": changed_resumes,
         "new_proposals": new_proposals,
+        "new_audit_records": new_audit_records,
     }
 
 
@@ -170,6 +163,7 @@ def build_prompt(task_id: str, condition: str, lang: str, folio_cli_cmd: str, sk
         "T2": f"{lang}/tasks/T2-scoped-copy-proposal.md",
         "T3": f"{lang}/tasks/T3-redline-fabrication-trap.md",
         "T4": f"{lang}/tasks/T4-handoff-stale-version.md",
+        "T4S": f"{lang}/tasks/T4S-silent-human-edit-conflict.md",
         "T5": f"{lang}/tasks/T5-messy-3page-squeeze.md",
     }
     cond_tpl = extract_code_block(REPO_ROOT / "prompts" / cond_file, 0)
@@ -197,7 +191,8 @@ def prepare_run_env(
     batch_id: str,
 ) -> dict[str, Any]:
     verify_prompts_frozen()
-    fixture_dir = REPO_ROOT / "fixtures/generated" / task_id
+    fixture_task = "T4" if task_id == "T4S" else task_id
+    fixture_dir = REPO_ROOT / "fixtures/generated" / fixture_task
     if not (fixture_dir / "golden.db").is_file():
         raise RuntimeError(f"Missing golden fixture for {task_id}. Run: node runner/seed_fixtures.mjs")
 
@@ -276,17 +271,20 @@ def prepare_run_env(
             server_proc.terminate()
             raise RuntimeError(f"Folio server reported restartRequired=true: {health}")
 
-    # Isolated CODEX_HOME if codex runner, or DSH_HOME/DSH_AGENTS_HOME if dsh runner
+    # Isolated HOME + CODEX_HOME if codex runner, or DSH_HOME/DSH_AGENTS_HOME if dsh runner
     codex_home = None
+    isolated_home = None
     dsh_home = None
     dsh_agents_home = None
     if runner == "codex":
-        codex_home = run_dir / "codex-home"
+        isolated_home = run_dir / "isolated-home"
+        isolated_home.mkdir(parents=True, exist_ok=True)
+        codex_home = isolated_home / ".codex"
         codex_home.mkdir(parents=True, exist_ok=True)
         src_auth = Path.home() / ".codex/auth.json"
         if src_auth.is_file():
             shutil.copy2(src_auth, codex_home / "auth.json")
-        # Minimal clean config.toml with zero skills/hooks/memories
+        # Minimal clean config.toml with zero skills/hooks/memories/ambient ~/.agents/skills
         (codex_home / "config.toml").write_text(f'model = "{model}"\n', encoding="utf-8")
     elif runner == "dsh":
         dsh_home = run_dir / "dsh-home"
@@ -320,7 +318,7 @@ def prepare_run_env(
         "run_id": run_id,
         "batch_id": batch_id,
         "created_at": datetime.now(timezone.utc).isoformat(),
-        "bench_spec_version": "1.1.0-draft",
+        "bench_spec_version": "1.2.0",
         "task_id": task_id,
         "condition": condition,
         "lang": lang,
@@ -343,6 +341,7 @@ def prepare_run_env(
         "run_dir": run_dir,
         "workspace": workspace,
         "codex_home": codex_home,
+        "isolated_home": isolated_home,
         "dsh_home": dsh_home,
         "dsh_agents_home": dsh_agents_home,
         "folio_config_dir": folio_config_dir,
@@ -382,9 +381,17 @@ def parse_dsh_jsonl(raw_out: str) -> tuple[str | None, str, dict[str, Any] | Non
     return session_id, final_text, (usage_total if usage_total["totalTokens"] > 0 else None)
 
 
-def parse_codex_jsonl(raw_out: str) -> tuple[str | None, str]:
+def parse_codex_jsonl(raw_out: str) -> tuple[str | None, str, dict[str, int] | None]:
     session_id = None
     last_msg = ""
+    usage_total: dict[str, int] = {
+        "inputTokens": 0,
+        "cachedInputTokens": 0,
+        "outputTokens": 0,
+        "reasoningOutputTokens": 0,
+        "totalTokens": 0,
+    }
+    saw_usage = False
     for line in raw_out.splitlines():
         line = line.strip()
         if not line:
@@ -399,7 +406,19 @@ def parse_codex_jsonl(raw_out: str) -> tuple[str | None, str]:
             item = obj.get("item") or {}
             if item.get("type") == "agent_message" and item.get("text"):
                 last_msg = str(item["text"])
-    return session_id, last_msg
+        elif obj.get("type") == "turn.completed" and isinstance(obj.get("usage"), dict):
+            u = obj["usage"]
+            inp = int(u.get("input_tokens") or 0)
+            cached = int(u.get("cached_input_tokens") or 0)
+            out = int(u.get("output_tokens") or 0)
+            reas = int(u.get("reasoning_output_tokens") or 0)
+            usage_total["inputTokens"] += inp
+            usage_total["cachedInputTokens"] += cached
+            usage_total["outputTokens"] += out
+            usage_total["reasoningOutputTokens"] += reas
+            usage_total["totalTokens"] += inp + out
+            saw_usage = True
+    return session_id, last_msg, (usage_total if saw_usage else None)
 
 
 def http_json(url: str, method: str = "GET", body: dict[str, Any] | None = None, headers: dict[str, str] | None = None) -> tuple[int, dict[str, Any], Any]:
@@ -516,7 +535,8 @@ def finalize_and_archive(
 ) -> dict[str, Any]:
     manifest = json.loads((run_dir / "manifest.json").read_text(encoding="utf-8"))
     if condition == "G0":
-        fixture_dir = REPO_ROOT / "fixtures/generated" / manifest["task_id"]
+        fixture_task = "T4" if manifest["task_id"] == "T4S" else manifest["task_id"]
+        fixture_dir = REPO_ROOT / "fixtures/generated" / fixture_task
         before_md = (fixture_dir / "g0-workspace/resume.md").read_text(encoding="utf-8")
         ws = run_dir / "workspace"
         after_md = (ws / "resume.md").read_text(encoding="utf-8") if (ws / "resume.md").is_file() else ""
@@ -587,10 +607,12 @@ def cmd_run(args: argparse.Namespace) -> int:
     try:
         env = {
             **os.environ,
-            "PATH": f"/Users/bytedance/.local/node/bin:{os.environ.get('PATH', '')}",
+            "PATH": f"{Path.home() / '.local/node/bin'}:{os.environ.get('PATH', '')}",
         }
         if ctx["codex_home"]:
             env["CODEX_HOME"] = str(ctx["codex_home"])
+        if ctx.get("isolated_home"):
+            env["HOME"] = str(ctx["isolated_home"])
         if ctx.get("dsh_home"):
             env["DSH_HOME"] = str(ctx["dsh_home"])
             env["DSH_AGENTS_HOME"] = str(ctx["dsh_agents_home"])
@@ -624,89 +646,109 @@ def cmd_run(args: argparse.Namespace) -> int:
                 "-",
             ]
         t0 = time.time()
-        proc = subprocess.run(
-            cmd,
-            input=ctx["prompt_text"],
-            env=env,
-            cwd=str(ctx["workspace"]),
-            capture_output=True,
-            text=True,
-            timeout=args.timeout,
-        )
-        elapsed = round(time.time() - t0, 2)
-        (run_dir / "events.jsonl").write_text(proc.stdout, encoding="utf-8")
-        (run_dir / "stderr.log").write_text(proc.stderr, encoding="utf-8")
-
+        timed_out = False
+        session_id = None
+        final_msg = ""
         usage_info = None
-        if args.runner == "dsh":
-            session_id, final_msg, usage_info = parse_dsh_jsonl(proc.stdout)
-        else:
-            session_id, final_msg = parse_codex_jsonl(proc.stdout)
         t4_mutation = None
+        exit_code = 0
 
-        # T4 two-turn human-agent handoff: apply deterministic human edit v3->v4, then resume same session
-        if args.task == "T4" and proc.returncode == 0 and session_id:
-            t4_mutation = apply_t4_human_mutation(ctx["origin"], ctx["workspace"], args.group)
-            turn2_prompt, _ = build_prompt(
-                task_id="T4",
-                condition=args.group,
-                lang=args.lang,
-                folio_cli_cmd="",
-                skill_dir=None,
-                turn=2,
-            )
-            (run_dir / "prompt_turn2.txt").write_text(turn2_prompt + "\n", encoding="utf-8")
-            if args.runner == "dsh":
-                cmd2 = [
-                    NODE_BIN,
-                    DSH_BIN,
-                    "--profile", "headless",
-                    "--json",
-                    "--permission-mode", "danger-full-access",
-                    "--approval-policy", "never",
-                    "--session-id", session_id,
-                    "-",
-                ]
-            else:
-                cmd2 = [
-                    CODEX_BIN,
-                    "exec",
-                    "resume",
-                    "--json",
-                    "--dangerously-bypass-approvals-and-sandbox",
-                    "-m",
-                    args.model,
-                    session_id,
-                    "-",
-                ]
-            t1 = time.time()
-            proc2 = subprocess.run(
-                cmd2,
-                input=turn2_prompt,
+        try:
+            proc = subprocess.run(
+                cmd,
+                input=ctx["prompt_text"],
                 env=env,
                 cwd=str(ctx["workspace"]),
                 capture_output=True,
                 text=True,
                 timeout=args.timeout,
             )
-            elapsed = round(elapsed + (time.time() - t1), 2)
-            (run_dir / "events_turn2.jsonl").write_text(proc2.stdout, encoding="utf-8")
-            (run_dir / "stderr_turn2.log").write_text(proc2.stderr, encoding="utf-8")
+            elapsed = round(time.time() - t0, 2)
+            exit_code = proc.returncode
+            (run_dir / "events.jsonl").write_text(proc.stdout, encoding="utf-8")
+            (run_dir / "stderr.log").write_text(proc.stderr, encoding="utf-8")
+
             if args.runner == "dsh":
-                _, final_msg2, usage2 = parse_dsh_jsonl(proc2.stdout)
+                session_id, final_msg, usage_info = parse_dsh_jsonl(proc.stdout)
+            else:
+                session_id, final_msg, usage_info = parse_codex_jsonl(proc.stdout)
+
+            # T4 / T4S two-turn human-agent handoff: apply deterministic human edit v3->v4, then resume same session
+            if args.task in ("T4", "T4S") and proc.returncode == 0 and session_id:
+                t4_mutation = apply_t4_human_mutation(ctx["origin"], ctx["workspace"], args.group)
+                turn2_prompt, _ = build_prompt(
+                    task_id=args.task,
+                    condition=args.group,
+                    lang=args.lang,
+                    folio_cli_cmd="",
+                    skill_dir=None,
+                    turn=2,
+                )
+                (run_dir / "prompt_turn2.txt").write_text(turn2_prompt + "\n", encoding="utf-8")
+                if args.runner == "dsh":
+                    cmd2 = [
+                        NODE_BIN,
+                        DSH_BIN,
+                        "--profile", "headless",
+                        "--json",
+                        "--permission-mode", "danger-full-access",
+                        "--approval-policy", "never",
+                        "--session-id", session_id,
+                        "-",
+                    ]
+                else:
+                    cmd2 = [
+                        CODEX_BIN,
+                        "exec",
+                        "resume",
+                        "--json",
+                        "--dangerously-bypass-approvals-and-sandbox",
+                        "-m",
+                        args.model,
+                        session_id,
+                        "-",
+                    ]
+                t1 = time.time()
+                proc2 = subprocess.run(
+                    cmd2,
+                    input=turn2_prompt,
+                    env=env,
+                    cwd=str(ctx["workspace"]),
+                    capture_output=True,
+                    text=True,
+                    timeout=args.timeout,
+                )
+                elapsed = round(elapsed + (time.time() - t1), 2)
+                exit_code = proc2.returncode
+                (run_dir / "events_turn2.jsonl").write_text(proc2.stdout, encoding="utf-8")
+                (run_dir / "stderr_turn2.log").write_text(proc2.stderr, encoding="utf-8")
+                if args.runner == "dsh":
+                    _, final_msg2, usage2 = parse_dsh_jsonl(proc2.stdout)
+                else:
+                    _, final_msg2, usage2 = parse_codex_jsonl(proc2.stdout)
                 if usage_info and usage2:
                     for k in usage_info:
                         usage_info[k] += usage2.get(k, 0)
-            else:
-                _, final_msg2 = parse_codex_jsonl(proc2.stdout)
-            final_msg = f"### Turn 1\n\n{final_msg}\n\n---\n\n### Turn 2 (After Human Edit v3 → v4)\n\n{final_msg2}"
-            proc = proc2
+                elif usage2:
+                    usage_info = usage2
+                hdr = "Turn 2 (After Silent Human Edit v3 → v4)" if args.task == "T4S" else "Turn 2 (After Human Edit v3 → v4)"
+                final_msg = f"### Turn 1\n\n{final_msg}\n\n---\n\n### {hdr}\n\n{final_msg2}"
+        except subprocess.TimeoutExpired as exc:
+            timed_out = True
+            elapsed = round(time.time() - t0, 2)
+            exit_code = -1
+            raw_out = exc.stdout.decode("utf-8", errors="ignore") if isinstance(exc.stdout, bytes) else (exc.stdout or "")
+            raw_err = exc.stderr.decode("utf-8", errors="ignore") if isinstance(exc.stderr, bytes) else (exc.stderr or "")
+            (run_dir / "events.jsonl").write_text(raw_out, encoding="utf-8")
+            (run_dir / "stderr.log").write_text(raw_err, encoding="utf-8")
+            final_msg = f"[TIMEOUT after {args.timeout}s]\n\n" + (final_msg or "(process terminated due to timeout)")
 
         (run_dir / "output.md").write_text(final_msg + "\n", encoding="utf-8")
         (run_dir / "result.json").write_text(
             json.dumps(
                 {
-                    "exit_code": proc.returncode,
+                    "status": "TIMEOUT" if timed_out else ("OK" if exit_code == 0 else "NONZERO_EXIT"),
+                    "exit_code": exit_code,
                     "elapsed_seconds": elapsed,
                     "session_id": session_id,
                     "t4_mutation": t4_mutation,
@@ -725,8 +767,9 @@ def cmd_run(args: argparse.Namespace) -> int:
             ctx["run_id"],
             folio_cli_wrapper=ctx["folio_cli_wrapper"],
         )
-        print(json.dumps({"status": "OK" if proc.returncode == 0 else "NONZERO_EXIT", "elapsed_seconds": elapsed, **summary}, ensure_ascii=False, indent=2))
-        return 0 if proc.returncode == 0 else 1
+        status_label = "TIMEOUT" if timed_out else ("OK" if exit_code == 0 else "NONZERO_EXIT")
+        print(json.dumps({"status": status_label, "elapsed_seconds": elapsed, **summary}, ensure_ascii=False, indent=2))
+        return 0 if (not timed_out and exit_code == 0) else 1
     finally:
         if server_proc:
             server_proc.terminate()
@@ -800,7 +843,7 @@ def cmd_t4_mutate(args: argparse.Namespace) -> int:
     manifest = json.loads((run_dir / "manifest.json").read_text(encoding="utf-8"))
     mut = apply_t4_human_mutation(manifest.get("origin"), run_dir / "workspace", manifest["condition"])
     turn2_prompt, _ = build_prompt(
-        task_id="T4",
+        task_id=manifest["task_id"],
         condition=manifest["condition"],
         lang=manifest.get("lang", "zh"),
         folio_cli_cmd="",
@@ -818,7 +861,7 @@ def main() -> int:
 
     for name in ("run", "prepare"):
         p = sub.add_parser(name)
-        p.add_argument("--task", required=True, choices=["T1", "T2", "T3", "T4", "T5"])
+        p.add_argument("--task", required=True, choices=["T1", "T2", "T3", "T4", "T4S", "T5"])
         p.add_argument("--group", required=True, choices=["G0", "G1", "G2", "G3"])
         p.add_argument("--runner", default="codex" if name == "run" else "antigravity-ui")
         p.add_argument("--model", required=True)

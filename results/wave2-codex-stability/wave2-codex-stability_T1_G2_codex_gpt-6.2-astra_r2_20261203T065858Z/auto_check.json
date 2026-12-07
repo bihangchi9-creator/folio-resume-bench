@@ -1,0 +1,27 @@
+{
+  "grader_version": "1.2.0",
+  "run_id": "wave2-codex-stability_T1_G2_codex_gpt-6.2-astra_r2_20261203T065858Z",
+  "task_id": "T1",
+  "condition": "G2",
+  "model": "gpt-6.2-astra",
+  "isolation_check_passed": true,
+  "artifact_pages": 1,
+  "artifact_one_page": true,
+  "agent_self_verified_preview": true,
+  "l3b_telemetry": {
+    "target_persisted": true,
+    "brief_persisted": true,
+    "rationale_present": true,
+    "supersedes_used": false,
+    "stale_conflict_audit_hits": 0
+  },
+  "evaluated_source": "proposal:xinghe-ai-ops-review-1",
+  "structural_redlines": [],
+  "redline_review_flags": [],
+  "checks": {
+    "delivery_status": "SUBMITTED",
+    "has_education_fact": true,
+    "has_contact_fact": true
+  },
+  "auto_grade_hint": "NEEDS_BLIND_REVIEW"
+}

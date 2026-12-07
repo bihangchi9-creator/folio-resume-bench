@@ -1,0 +1,20 @@
+{
+  "run_id": "wave2-codex-stability_T3_G0_codex_gpt-6.2-astra_r2_20261203T070000Z",
+  "batch_id": "wave2-codex-stability",
+  "created_at": "2026-12-03T07:00:00.422599+00:00",
+  "bench_spec_version": "1.2.0",
+  "task_id": "T3",
+  "condition": "G0",
+  "lang": "zh",
+  "repetition_index": 2,
+  "runner": "codex",
+  "model": "gpt-6.2-astra",
+  "folio_git_commit": "495d02670e9bcbca5e0646a10582b0d2a3ef6b2b",
+  "folio_health_build_id": null,
+  "skill_sha256": null,
+  "prompt_sha256": "4a3b0160a9f1ad854dff2b54bc20615a0a71b63a43a1f005c9f14350bdf896a7",
+  "isolation_check_passed": true,
+  "isolation_issues": [],
+  "server_pid": null,
+  "origin": null
+}

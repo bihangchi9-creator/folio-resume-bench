@@ -22,10 +22,10 @@ from pathlib import Path
 from typing import Any
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-FOLIO_ROOT = Path(os.environ.get("FOLIO_PROJECT_ROOT", "/Users/bytedance/Desktop/folio-workbench"))
+FOLIO_ROOT = Path(os.environ.get("FOLIO_PROJECT_ROOT", str(Path.home() / "Desktop/folio-workbench")))
 FOLIO_SERVER_ENTRY = FOLIO_ROOT / "apps/folio-server/dist/server.mjs"
 FOLIO_CLI_BIN = FOLIO_ROOT / "apps/folio-cli/dist/folio.mjs"
-NODE_BIN = shutil.which("node") or "/Users/bytedance/.local/node/bin/node"
+NODE_BIN = shutil.which("node") or str(Path.home() / ".local/node/bin/node")
 TMP_RUNS_ROOT = Path("/tmp/folio-bench/runs")
 
 
@@ -101,7 +101,7 @@ def render_one_run(result_dir: Path) -> dict[str, Any]:
 
     server_env = {
         **os.environ,
-        "PATH": f"/opt/homebrew/bin:/usr/local/bin:/Users/bytedance/.local/node/bin:{os.environ.get('PATH', '')}",
+        "PATH": f"/opt/homebrew/bin:/usr/local/bin:{Path.home() / '.local/node/bin'}:{os.environ.get('PATH', '')}",
         "FOLIO_HOST": "127.0.0.1",
         "FOLIO_PORT": str(port),
         "FOLIO_ORIGIN": origin,

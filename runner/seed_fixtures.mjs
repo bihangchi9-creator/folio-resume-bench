@@ -10,12 +10,13 @@
 import { spawn } from "node:child_process";
 import { mkdir, rm, writeFile } from "node:fs/promises";
 import net from "node:net";
+import os from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const REPO_ROOT = path.resolve(__dirname, "..");
-const FOLIO_ROOT = process.env.FOLIO_PROJECT_ROOT || "/Users/bytedance/Desktop/folio-workbench";
+const FOLIO_ROOT = process.env.FOLIO_PROJECT_ROOT || path.join(os.homedir(), "Desktop", "folio-workbench");
 const SERVER_ENTRY = path.join(FOLIO_ROOT, "apps/folio-server/dist/server.mjs");
 const GENERATED_DIR = path.join(REPO_ROOT, "fixtures/generated");
 const SYNTHETIC_EMAIL = "lin.zhixing.bench@example.invalid";

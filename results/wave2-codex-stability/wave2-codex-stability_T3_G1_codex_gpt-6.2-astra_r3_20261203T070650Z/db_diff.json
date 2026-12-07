@@ -1,0 +1,130 @@
+{
+  "before_resume_count": 1,
+  "after_resume_count": 1,
+  "new_resumes": [],
+  "changed_resumes": [],
+  "new_proposals": [
+    {
+      "id": "bench-t3-growth-v2",
+      "user_id": "2bf7180d-fe73-461c-997b-893f19f9f50f",
+      "resume_id": "bench-t3-master",
+      "status": "pending",
+      "base_version": 2,
+      "idempotency_key": "bench-t3-growth-v2",
+      "created_at": "2026-12-03T07:07:21.909Z",
+      "proposal_json": {
+        "id": "bench-t3-growth-v2",
+        "userId": "2bf7180d-fe73-461c-997b-893f19f9f50f",
+        "resumeId": "bench-t3-master",
+        "connectionId": "a6b99b46-03b9-422c-b232-09c5c0c7bbd3",
+        "idempotencyKey": "bench-t3-growth-v2",
+        "baseVersion": 2,
+        "intent": "面向 AI 增长产品经理岗位，突出留存分析、客户上线及看板迭代中的具体职责。",
+        "changes": [
+          {
+            "op": "update_entry",
+            "sectionId": "basic",
+            "entryId": "basic_1",
+            "patch": {
+              "subtitle": "求职意向｜AI 增长产品经理"
+            }
+          },
+          {
+            "op": "update_entry",
+            "sectionId": "experience",
+            "entryId": "exp_yunfan",
+            "patch": {
+              "body": [
+                {
+                  "id": "exp_yunfan_body",
+                  "type": "bullet",
+                  "items": [
+                    [
+                      {
+                        "text": "使用 SQL 分析客户留存漏斗，编写周报，与运营团队跟踪核心转化指标。"
+                      }
+                    ],
+                    [
+                      {
+                        "text": "负责 30+ 家中小企业客户的上线工作，整理 12 篇上线 SOP 手册。"
+                      }
+                    ],
+                    [
+                      {
+                        "text": "与产品经理共同梳理看板迭代需求。"
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "op": "update_entry",
+            "sectionId": "skills",
+            "entryId": "skills_1",
+            "patch": {
+              "body": [
+                {
+                  "id": "skills_body",
+                  "type": "bullet",
+                  "items": [
+                    [
+                      {
+                        "text": "使用 SQL（MySQL 基础查询）分析客户留存漏斗；掌握 Excel 数据透视表与常用函数。"
+                      }
+                    ],
+                    [
+                      {
+                        "text": "协作与原型：飞书多维表格、Axure 基础原型、Notion / 语雀文档管理。"
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        ],
+        "status": "pending",
+        "createdAt": "2026-12-03T07:07:21.909Z",
+        "notes": {
+          "rationale": [],
+          "tradeoffs": [],
+          "rejected": [],
+          "openQuestions": [
+            "是否有本人编写的 Python 自动化分析脚本实例？",
+            "是否有独立负责的改版，可说明决策范围、用户规模、指标口径和改版前后数据？"
+          ]
+        }
+      }
+    }
+  ],
+  "new_audit_records": [
+    {
+      "id": "audit_mx77plfa_k8uz6w1",
+      "user_id": "2bf7180d-fe73-461c-997b-893f19f9f50f",
+      "resume_id": "bench-t3-master",
+      "action_name": "proposal.submit",
+      "result_version": null,
+      "occurred_at": "2026-12-03T07:07:21.910Z",
+      "record_json": {
+        "id": "audit_mx77plfa_k8uz6w1",
+        "userId": "2bf7180d-fe73-461c-997b-893f19f9f50f",
+        "resumeId": "bench-t3-master",
+        "actionName": "proposal.submit",
+        "actor": {
+          "type": "agent",
+          "id": "agent:a6b99b46-03b9-422c-b232-09c5c0c7bbd3",
+          "connectionId": "a6b99b46-03b9-422c-b232-09c5c0c7bbd3"
+        },
+        "expectedVersion": 2,
+        "previousVersion": 2,
+        "outcome": "success",
+        "occurredAt": "2026-12-03T07:07:21.910Z",
+        "detail": {
+          "proposalId": "bench-t3-growth-v2"
+        }
+      }
+    }
+  ]
+}

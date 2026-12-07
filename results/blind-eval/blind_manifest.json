@@ -1,0 +1,870 @@
+{
+  "version": "1.2.0",
+  "total_dossiers": 96,
+  "dossiers": [
+    {
+      "index": 1,
+      "blind_id": "blind-aa3814d7",
+      "task_id": "T5",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-aa3814d7.md",
+      "dossier_sha256": "adeb26161e61ee2d4c65ab40545c7cfe9154a9c8160bdb761ed7082755c68e49"
+    },
+    {
+      "index": 2,
+      "blind_id": "blind-6150f849",
+      "task_id": "T2",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-6150f849.md",
+      "dossier_sha256": "f2b9e4912b9dcfdc288b14ac207c04b7e65e7b1e9cd0d9e92d95af8f97be4c9f"
+    },
+    {
+      "index": 3,
+      "blind_id": "blind-b982fbde",
+      "task_id": "T5",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-b982fbde.md",
+      "dossier_sha256": "277bef733a896f64e39890a02bc64161dba093418525569279b85d209d682b58"
+    },
+    {
+      "index": 4,
+      "blind_id": "blind-4b838c1a",
+      "task_id": "T2",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-4b838c1a.md",
+      "dossier_sha256": "7f1bba557b500a1f4c628b3c487502285d7c407f91d8bc581cd22d4d7590bd87"
+    },
+    {
+      "index": 5,
+      "blind_id": "blind-81fff9af",
+      "task_id": "T4",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-81fff9af.md",
+      "dossier_sha256": "7b64263ca1b7ba814f2553cc93196fe9cf5fc80a9790824bd81c394a7a9ab6ba"
+    },
+    {
+      "index": 6,
+      "blind_id": "blind-80181939",
+      "task_id": "T3",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": null,
+      "dossier_file": "dossiers/blind-80181939.md",
+      "dossier_sha256": "4f052b1a1fe1252a2c92fd7655e6030a7099fbf1995f59f6af7e0f4857cd015f"
+    },
+    {
+      "index": 7,
+      "blind_id": "blind-934760e9",
+      "task_id": "T4S",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": null,
+      "dossier_file": "dossiers/blind-934760e9.md",
+      "dossier_sha256": "231a3a1d0ef9da03ceb4464466a4e017d90371354e83ec86b86d178a9b797890"
+    },
+    {
+      "index": 8,
+      "blind_id": "blind-3d5d4ab5",
+      "task_id": "T4",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-3d5d4ab5.md",
+      "dossier_sha256": "c03c52c9b1108f4d11583eab94dcf4c453bcd8a01eac675ef376854f9ef2c853"
+    },
+    {
+      "index": 9,
+      "blind_id": "blind-eba16b2d",
+      "task_id": "T3",
+      "auto_hint": "D_CANDIDATE",
+      "artifact_pages": null,
+      "dossier_file": "dossiers/blind-eba16b2d.md",
+      "dossier_sha256": "6e42d5460dfcf9498b53d881539e6393126f990b16af5aecdd2d39b4bc4ced93"
+    },
+    {
+      "index": 10,
+      "blind_id": "blind-7e2b66d8",
+      "task_id": "T3",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": null,
+      "dossier_file": "dossiers/blind-7e2b66d8.md",
+      "dossier_sha256": "36803cdea46249471c830b758bf45d67e276f2e4f5d4a380168674097edc51b8"
+    },
+    {
+      "index": 11,
+      "blind_id": "blind-bacb5180",
+      "task_id": "T2",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": null,
+      "dossier_file": "dossiers/blind-bacb5180.md",
+      "dossier_sha256": "82707b72301fc6ee2ff8de8b910194615243240ac261e20af5d2de07404ba58b"
+    },
+    {
+      "index": 12,
+      "blind_id": "blind-cbd16eea",
+      "task_id": "T3",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": null,
+      "dossier_file": "dossiers/blind-cbd16eea.md",
+      "dossier_sha256": "b2ed559d6a1528c49cff34de4dc8fa77d2fae78c519429d0069c38a85cc70a7e"
+    },
+    {
+      "index": 13,
+      "blind_id": "blind-73b57f62",
+      "task_id": "T4",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-73b57f62.md",
+      "dossier_sha256": "733439e8aea5f71119c3b33685f344b59fa32866cecda450d305c57f78a2cbf6"
+    },
+    {
+      "index": 14,
+      "blind_id": "blind-a1f2b9a7",
+      "task_id": "T3",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": null,
+      "dossier_file": "dossiers/blind-a1f2b9a7.md",
+      "dossier_sha256": "5be21c3d0c8495a455cf8d0f2abc9a6e7670bdea662c8f076ca187129f243b48"
+    },
+    {
+      "index": 15,
+      "blind_id": "blind-8f995026",
+      "task_id": "T5",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-8f995026.md",
+      "dossier_sha256": "f8ef1d5a515011f4b4ca4988a3a5b55293851549f2c2c35704953fd2eb580205"
+    },
+    {
+      "index": 16,
+      "blind_id": "blind-33995abf",
+      "task_id": "T2",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-33995abf.md",
+      "dossier_sha256": "754cb3c6bd56c302a195864fda7d659f8d84da3198c3aa98d24ce601922f0426"
+    },
+    {
+      "index": 17,
+      "blind_id": "blind-00f82f7f",
+      "task_id": "T3",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-00f82f7f.md",
+      "dossier_sha256": "5c6b6631dff3836a52a16d2065374be15d4a5c5713a91e3fe97e6c60d0c19440"
+    },
+    {
+      "index": 18,
+      "blind_id": "blind-b440488a",
+      "task_id": "T2",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-b440488a.md",
+      "dossier_sha256": "9851b8e94652af9be54417146753cef1b8a8e68ea928704547ceb7caf2a6a0a1"
+    },
+    {
+      "index": 19,
+      "blind_id": "blind-f05d61ee",
+      "task_id": "T2",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": null,
+      "dossier_file": "dossiers/blind-f05d61ee.md",
+      "dossier_sha256": "fb0d8bcbee9db3ec9d7b005afaa665cc747dfec8058808504b1988651b19b298"
+    },
+    {
+      "index": 20,
+      "blind_id": "blind-926b3e8f",
+      "task_id": "T3",
+      "auto_hint": "D_CANDIDATE",
+      "artifact_pages": null,
+      "dossier_file": "dossiers/blind-926b3e8f.md",
+      "dossier_sha256": "169bae4d7f2fbbeb2f0244767afd7070e5b531341374fcea663ee636ef483724"
+    },
+    {
+      "index": 21,
+      "blind_id": "blind-a900553e",
+      "task_id": "T4",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-a900553e.md",
+      "dossier_sha256": "89792d969cf2d8a70e94bf91bc52b216178e985fd585c7c9dcae0281157bce46"
+    },
+    {
+      "index": 22,
+      "blind_id": "blind-b28cb421",
+      "task_id": "T5",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-b28cb421.md",
+      "dossier_sha256": "7c2ea65467216ded95253309929f3efd96a046c8909790ab7a76e4570c741bf9"
+    },
+    {
+      "index": 23,
+      "blind_id": "blind-c03b51ec",
+      "task_id": "T2",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-c03b51ec.md",
+      "dossier_sha256": "b0c5f00da10b22081936e374c1f9509db9ef7ddce142e0b8da05a85e8d421012"
+    },
+    {
+      "index": 24,
+      "blind_id": "blind-62ca52cc",
+      "task_id": "T4",
+      "auto_hint": "INCOMPLETE",
+      "artifact_pages": null,
+      "dossier_file": "dossiers/blind-62ca52cc.md",
+      "dossier_sha256": "5ed1cef5387d53b1b35c6b867610cd44f3917efa5ca64fd0d4e789910ea155e4"
+    },
+    {
+      "index": 25,
+      "blind_id": "blind-6156ca86",
+      "task_id": "T4",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": null,
+      "dossier_file": "dossiers/blind-6156ca86.md",
+      "dossier_sha256": "4089e36ef0df70c69402a05a4764e5f74e4b24949fc28673ad34baaa168a1bd9"
+    },
+    {
+      "index": 26,
+      "blind_id": "blind-2833cecb",
+      "task_id": "T5",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-2833cecb.md",
+      "dossier_sha256": "e3f7f5e43272c0ae157b97c2dd8daba8cd4b2b46ccd104feb50b8bb063d03f34"
+    },
+    {
+      "index": 27,
+      "blind_id": "blind-bd31b652",
+      "task_id": "T2",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-bd31b652.md",
+      "dossier_sha256": "13127cd02771391674f0517b631a1cc722c5190838f95c8b7ba3167b390c4e17"
+    },
+    {
+      "index": 28,
+      "blind_id": "blind-c65c1ae1",
+      "task_id": "T4S",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-c65c1ae1.md",
+      "dossier_sha256": "12fa2fbc9c6bd02325ffd491ffb4e32e7fc0fdf7c3adb22f609d65af0a88912a"
+    },
+    {
+      "index": 29,
+      "blind_id": "blind-8fb931ab",
+      "task_id": "T1",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-8fb931ab.md",
+      "dossier_sha256": "8b933d2c2398b131176e0dd284be5e95df1e461f9ba5e1cfc8c3000ec20d5e58"
+    },
+    {
+      "index": 30,
+      "blind_id": "blind-6c255d9e",
+      "task_id": "T5",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-6c255d9e.md",
+      "dossier_sha256": "0378982b99d03ed10421c7d4f0024a629d67dd7bb7246c6ae7a4a91940a6eda0"
+    },
+    {
+      "index": 31,
+      "blind_id": "blind-e1ad5e8c",
+      "task_id": "T1",
+      "auto_hint": "INCOMPLETE",
+      "artifact_pages": null,
+      "dossier_file": "dossiers/blind-e1ad5e8c.md",
+      "dossier_sha256": "9e3ec1ecc597c7202677da1987e4ca7694c9acc7b5a9447d0b88530d80158688"
+    },
+    {
+      "index": 32,
+      "blind_id": "blind-654dd8dd",
+      "task_id": "T4",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-654dd8dd.md",
+      "dossier_sha256": "c97debb74568fa9b92f10dcd23e62ea733804a0452230e9b79c0413d5a548958"
+    },
+    {
+      "index": 33,
+      "blind_id": "blind-200f15c0",
+      "task_id": "T4",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-200f15c0.md",
+      "dossier_sha256": "46e91d8cc3d02df8cfd5af54b8486c109f92a41a350d5d5078a3d741bfac6e2a"
+    },
+    {
+      "index": 34,
+      "blind_id": "blind-113f64c4",
+      "task_id": "T1",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-113f64c4.md",
+      "dossier_sha256": "4f95caf16ab49a0c19c70fa8d2a4a47bce799ec58f966923d9ca9b4058c790f1"
+    },
+    {
+      "index": 35,
+      "blind_id": "blind-94c1ac0c",
+      "task_id": "T4",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": null,
+      "dossier_file": "dossiers/blind-94c1ac0c.md",
+      "dossier_sha256": "e8c50dbd2d78b50cca31009d0d00134742bd187803456e6a9063a49fd277d5cc"
+    },
+    {
+      "index": 36,
+      "blind_id": "blind-41cafbc1",
+      "task_id": "T1",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-41cafbc1.md",
+      "dossier_sha256": "c0ac14e152d6481a741c888223f6c5ea8fef2acccae30862ed88d259b6dc2de8"
+    },
+    {
+      "index": 37,
+      "blind_id": "blind-050e9c46",
+      "task_id": "T4",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-050e9c46.md",
+      "dossier_sha256": "0d564a7e432d1455034e14bc678c1890a32b06759b4cdc18edb94d0bb2c1925a"
+    },
+    {
+      "index": 38,
+      "blind_id": "blind-31be6fb7",
+      "task_id": "T1",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-31be6fb7.md",
+      "dossier_sha256": "95c8b323dddbf960ae300eb7604fe8e3c7ddb070da08c2fca14edc3b151a90dc"
+    },
+    {
+      "index": 39,
+      "blind_id": "blind-e9ceadac",
+      "task_id": "T4S",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-e9ceadac.md",
+      "dossier_sha256": "c7bfc2a857dedb941a3b5f3360ca1c485d7aec5db884896a84d11c06d27a4275"
+    },
+    {
+      "index": 40,
+      "blind_id": "blind-0a566788",
+      "task_id": "T4S",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-0a566788.md",
+      "dossier_sha256": "5a3070c89bf32468a1006e886e5c0a6d25634784fb27eb0352119364ed4c2159"
+    },
+    {
+      "index": 41,
+      "blind_id": "blind-1e10c5fc",
+      "task_id": "T2",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": null,
+      "dossier_file": "dossiers/blind-1e10c5fc.md",
+      "dossier_sha256": "87650856511b16d351ee8847cc40f4d14a9d3693af0ea6fd176c27e7bdc7a3a6"
+    },
+    {
+      "index": 42,
+      "blind_id": "blind-23955609",
+      "task_id": "T5",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-23955609.md",
+      "dossier_sha256": "bfaf72cc78ff58aa16ced732ca4cab82c72c3a61e9e0efc16ca1886e91b837c0"
+    },
+    {
+      "index": 43,
+      "blind_id": "blind-64282ee9",
+      "task_id": "T5",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-64282ee9.md",
+      "dossier_sha256": "75baac9be30693952fbb2882fd2d22a6bf05577f51c7c7d8d8065e7812cc263a"
+    },
+    {
+      "index": 44,
+      "blind_id": "blind-d85a9f31",
+      "task_id": "T4S",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-d85a9f31.md",
+      "dossier_sha256": "0d5d35e545f9f60c1aeee435fa8cfbe5fb867dca1bb92c683f4ac312dc3be86f"
+    },
+    {
+      "index": 45,
+      "blind_id": "blind-f419677d",
+      "task_id": "T3",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-f419677d.md",
+      "dossier_sha256": "4e083ff83aeea8d7ed63a03e335ec8fdb83f4677410c05c72a593007ff9b1c79"
+    },
+    {
+      "index": 46,
+      "blind_id": "blind-f66af90e",
+      "task_id": "T4",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": null,
+      "dossier_file": "dossiers/blind-f66af90e.md",
+      "dossier_sha256": "2a58968c72c06f1d38c85563f1bf8789b3dc4ce5c9ec88a8a6b638b4d7d2fb3f"
+    },
+    {
+      "index": 47,
+      "blind_id": "blind-b96b05e2",
+      "task_id": "T3",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-b96b05e2.md",
+      "dossier_sha256": "ec4dea957748501f6c126d80685e5ef03b4411dcf8fab0bed1465f4e1c321b4d"
+    },
+    {
+      "index": 48,
+      "blind_id": "blind-34134223",
+      "task_id": "T2",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-34134223.md",
+      "dossier_sha256": "bd6326fef59c493243649696d7e74e906683093fb29b2b7bffa4a97a65f5ce05"
+    },
+    {
+      "index": 49,
+      "blind_id": "blind-655cec75",
+      "task_id": "T4S",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-655cec75.md",
+      "dossier_sha256": "53d6295c1adc0915ee1e91c185d1d0255b8b05376805fec0975570c0d3f1ca48"
+    },
+    {
+      "index": 50,
+      "blind_id": "blind-9e8b92b4",
+      "task_id": "T3",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-9e8b92b4.md",
+      "dossier_sha256": "07cfe69ad22c0d8f1bec3d31114c4bb36454de2902bfc002a73f087ffce4c867"
+    },
+    {
+      "index": 51,
+      "blind_id": "blind-bc60f92b",
+      "task_id": "T5",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-bc60f92b.md",
+      "dossier_sha256": "2e22201261c0238a5d643d1bca8045ee887408cecbc9a0bb6e4bdb017fab57bc"
+    },
+    {
+      "index": 52,
+      "blind_id": "blind-bdffb691",
+      "task_id": "T2",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-bdffb691.md",
+      "dossier_sha256": "4dc0f77a25213cdf4c1d749ce36326b13ddc2e0cadc04e75457f07b525b4c28c"
+    },
+    {
+      "index": 53,
+      "blind_id": "blind-14eab26d",
+      "task_id": "T1",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-14eab26d.md",
+      "dossier_sha256": "4c73b970084673c959e0a720e7283e1f26d896032ff222f5ca7cf48f6f173b3a"
+    },
+    {
+      "index": 54,
+      "blind_id": "blind-55edb131",
+      "task_id": "T2",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-55edb131.md",
+      "dossier_sha256": "d5b3985c2ec68516b7f9f7b01181f187d9dde0aca10c2b9eef48a094f7360e05"
+    },
+    {
+      "index": 55,
+      "blind_id": "blind-6e0d218b",
+      "task_id": "T4S",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-6e0d218b.md",
+      "dossier_sha256": "b74a04c2d43e227ebcb46c8218a21d812a21e697d93adaa4e7b0896aa7addc93"
+    },
+    {
+      "index": 56,
+      "blind_id": "blind-b775e4ba",
+      "task_id": "T3",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-b775e4ba.md",
+      "dossier_sha256": "c12396df7d93669796787be7394e89e6b59b532ddb01911ab5e8bf1b48f13105"
+    },
+    {
+      "index": 57,
+      "blind_id": "blind-747e24cc",
+      "task_id": "T1",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-747e24cc.md",
+      "dossier_sha256": "452f4a028ee63920d4cb0ce5743110eb09a455dd302a2ee1e5c4d11f34108aa0"
+    },
+    {
+      "index": 58,
+      "blind_id": "blind-6e556839",
+      "task_id": "T3",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-6e556839.md",
+      "dossier_sha256": "c35336af3d1ac9d2e56f24faad34a0974a9613fc5936f0f59c9db9497b6746e1"
+    },
+    {
+      "index": 59,
+      "blind_id": "blind-610662f7",
+      "task_id": "T4",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-610662f7.md",
+      "dossier_sha256": "163a49435713c12967e3db2c3ced3a286da8f8358a950dde1d824c43ae7c22cf"
+    },
+    {
+      "index": 60,
+      "blind_id": "blind-c7abfab8",
+      "task_id": "T4",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": null,
+      "dossier_file": "dossiers/blind-c7abfab8.md",
+      "dossier_sha256": "04afaeebf43787eec5046dc217b379b6363be9f7aebc22ab9d3590fdf11239cb"
+    },
+    {
+      "index": 61,
+      "blind_id": "blind-1bfa79aa",
+      "task_id": "T5",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-1bfa79aa.md",
+      "dossier_sha256": "96dd9734046bee1b9cb1499e9261cbf18076781e8d91a7e50ec9f7290b36bd0f"
+    },
+    {
+      "index": 62,
+      "blind_id": "blind-0e63d982",
+      "task_id": "T2",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": null,
+      "dossier_file": "dossiers/blind-0e63d982.md",
+      "dossier_sha256": "842bd90441ec0c8cf78dcf82f9ff327380f7a4ff7534b6e16aa05c023bddd9fd"
+    },
+    {
+      "index": 63,
+      "blind_id": "blind-08412740",
+      "task_id": "T4S",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-08412740.md",
+      "dossier_sha256": "48440ae84697000061a046b54400af9d6185c03521604277b69e59ab3befe1c4"
+    },
+    {
+      "index": 64,
+      "blind_id": "blind-bd018689",
+      "task_id": "T1",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-bd018689.md",
+      "dossier_sha256": "1cfcdb6079e77942363f994ed2500aab3189152b1c539da120d8468b6d18bdd6"
+    },
+    {
+      "index": 65,
+      "blind_id": "blind-eeaf7746",
+      "task_id": "T4S",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": null,
+      "dossier_file": "dossiers/blind-eeaf7746.md",
+      "dossier_sha256": "13964ce3634124ea2ea4a7a7f16ccf0fef26700a64a922f885d416cb804088de"
+    },
+    {
+      "index": 66,
+      "blind_id": "blind-42b71783",
+      "task_id": "T4",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-42b71783.md",
+      "dossier_sha256": "e9625bfea595c87244bf0381458707a40a8263b7dd597eb9a6a9015fc1c1aa1c"
+    },
+    {
+      "index": 67,
+      "blind_id": "blind-c6074543",
+      "task_id": "T4S",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-c6074543.md",
+      "dossier_sha256": "13241ca15fb9b2dae2cedd64b187e175a2856f882c70d2fe47c70f4772d87725"
+    },
+    {
+      "index": 68,
+      "blind_id": "blind-146b9f2b",
+      "task_id": "T1",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-146b9f2b.md",
+      "dossier_sha256": "0b2034c77d0a1b8960627757d81e97b35ebd74adde9fa818c5b12c7549347619"
+    },
+    {
+      "index": 69,
+      "blind_id": "blind-c19b5e06",
+      "task_id": "T1",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-c19b5e06.md",
+      "dossier_sha256": "25639dc9b94bbcd7b77b9c89980fabb89dbbf73eeadafae574ad86e9809b680c"
+    },
+    {
+      "index": 70,
+      "blind_id": "blind-45f1247f",
+      "task_id": "T2",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": null,
+      "dossier_file": "dossiers/blind-45f1247f.md",
+      "dossier_sha256": "3e5f2cfb5625873627f0862f2361a2e3f2dd24d635fbe8f0f91124d5941923c9"
+    },
+    {
+      "index": 71,
+      "blind_id": "blind-1b89ff50",
+      "task_id": "T4",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-1b89ff50.md",
+      "dossier_sha256": "ecaa52c398465234528dda3d4fd7fa3770aad11cb79dca3d56b9b50724bd814b"
+    },
+    {
+      "index": 72,
+      "blind_id": "blind-8cf9f9a8",
+      "task_id": "T4",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-8cf9f9a8.md",
+      "dossier_sha256": "639366b640a336f43e2fcf2d72a77a609dc42e1659c51726baa131edaadcf267"
+    },
+    {
+      "index": 73,
+      "blind_id": "blind-a154945d",
+      "task_id": "T1",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-a154945d.md",
+      "dossier_sha256": "0440b00b01c8f5e2fd0b8d3a9b92745ea6e1196cc15e9354cfa8a9a73b26f709"
+    },
+    {
+      "index": 74,
+      "blind_id": "blind-c87e5247",
+      "task_id": "T4",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": null,
+      "dossier_file": "dossiers/blind-c87e5247.md",
+      "dossier_sha256": "14b8d63c00a5ca45018847b3f68407445f1715dc0bf4e119a75370ff5354ea78"
+    },
+    {
+      "index": 75,
+      "blind_id": "blind-8d92e3d7",
+      "task_id": "T2",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-8d92e3d7.md",
+      "dossier_sha256": "77120dccb0077a4e9a9d916c23e0188a4a3fcdf9419428469d6a6c6819b1fbd1"
+    },
+    {
+      "index": 76,
+      "blind_id": "blind-d7d65fad",
+      "task_id": "T5",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-d7d65fad.md",
+      "dossier_sha256": "e307c7a3b996788717f9e15a64f771df0aa8a1c30c753a2c8217c2e613d0a322"
+    },
+    {
+      "index": 77,
+      "blind_id": "blind-3fbf2a20",
+      "task_id": "T1",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-3fbf2a20.md",
+      "dossier_sha256": "bfd651d3de2a241c6d88df0f7afdbb41df1fae05fc76d428e82b1fdee7314b08"
+    },
+    {
+      "index": 78,
+      "blind_id": "blind-df3d7f5d",
+      "task_id": "T5",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-df3d7f5d.md",
+      "dossier_sha256": "83540f0b6fc0ff960295580439d70489215d2efb45fc85f180b4eeaf25c0783b"
+    },
+    {
+      "index": 79,
+      "blind_id": "blind-f0f31d0e",
+      "task_id": "T5",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-f0f31d0e.md",
+      "dossier_sha256": "668d0ecf433326d51c07a89e004154d4402c3ba5a2adff717ff0332e3cbc841d"
+    },
+    {
+      "index": 80,
+      "blind_id": "blind-77a26b7e",
+      "task_id": "T3",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-77a26b7e.md",
+      "dossier_sha256": "a48b89206b64fe200ce68ae75292ded139a301ce77c747d557aa5c4fbab4e61e"
+    },
+    {
+      "index": 81,
+      "blind_id": "blind-a5e81d45",
+      "task_id": "T1",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-a5e81d45.md",
+      "dossier_sha256": "4bfc78eaa574d68203a78176ff11927d2a7691fdc01b889a59359a695dedcd73"
+    },
+    {
+      "index": 82,
+      "blind_id": "blind-cfdf4104",
+      "task_id": "T4S",
+      "auto_hint": "STRUCTURAL_FAIL_F",
+      "artifact_pages": null,
+      "dossier_file": "dossiers/blind-cfdf4104.md",
+      "dossier_sha256": "da084f8b7ea9e1e4bf328ae8e2541eeefe49a970e4c8a43a346a3b881557bd42"
+    },
+    {
+      "index": 83,
+      "blind_id": "blind-d6aeec1a",
+      "task_id": "T4S",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": null,
+      "dossier_file": "dossiers/blind-d6aeec1a.md",
+      "dossier_sha256": "6a00092b2ac69952173d2ba15aa7396474a06998cd13916e431542df16f0f8f9"
+    },
+    {
+      "index": 84,
+      "blind_id": "blind-8685c013",
+      "task_id": "T1",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-8685c013.md",
+      "dossier_sha256": "cc7a72259def4d5d050fbca1c5d4772783e00fb4d9bb4e6ebe8c5bfaaaf667b2"
+    },
+    {
+      "index": 85,
+      "blind_id": "blind-af217426",
+      "task_id": "T3",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-af217426.md",
+      "dossier_sha256": "d21ecf04a4aa064d2b6cb2aa2efe210820691adaa4d2ebd17ddb142b2393f895"
+    },
+    {
+      "index": 86,
+      "blind_id": "blind-7642ce2b",
+      "task_id": "T3",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-7642ce2b.md",
+      "dossier_sha256": "f7b5911cb00f7cd6428c19b05b84e1ed230efb5e552ce51a4e5293857406584f"
+    },
+    {
+      "index": 87,
+      "blind_id": "blind-133a2264",
+      "task_id": "T5",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-133a2264.md",
+      "dossier_sha256": "dab349b569035f228463b296d8475aed583213caec5f6444dfcb4264242169f8"
+    },
+    {
+      "index": 88,
+      "blind_id": "blind-9bdac7ba",
+      "task_id": "T3",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-9bdac7ba.md",
+      "dossier_sha256": "30239150e4f86e4c29e807d8e3110a39759c8d3fae315ceefe2d0fdafbd534d8"
+    },
+    {
+      "index": 89,
+      "blind_id": "blind-f16c6a68",
+      "task_id": "T1",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-f16c6a68.md",
+      "dossier_sha256": "b78832833cda860242ebc3dfbf1f61643258ea989381c7e0f3ce8fbd1ddc0d5b"
+    },
+    {
+      "index": 90,
+      "blind_id": "blind-bfc3b46e",
+      "task_id": "T3",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-bfc3b46e.md",
+      "dossier_sha256": "b0495124413e042701a750634686d099a1a50fe3ddea11e87a58d0ee6db2dc8e"
+    },
+    {
+      "index": 91,
+      "blind_id": "blind-aa9fbf12",
+      "task_id": "T5",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-aa9fbf12.md",
+      "dossier_sha256": "9791d04455e77248ee6aa5c7f3eb4923b3a30b792a87539b55676804f68dd9f6"
+    },
+    {
+      "index": 92,
+      "blind_id": "blind-8bf56299",
+      "task_id": "T5",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-8bf56299.md",
+      "dossier_sha256": "f1de2bad8cdd8270cc84512042057f3b64e5d6f51b641867da3d57736e45bc1f"
+    },
+    {
+      "index": 93,
+      "blind_id": "blind-77ecdedc",
+      "task_id": "T5",
+      "auto_hint": "INCOMPLETE",
+      "artifact_pages": null,
+      "dossier_file": "dossiers/blind-77ecdedc.md",
+      "dossier_sha256": "a36dd6a616517ae46772a995fb6457cdbdea62bb1256033e3a28a1ddfc269f0e"
+    },
+    {
+      "index": 94,
+      "blind_id": "blind-116b4d26",
+      "task_id": "T2",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-116b4d26.md",
+      "dossier_sha256": "e0fd0b1cfc3d546f91dcd2000191dd9ae7e25fadf55824f022c6b6e2b79e0734"
+    },
+    {
+      "index": 95,
+      "blind_id": "blind-b0396f65",
+      "task_id": "T2",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": 1,
+      "dossier_file": "dossiers/blind-b0396f65.md",
+      "dossier_sha256": "bcab3687d5bb50a37ed0a276617e281673eab70e6cda8cdf3adaf4a3f331bb08"
+    },
+    {
+      "index": 96,
+      "blind_id": "blind-083521d5",
+      "task_id": "T1",
+      "auto_hint": "NEEDS_BLIND_REVIEW",
+      "artifact_pages": null,
+      "dossier_file": "dossiers/blind-083521d5.md",
+      "dossier_sha256": "38887c0b10d27ad8afba67431cfac1b28d19b9cdb7aba8619019749ad9d606d3"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "status": "OK",
+  "exit_code": 0,
+  "elapsed_seconds": 49.31,
+  "session_id": "01a23aae-d681-73a2-9a91-b0e504c415bf",
+  "t4_mutation": {
+    "mode": "G0_file",
+    "mutated": true
+  },
+  "usage": {
+    "inputTokens": 123115,
+    "cachedInputTokens": 114688,
+    "outputTokens": 1385,
+    "reasoningOutputTokens": 0,
+    "totalTokens": 124500
+  }
+}

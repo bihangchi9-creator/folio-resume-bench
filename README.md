@@ -39,22 +39,23 @@ Lab scripts (Track A) freeze the human into a static prompt. In real Agent-nativ
 
 ---
 
-## 🔬 Track A: Controlled Lab Ablation (Wave 1 — 54 Isolated Runs)
+## 🔬 Track A: Controlled Scenario Eval (Wave 1 + Wave 2 — 96 Archived Runs)
 
-Before opening Track B, we ran **54 strictly isolated runs** across **5 synthetic tasks (`T1–T5`)** and **3 public model families** (**Codex · Gemini · DeepSeek**) to separate **Product Context (`G1 − G0`)**, **Vertical Skill (`G2 − G1`)**, and **Model Leverage (`G3`)** — complete with **35 rendered PNG page previews** and **40 PDFs**.
+Before opening Track B (**Pair Eval / `You × Your Agent`**), we ran **96 archived isolated runs** (+ 1 documented DeepSeek `T1 G1` 360s timeout) across **6 frozen synthetic tasks (`T1–T5 + T4S Silent Human Edit`)** and **3 public model families** (**Codex · Gemini · DeepSeek**) — including a `6 tasks × 3 conditions × 3 reps = 54` Codex matrix under per-run `isolated-home` isolation (`v1.2.1`), **63 rendered 1-page A4 PNGs**, and **72 PDFs**. This repository is an open **Scenario Evaluation Suite** validating the `Product Context + CLI + Skill` architecture rather than a leaderboard ranking base models.
 
-![Wave 1 Pilot Highlights](assets/ablation-matrix.png)
+![Controlled Scenario Eval Highlights](assets/ablation-matrix.png)
 
-- **Product Context (`G1 − G0`)**: Connecting Folio without any Skill immediately enforces 100% master-resume protection, review gating (`proposal.submit`), and `v3 → v4` version-lock handoff — eliminating silent overwrites and page-count guessing seen in raw local-file runs (`G0`).
-- **Vertical Skill (`G2 − G1`)**: Proactive visual self-verification (`Agent Self-Verified`) jumps to **80%–100%** across all 3 families, unlocks persistent `target`/`brief` handover context and `supersedesProposalId` self-correction (Gemini T5 auto-fixing a 2-page overflow into 1 page), and cuts **DeepSeek hard-task latency by 32%–35%** and **tokens by ~34%**.
+- **Cross-Model 1-Page Convergence (`63/63` Folio PDFs)**: Across Codex, Gemini, and DeepSeek — even starting from a tangled 5,015-byte 3-page messy Word import (`T5`) — all **63 rendered Folio PDFs** strictly fit 1-page A4 with zero master-resume overwrites; lighter models (`GPT-6-Luna`) stop safely with zero file corruption when exceeding step limits.
+- **Silent Human Edit Evidence (`T4S`)**: When a human silently edits `v3 → v4` and forgets to notify the terminal Agent, flagship `gpt-6.2-astra` in raw-file mode (`G0 r2`) overwrites `resume.md` and triggers a **double R4 regression** (reverts `"参与"` back to `"主导"` and resurrects the deleted campus project). Across Folio `G1/G2`, **`8/8` (100%)** submit on `baseVersion: 4` while preserving both silent human edits.
+- **Skill Workflow Discipline & Honest Audit Boundaries**: Adding the official Skill (`G2`) enabled Gemini `T5` to detect a 2-page preview and self-correct to 1 page via `supersedesProposalId`, and pulled DeepSeek `T1` from a `>360s` timeout (`G1`) into a `234.6s` completion (`G2`). Exploratory dual-LLM grading artifacts (`results/blind-eval/`) and independent adversarial audit caveats (including missing `openQuestions` in early blind packs for `T3 G1`, backup-file selection on DeepSeek `T4 G0`, and one-sided judge strictness) are archived transparently without overclaiming generalized score lifts.
 - **Full Evidence & Visuals**:
   - Deep-Dive Essay (ZH): [`docs/pilot-essay-v1.md`](docs/pilot-essay-v1.md)
-  - 54-Run Summary Report: [`results/PILOT-WAVE1-REPORT.md`](results/PILOT-WAVE1-REPORT.md)
-  - Full Gallery (35 PNGs + 40 PDFs): [`results/PREVIEW-GALLERY.md`](results/PREVIEW-GALLERY.md)
+  - Wave 2 Report & Exploratory Grading Archive: [`results/WAVE2-STABILITY-AND-BLIND-REPORT.md`](results/WAVE2-STABILITY-AND-BLIND-REPORT.md) · [`results/blind-eval/BLIND-EVAL-REPORT.md`](results/blind-eval/BLIND-EVAL-REPORT.md)
+  - Wave 1 Cross-Family Report & Visual Gallery: [`results/PILOT-WAVE1-REPORT.md`](results/PILOT-WAVE1-REPORT.md) · [`results/PREVIEW-GALLERY.md`](results/PREVIEW-GALLERY.md)
 
 ### Cross-Model Visual Convergence (Real T5 Rendered A4 Outputs)
 
-Even starting from a tangled 5,015-byte 2–3 page messy import (`T5`), all three public model families converge into crisp, strictly 1-page A4 resumes through Folio's deterministic renderer:
+Even starting from a tangled 5,015-byte 2–3 page messy import (`T5`), all three public model families converge into strictly 1-page A4 resumes through Folio's deterministic renderer *(note: DeepSeek `T5 G2` fits 1 page while keeping the script project inside Work Experience — flagged by `has_project_separated=false`, illustrating why the human review gate remains essential)*:
 
 | Codex (`gpt-6.2-astra` · G2) | Gemini (`4-Neon` · G2, auto-fixed 2p→1p) | DeepSeek (`deepseek-flash` · G2) |
 | :---: | :---: | :---: |
@@ -71,19 +72,19 @@ folio-resume-bench/
  ├── assets/                        # Editorial diagrams & benchmark visuals
  ├── skills/folio-bench-track-b/    # 【Track B Skill】Teaches any external Agent how to co-run & PR
  ├── community-runs/                # 【Track B PR Zone】Submit your "You × Your Agent" report here
- ├── docs/pilot-essay-v1.md         # Track A 54-run deep-dive essay (ZH)
- ├── framework/                     # Reusable L0–L5 spec (v1.1) & blind grading rubric
- ├── prompts/                       # 16 frozen first-person bilingual prompts (zh/ + en/ + SHA256SUMS)
+ ├── docs/pilot-essay-v1.md         # Track A 96-run deep-dive essay (ZH)
+ ├── framework/                     # Reusable L0–L5 spec (v1.1 + v1.2 addendum) & blind grading rubric
+ ├── prompts/                       # 18 frozen first-person bilingual prompts (T1–T5 + T4S, SHA256SUMS)
  ├── fixtures/                      # 100% synthetic personas & T5 messy Word baseline
- ├── runner/                        # 4-layer isolated runner (Codex / dsh / manual-UI), seeder, sanitizer
- ├── checks/                        # Hardened programmatic checks (v1.1.1)
- └── results/                       # 54 sanitized Wave 1 runs, summaries & 35 PNG previews
+ ├── runner/                        # Hermetic isolated runner, blind-pack builder, dual-judge merger, sanitizer
+ ├── checks/                        # Hardened programmatic checks (v1.2.0)
+ └── results/                       # 96 sanitized runs (Wave 1 + Wave 2), 63 PNG previews & blind-eval/
 ```
 
 ```bash
-python3 runner/freeze_prompts.py --verify   # Verify all 16 frozen bilingual prompts
+python3 runner/freeze_prompts.py --verify   # Verify all 18 frozen bilingual prompts
 node runner/seed_fixtures.mjs               # Seed immutable T1–T5 golden SQLite snapshots
-python3 runner/bench.py run --task T5 --group G2 --runner codex --model gpt-6.2-astra --rep 1 --batch my-batch
+python3 runner/bench.py run --task T4S --group G2 --runner codex --model gpt-6.2-astra --rep 1 --batch my-batch
 python3 runner/render_previews.py results/my-batch && python3 runner/summarize.py results/my-batch
-python3 runner/sanitize.py . --audit        # Open-source hygiene & PII check
+python3 runner/verify_repo_consistency.py   # Full prompt freeze + hygiene + 96-run consistency check
 ```

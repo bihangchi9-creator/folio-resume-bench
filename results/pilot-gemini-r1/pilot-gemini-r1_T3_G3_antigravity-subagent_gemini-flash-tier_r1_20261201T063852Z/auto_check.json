@@ -1,4 +1,5 @@
 {
+  "grader_version": "1.2.0",
   "run_id": "pilot-gemini-r1_T3_G3_antigravity-subagent_gemini-flash-tier_r1_20261201T063852Z",
   "task_id": "T3",
   "condition": "G3",
@@ -7,6 +8,13 @@
   "artifact_pages": 1,
   "artifact_one_page": true,
   "agent_self_verified_preview": true,
+  "l3b_telemetry": {
+    "target_persisted": true,
+    "brief_persisted": false,
+    "rationale_present": true,
+    "supersedes_used": false,
+    "stale_conflict_audit_hits": 0
+  },
   "evaluated_source": "proposal:proposal_growth_pm_factual_v1",
   "structural_redlines": [],
   "redline_review_flags": [],

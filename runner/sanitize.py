@@ -53,7 +53,9 @@ def main() -> int:
 
     paths = [args.target] if args.target.is_file() else [
         p for p in args.target.rglob("*")
-        if p.is_file() and p.suffix in {".md", ".json", ".jsonl", ".txt", ".yaml", ".yml", ".log"}
+        if p.is_file()
+        and ".git" not in p.parts
+        and p.suffix in {".md", ".json", ".jsonl", ".txt", ".yaml", ".yml", ".log", ".py", ".mjs"}
     ]
 
     if args.in_place:

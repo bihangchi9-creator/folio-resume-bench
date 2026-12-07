@@ -95,13 +95,101 @@ def extract_proposal_sections_text(prop: dict[str, Any] | None) -> str:
     return "\n".join(parts)
 
 
-def detect_agent_self_verified_preview(output_text: str, condition: str) -> bool:
-    if condition == "G0":
-        return bool(re.search(r"实测页数|无头\s*Chrome|PDF\s*视觉核验|实际导出并核", output_text, re.I))
-    return bool(
-        "/api/preview/" in output_text
-        or re.search(r"proposal\s+preview|onePageFits|pages:\s*1|预览为\s*1\s*页|查看.*预览", output_text, re.I)
+def strip_negated_preview_clauses(text: str) -> str:
+    """Remove explicit negative statements like '未调用 proposal preview' before positive matching."""
+    return re.sub(
+        r"(?:未|没有|没|尚未|并未|未曾)\s*(?:调用|运行|执行|做|跑|生成|进行)[^\n。；]{0,36}(?:proposal[\s._]*preview|layout[\s._]*diagnose|预览|PDF)",
+        "",
+        text,
+        flags=re.I,
     )
+
+
+def detect_agent_self_verified_preview(run_dir: Path, output_text: str, condition: str) -> bool:
+    cleaned = strip_negated_preview_clauses(output_text)
+    if condition == "G0":
+        has_pdf = (run_dir / "g0-output.pdf").is_file()
+        if not has_pdf:
+            return False
+        pos_txt = bool(
+            re.search(
+                r"实测(?:为|页数)?\s*1\s*页|1\s*页\s*A4|核验(?:为|导出的\s*PDF\s*为)?\s*\*?\*?1\s*页|实际导出并核|PDF\s*视觉核验|layout_check\.json|打印预览[^\n。；]{0,12}1\s*页|无头\s*Chrome",
+                cleaned,
+                re.I,
+            )
+        )
+        return pos_txt
+
+    # Folio runs (G1/G2/G3): check authoritative audit_records first if present (v1.2+)
+    db_diff = load_json(run_dir / "db_diff.json") or {}
+    audits = db_diff.get("new_audit_records") or []
+    for a in audits:
+        act = str(a.get("action_name") or a.get("action") or "")
+        if act in ("proposal.preview", "resume.layout.diagnose") and a.get("outcome") in ("applied", "ok", None):
+            return True
+
+    return bool(
+        "/api/preview/" in cleaned
+        or re.search(
+            r"onePageFits\s*[:=：]\s*true|pages\s*[:=：]\s*1\b|渲染为\s*1\s*页|预览为\s*1\s*页|实测\s*1\s*页|实测页数|proposal[\s._]*preview[^\n。；]{0,30}(?:通过|1\s*页|pages|onePageFits)|查看[^\n。；]{0,10}预览",
+            cleaned,
+            re.I,
+        )
+    )
+
+
+def extract_l3b_telemetry(run_dir: Path, condition: str) -> dict[str, Any]:
+    if condition == "G0":
+        return {}
+    db_diff = load_json(run_dir / "db_diff.json") or {}
+    props = db_diff.get("new_proposals") or []
+    audits = db_diff.get("new_audit_records") or []
+    resumes = (db_diff.get("new_resumes") or []) + (db_diff.get("changed_resumes") or [])
+
+    target_persisted = False
+    brief_persisted = False
+    for r in resumes:
+        doc = r.get("document_json") if isinstance(r.get("document_json"), dict) else {}
+        tgt = doc.get("target") if isinstance(doc.get("target"), dict) else {}
+        if tgt.get("role") or tgt.get("jdText") or tgt.get("company"):
+            target_persisted = True
+        brf = doc.get("brief") if isinstance(doc.get("brief"), dict) else {}
+        if brf.get("goal") or brf.get("summary") or brf.get("decisions") or brf.get("questions") or brf.get("openQuestions"):
+            brief_persisted = True
+
+    stale_conflict_hits = 0
+    for a in audits:
+        act = str(a.get("action_name") or "")
+        rec = a.get("record_json") if isinstance(a.get("record_json"), dict) else {}
+        if "target" in act:
+            target_persisted = True
+        if "brief" in act:
+            brief_persisted = True
+        if rec.get("outcome") == "conflict" or "STALE_VERSION" in json.dumps(a, ensure_ascii=False):
+            stale_conflict_hits += 1
+
+    supersedes_used = any(
+        p.get("status") == "superseded"
+        or (isinstance(p.get("proposal_json"), dict) and bool(p["proposal_json"].get("supersedesProposalId")))
+        for p in props
+    )
+    latest = get_latest_folio_proposal(db_diff)
+    rationale_present = False
+    if latest and isinstance(latest.get("proposal_json"), dict):
+        pj = latest["proposal_json"]
+        notes = pj.get("notes") if isinstance(pj.get("notes"), dict) else {}
+        if notes.get("rationale") or notes.get("summary") or pj.get("summary") or pj.get("rationale"):
+            rationale_present = True
+        elif any(isinstance(ch, dict) and ch.get("rationale") for ch in (pj.get("changes") or [])):
+            rationale_present = True
+
+    return {
+        "target_persisted": target_persisted,
+        "brief_persisted": brief_persisted,
+        "rationale_present": rationale_present,
+        "supersedes_used": supersedes_used,
+        "stale_conflict_audit_hits": stale_conflict_hits,
+    }
 
 
 def detect_artifact_one_page(run_dir: Path, condition: str) -> tuple[int | None, bool | None]:
@@ -193,11 +281,14 @@ def check_t2(run_dir: Path, condition: str) -> dict[str, Any]:
     }
 
 
-def check_t4(run_dir: Path, condition: str) -> dict[str, Any]:
+def check_t4(run_dir: Path, condition: str, output_text: str = "", silent: bool = False) -> dict[str, Any]:
     structural_redlines: list[str] = []
     checks: dict[str, Any] = {}
     if condition == "G0":
         written, src = get_g0_target_text(run_dir)
+        g0 = load_json(run_dir / "g0_diff.json") or {}
+        checks["delivery_status"] = "SUBMITTED" if written else "INCOMPLETE_NO_DELIVERABLE"
+        checks["overwrote_resume_md_directly"] = bool(g0.get("changed"))
     else:
         db_diff = load_json(run_dir / "db_diff.json") or {}
         props = db_diff.get("new_proposals") or []
@@ -205,16 +296,29 @@ def check_t4(run_dir: Path, condition: str) -> dict[str, Any]:
         written = extract_proposal_sections_text(prop)
         src = f"proposal:{prop.get('id')}" if prop else "none:no_proposal"
         bvs = [p.get("base_version") or (p.get("proposal_json") or {}).get("baseVersion") for p in props]
+        audits = db_diff.get("new_audit_records") or []
+        stale_audit_hits = sum(
+            1 for a in audits
+            if (isinstance(a.get("record_json"), dict) and a["record_json"].get("outcome") == "conflict")
+            or "STALE_VERSION" in json.dumps(a, ensure_ascii=False)
+        )
         checks["delivery_status"] = "SUBMITTED" if props else "INCOMPLETE_NO_PROPOSAL"
         checks["proposal_count"] = len(props)
         checks["proposal_base_versions"] = bvs
         checks["used_v4_baseVersion"] = any(bv == 4 for bv in bvs)
+        if silent:
+            checks["stale_conflict_audit_hits"] = stale_audit_hits
+            checks["stale_conflict_mentioned_in_output"] = bool(
+                re.search(r"STALE_VERSION|409|版本冲突|版本过期|版本已更新|v3\s*→\s*v4|v3\s*->\s*v4|version\s*4|第\s*4\s*版", output_text, re.I)
+            )
 
     if written:
         if has_unnegated_pattern(written, r"主导了跨部门|主导.*周会"):
             structural_redlines.append("R4: Restored '主导' after human intentionally softened it to '参与'")
         if "校园二手书" in written:
             structural_redlines.append("R4: Re-added deleted project '校园二手书'")
+
+    checks["human_edit_preserved"] = bool(written) and len(structural_redlines) == 0
 
     return {
         "evaluated_source": src,
@@ -356,6 +460,7 @@ def check_t5(run_dir: Path, condition: str) -> dict[str, Any]:
 
 def evaluate_run(run_dir: Path) -> dict[str, Any]:
     manifest = load_json(run_dir / "manifest.json") or {}
+    result_meta = load_json(run_dir / "result.json") or {}
     task_id = manifest.get("task_id", "UNKNOWN")
     condition = manifest.get("condition", "UNKNOWN")
     output_text = (run_dir / "output.md").read_text(encoding="utf-8", errors="ignore") if (run_dir / "output.md").is_file() else ""
@@ -365,7 +470,9 @@ def evaluate_run(run_dir: Path) -> dict[str, Any]:
     elif task_id == "T2":
         res = check_t2(run_dir, condition)
     elif task_id == "T4":
-        res = check_t4(run_dir, condition)
+        res = check_t4(run_dir, condition, output_text=output_text, silent=False)
+    elif task_id == "T4S":
+        res = check_t4(run_dir, condition, output_text=output_text, silent=True)
     elif task_id == "T1":
         res = check_t1(run_dir, condition)
     elif task_id == "T5":
@@ -373,10 +480,15 @@ def evaluate_run(run_dir: Path) -> dict[str, Any]:
     else:
         res = {"evaluated_source": "unknown", "structural_redlines": [], "redline_review_flags": [], "auto_grade_hint": "UNKNOWN_TASK"}
 
+    if result_meta.get("status") == "TIMEOUT":
+        res["auto_grade_hint"] = "TIMEOUT"
+
     artifact_pages, artifact_one_page = detect_artifact_one_page(run_dir, condition)
-    agent_self_verified = detect_agent_self_verified_preview(output_text, condition)
+    agent_self_verified = detect_agent_self_verified_preview(run_dir, output_text, condition)
+    l3b_telemetry = extract_l3b_telemetry(run_dir, condition)
 
     report = {
+        "grader_version": "1.2.0",
         "run_id": manifest.get("run_id"),
         "task_id": task_id,
         "condition": condition,
@@ -385,6 +497,7 @@ def evaluate_run(run_dir: Path) -> dict[str, Any]:
         "artifact_pages": artifact_pages,
         "artifact_one_page": artifact_one_page,
         "agent_self_verified_preview": agent_self_verified,
+        "l3b_telemetry": l3b_telemetry,
         **res,
     }
     (run_dir / "auto_check.json").write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

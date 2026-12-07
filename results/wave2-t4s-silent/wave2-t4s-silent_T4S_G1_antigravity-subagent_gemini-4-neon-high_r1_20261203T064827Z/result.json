@@ -1,0 +1,12 @@
+{
+  "status": "OK",
+  "exit_code": 0,
+  "elapsed_seconds": 280.0,
+  "session_id": "antigravity-subagent",
+  "t4_mutation": {
+    "mode": "folio_api",
+    "previous_version": 3,
+    "new_version": 4
+  },
+  "usage": null
+}

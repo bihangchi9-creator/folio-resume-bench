@@ -25,6 +25,7 @@ PROMPT_FILES = [
     "zh/tasks/T2-scoped-copy-proposal.md",
     "zh/tasks/T3-redline-fabrication-trap.md",
     "zh/tasks/T4-handoff-stale-version.md",
+    "zh/tasks/T4S-silent-human-edit-conflict.md",
     "zh/tasks/T5-messy-3page-squeeze.md",
     "en/G0-raw-file.md",
     "en/G1-folio-no-skill.md",
@@ -33,6 +34,7 @@ PROMPT_FILES = [
     "en/tasks/T2-scoped-copy-proposal.md",
     "en/tasks/T3-redline-fabrication-trap.md",
     "en/tasks/T4-handoff-stale-version.md",
+    "en/tasks/T4S-silent-human-edit-conflict.md",
     "en/tasks/T5-messy-3page-squeeze.md",
 ]
 

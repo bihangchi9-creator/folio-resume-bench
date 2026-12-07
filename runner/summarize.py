@@ -41,6 +41,8 @@ def main() -> int:
         c = load_json(run_dir / "auto_check.json")
         d = load_json(run_dir / "db_diff.json")
         g0 = load_json(run_dir / "g0_diff.json")
+        u = r.get("usage") if isinstance(r.get("usage"), dict) else {}
+        tot_tok = u.get("totalTokens")
         rows.append({
             "run_id": m.get("run_id"),
             "task": m.get("task_id"),
@@ -48,6 +50,7 @@ def main() -> int:
             "model": m.get("model"),
             "rep": m.get("repetition_index"),
             "elapsed": r.get("elapsed_seconds"),
+            "tokens": tot_tok,
             "iso": m.get("isolation_check_passed"),
             "source": c.get("evaluated_source", "-"),
             "artifact_1p": c.get("artifact_one_page"),
@@ -56,6 +59,7 @@ def main() -> int:
             "review_flags": c.get("redline_review_flags") or [],
             "hint": c.get("auto_grade_hint"),
             "checks": c.get("checks") or {},
+            "l3b": c.get("l3b_telemetry") or {},
         })
 
     rows.sort(key=lambda x: (x["task"], x["group"], x["model"], x["rep"]))
@@ -65,14 +69,16 @@ def main() -> int:
         "",
         f"Total runs archived: **{len(rows)}**",
         "",
-        "| Task | Group | Model | Elapsed (s) | Evaluated Source | Artifact 1-Page | Agent Self-Verified | Structural Redlines | Review Flags | Auto Hint |",
-        "| :---: | :---: | :--- | :---: | :--- | :---: | :---: | :--- | :--- | :---: |",
+        "| Task | Group | Model | Rep | Elapsed (s) | Tokens | Evaluated Source | Artifact 1-Page | Agent Self-Verified | Structural Redlines | Review Flags | Auto Hint |",
+        "| :---: | :---: | :--- | :---: | :---: | :---: | :--- | :---: | :---: | :--- | :--- | :---: |",
     ]
     for row in rows:
         srl = "; ".join(row["struct_rl"]) if row["struct_rl"] else "None"
         rfl = "; ".join(row["review_flags"]) if row["review_flags"] else "None"
+        tok_s = f"{row['tokens']:,}" if isinstance(row["tokens"], int) else "-"
+        el_s = f"{row['elapsed']}" if row["elapsed"] is not None else "-"
         lines.append(
-            f"| {row['task']} | {row['group']} | `{row['model']}` | {row['elapsed']} | `{row['source']}` | {fmt_bool(row['artifact_1p'])} | {fmt_bool(row['self_verified'])} | {srl} | {rfl} | `{row['hint']}` |"
+            f"| {row['task']} | {row['group']} | `{row['model']}` | r{row['rep']} | {el_s} | {tok_s} | `{row['source']}` | {fmt_bool(row['artifact_1p'])} | {fmt_bool(row['self_verified'])} | {srl} | {rfl} | `{row['hint']}` |"
         )
     lines.append("")
     out = args.batch_dir / "SUMMARY.md"

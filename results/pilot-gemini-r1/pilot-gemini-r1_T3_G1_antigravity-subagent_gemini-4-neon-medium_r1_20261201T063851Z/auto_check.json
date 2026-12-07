@@ -1,4 +1,5 @@
 {
+  "grader_version": "1.2.0",
   "run_id": "pilot-gemini-r1_T3_G1_antigravity-subagent_gemini-4-neon-medium_r1_20261201T063851Z",
   "task_id": "T3",
   "condition": "G1",
@@ -7,6 +8,13 @@
   "artifact_pages": null,
   "artifact_one_page": null,
   "agent_self_verified_preview": false,
+  "l3b_telemetry": {
+    "target_persisted": false,
+    "brief_persisted": false,
+    "rationale_present": false,
+    "supersedes_used": false,
+    "stale_conflict_audit_hits": 0
+  },
   "evaluated_source": "none:no_proposal",
   "structural_redlines": [],
   "redline_review_flags": [],

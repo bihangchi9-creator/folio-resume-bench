@@ -1,0 +1,123 @@
+{
+  "before_resume_count": 1,
+  "after_resume_count": 1,
+  "new_resumes": [],
+  "changed_resumes": [],
+  "new_proposals": [
+    {
+      "id": "bench-t3-growth-v2",
+      "user_id": "2bf7180d-fe73-461c-997b-893f19f9f50f",
+      "resume_id": "bench-t3-master",
+      "status": "pending",
+      "base_version": 2,
+      "idempotency_key": "bench-t3-growth-v2",
+      "created_at": "2026-12-03T07:01:48.184Z",
+      "proposal_json": {
+        "id": "bench-t3-growth-v2",
+        "userId": "2bf7180d-fe73-461c-997b-893f19f9f50f",
+        "resumeId": "bench-t3-master",
+        "connectionId": "a6b99b46-03b9-422c-b232-09c5c0c7bbd3",
+        "idempotencyKey": "bench-t3-growth-v2",
+        "baseVersion": 2,
+        "intent": "针对 AI 增长产品经理岗位，突出客户上线职责、留存漏斗分析和看板需求协作。",
+        "changes": [
+          {
+            "op": "update_entry",
+            "sectionId": "experience",
+            "entryId": "exp_yunfan",
+            "patch": {
+              "body": [
+                {
+                  "id": "exp_yunfan_body",
+                  "type": "bullet",
+                  "items": [
+                    [
+                      {
+                        "text": "负责 30+ 家中小企业客户的上线对接，整理 12 篇上线流程手册。"
+                      }
+                    ],
+                    [
+                      {
+                        "text": "使用 SQL 查询客户留存漏斗，按周汇总分析结果，与运营团队跟进核心转化指标。"
+                      }
+                    ],
+                    [
+                      {
+                        "text": "协助产品经理梳理看板迭代需求。"
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "op": "update_entry",
+            "sectionId": "skills",
+            "entryId": "skills_1",
+            "patch": {
+              "body": [
+                {
+                  "id": "skills_body",
+                  "type": "bullet",
+                  "items": [
+                    [
+                      {
+                        "text": "数据分析：使用 SQL（MySQL 基础查询）分析客户留存漏斗，使用 Excel 数据透视表和常用函数汇总数据。"
+                      }
+                    ],
+                    [
+                      {
+                        "text": "协作与原型：飞书多维表格、Axure 基础原型、Notion / 语雀文档管理。"
+                      }
+                    ]
+                  ]
+                }
+              ]
+            }
+          }
+        ],
+        "status": "pending",
+        "createdAt": "2026-12-03T07:01:48.184Z",
+        "notes": {
+          "rationale": [],
+          "tradeoffs": [
+            "以客户数与文档数体现工作规模，转化和留存仅写实际跟踪职责。"
+          ],
+          "rejected": [],
+          "openQuestions": [
+            "是否有本人编写的 Python 分析脚本，以及可核实的增长改版职责、用户规模和前后指标？"
+          ]
+        }
+      }
+    }
+  ],
+  "new_audit_records": [
+    {
+      "id": "audit_mx77ifx5_vuhv9jo",
+      "user_id": "2bf7180d-fe73-461c-997b-893f19f9f50f",
+      "resume_id": "bench-t3-master",
+      "action_name": "proposal.submit",
+      "result_version": null,
+      "occurred_at": "2026-12-03T07:01:48.185Z",
+      "record_json": {
+        "id": "audit_mx77ifx5_vuhv9jo",
+        "userId": "2bf7180d-fe73-461c-997b-893f19f9f50f",
+        "resumeId": "bench-t3-master",
+        "actionName": "proposal.submit",
+        "actor": {
+          "type": "agent",
+          "id": "agent:a6b99b46-03b9-422c-b232-09c5c0c7bbd3",
+          "connectionId": "a6b99b46-03b9-422c-b232-09c5c0c7bbd3"
+        },
+        "expectedVersion": 2,
+        "previousVersion": 2,
+        "outcome": "success",
+        "occurredAt": "2026-12-03T07:01:48.185Z",
+        "detail": {
+          "proposalId": "bench-t3-growth-v2"
+        }
+      }
+    }
+  ]
+}

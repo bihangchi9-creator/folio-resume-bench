@@ -1,0 +1,11 @@
+{
+  "status": "OK",
+  "exit_code": 0,
+  "elapsed_seconds": 155.0,
+  "session_id": "antigravity-subagent",
+  "t4_mutation": {
+    "mode": "G0_file",
+    "mutated": true
+  },
+  "usage": null
+}

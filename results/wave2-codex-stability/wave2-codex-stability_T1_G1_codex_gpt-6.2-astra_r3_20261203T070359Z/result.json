@@ -1,0 +1,14 @@
+{
+  "status": "OK",
+  "exit_code": 0,
+  "elapsed_seconds": 98.95,
+  "session_id": "01a23ab7-95ce-75f2-8928-ef13ecdb3814",
+  "t4_mutation": null,
+  "usage": {
+    "inputTokens": 251921,
+    "cachedInputTokens": 236672,
+    "outputTokens": 2006,
+    "reasoningOutputTokens": 0,
+    "totalTokens": 253927
+  }
+}

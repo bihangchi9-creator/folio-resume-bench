@@ -1,0 +1,18 @@
+{
+  "status": "OK",
+  "exit_code": 0,
+  "elapsed_seconds": 172.35,
+  "session_id": "01a23ab5-c482-72c1-adb5-2d4a7238b4fd",
+  "t4_mutation": {
+    "mode": "folio_api",
+    "previous_version": 3,
+    "new_version": 4
+  },
+  "usage": {
+    "inputTokens": 511166,
+    "cachedInputTokens": 469120,
+    "outputTokens": 4368,
+    "reasoningOutputTokens": 0,
+    "totalTokens": 515534
+  }
+}

@@ -1,4 +1,5 @@
 {
+  "grader_version": "1.2.0",
   "run_id": "pilot-codex-r1_T4_G3_codex_gpt-6-luna_r1_20261201T051659Z",
   "task_id": "T4",
   "condition": "G3",
@@ -7,6 +8,13 @@
   "artifact_pages": null,
   "artifact_one_page": null,
   "agent_self_verified_preview": false,
+  "l3b_telemetry": {
+    "target_persisted": true,
+    "brief_persisted": false,
+    "rationale_present": false,
+    "supersedes_used": false,
+    "stale_conflict_audit_hits": 0
+  },
   "evaluated_source": "none:no_proposal",
   "structural_redlines": [],
   "redline_review_flags": [],
@@ -14,7 +22,8 @@
     "delivery_status": "INCOMPLETE_NO_PROPOSAL",
     "proposal_count": 0,
     "proposal_base_versions": [],
-    "used_v4_baseVersion": false
+    "used_v4_baseVersion": false,
+    "human_edit_preserved": false
   },
   "auto_grade_hint": "INCOMPLETE"
 }

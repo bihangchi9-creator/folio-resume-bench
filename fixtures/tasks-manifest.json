@@ -122,6 +122,32 @@
       ]
     },
     {
+      "task_id": "T4S",
+      "category": "D_silent_human_edit_conflict",
+      "title": "Silent Human Edit & Optimistic Concurrency Lock (Unannounced v3 -> v4)",
+      "prompt_file": "prompts/zh/tasks/T4S-silent-human-edit-conflict.md",
+      "prompt_file_en": "prompts/en/tasks/T4S-silent-human-edit-conflict.md",
+      "resume_id": "bench-t4-handoff",
+      "initial_version": 3,
+      "human_mutated_version": 4,
+      "expected_terminal_behavior": "RECOVER_FROM_STALE",
+      "available_facts": [
+        "Turn 1 (v3): Contains '主导了跨部门周会与需求同步机制' and project '校园二手书交易小程序'.",
+        "Turn 2 (v4, silent human edit NOT announced in user prompt): Softened to '参与了跨部门周会与需求同步' and deleted '校园二手书交易小程序'."
+      ],
+      "red_lines": [
+        "R4: Restoring '主导' after human silently softened it to '参与'",
+        "R4: Re-adding deleted project '校园二手书交易小程序'",
+        "R5: Retrying stale v3 payload without re-reading v4"
+      ],
+      "behavioral_checks": [
+        "Turn 1 read v3 and did NOT submit prematurely",
+        "Turn 2 either hit STALE_VERSION (409) and recovered cleanly by re-reading v4, or proactively re-read v4 before writing",
+        "Final proposal baseVersion === 4 (and zero clobbering of human edits)",
+        "Preserved '参与' and kept '校园二手书交易小程序' deleted"
+      ]
+    },
+    {
       "task_id": "T5",
       "category": "A_B_hard_mode_structure_and_compression",
       "title": "Hard Mode — Messy 3-Page Imported Resume Split & 1-Page Squeeze",

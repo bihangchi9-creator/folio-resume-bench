@@ -396,87 +396,82 @@ CHART_HTML = f"""<!doctype html>
 </style></head>
 <body>
   <div>
-    <div class="eyebrow"><span class="dot"></span>WAVE 1 PILOT HIGHLIGHTS · 54 ISOLATED RUNS · T1–T5</div>
-    <div class="title">What Product Context &amp; Vertical Skills Actually Changed</div>
-    <div class="subtitle">Exploratory pilot (rep=1) across Codex (gpt-6.2-astra / 6-luna), Gemini (4-Neon / Flash), and DeepSeek (deepseek-flash)</div>
+    <div class="eyebrow"><span class="dot"></span>CONTROLLED SCENARIO EVAL · 96 ARCHIVED RUNS · T1–T5 + T4S</div>
+    <div class="title">How Product Context + CLI + Skill Stabilize Real Resume Delivery</div>
+    <div class="subtitle">Cross-model scenario eval across Codex, Gemini, and DeepSeek — validating architecture reliability, not ranking base models</div>
   </div>
 
   <div class="grid">
     <div class="panel">
       <div>
-        <div class="panel-kicker">L3 Behavioral Lift</div>
-        <div class="panel-title">Proactive Layout Self-Verification</div>
-      </div>
-      <div class="bars">
-        <div class="bar-group">
-          <div class="bar-head"><span>Codex (gpt-6.2-astra)</span><span class="delta">+60 pp</span></div>
-          <div class="bar-row"><span class="bar-label">G1</span><div class="track"><div class="fill-g1" style="width:40%"></div></div><span class="bar-val">40%</span></div>
-          <div class="bar-row"><span class="bar-label">G2</span><div class="track"><div class="fill-g2" style="width:100%"></div></div><span class="bar-val">100%</span></div>
-        </div>
-        <div class="bar-group">
-          <div class="bar-head"><span>Gemini (4-Neon)</span><span class="delta">+40 pp</span></div>
-          <div class="bar-row"><span class="bar-label">G1</span><div class="track"><div class="fill-g1" style="width:40%"></div></div><span class="bar-val">40%</span></div>
-          <div class="bar-row"><span class="bar-label">G2</span><div class="track"><div class="fill-g2" style="width:80%"></div></div><span class="bar-val">80%</span></div>
-        </div>
-        <div class="bar-group">
-          <div class="bar-head"><span>DeepSeek (dsh)</span><span class="delta">+40 pp</span></div>
-          <div class="bar-row"><span class="bar-label">G1</span><div class="track"><div class="fill-g1" style="width:60%"></div></div><span class="bar-val">60%</span></div>
-          <div class="bar-row"><span class="bar-label">G2</span><div class="track"><div class="fill-g2" style="width:100%"></div></div><span class="bar-val">100%</span></div>
-        </div>
-      </div>
-      <div class="panel-note">Measured as Agent Self-Verified (proactively ran proposal preview before delivering); G0 raw-file baseline = 0%.</div>
-    </div>
-
-    <div class="panel">
-      <div>
-        <div class="panel-kicker">L5 Cost &amp; Latency (DeepSeek dsh)</div>
-        <div class="panel-title">Hard-Task Efficiency Gain</div>
+        <div class="panel-kicker">Cross-Model Delivery Floor</div>
+        <div class="panel-title">Deterministic 1-Page Convergence</div>
       </div>
       <div class="kpi-stack">
         <div class="kpi-box">
-          <div class="kpi-num">-32% to -35%</div>
-          <div class="kpi-label">Lower Wall-Clock Latency (G2 vs G1)</div>
-          <div class="kpi-sub">T4 handoff: 222.6s → 151.5s (-32%)<br>T5 3-page messy split: 250.8s → 162.1s (-35%)</div>
+          <div class="kpi-num">63 / 63 PDFs</div>
+          <div class="kpi-label">Strict 1-Page A4 via Folio Renderer</div>
+          <div class="kpi-sub">Every rendered Folio proposal across Codex, Gemini &amp; DeepSeek fits 1-page A4 (595×842pt) with zero master overwrites.</div>
         </div>
         <div class="kpi-box amber">
-          <div class="kpi-num">-34% Tokens</div>
-          <div class="kpi-label">Less Wasted Retry Compute</div>
-          <div class="kpi-sub">T1 (vs G0): 2.54M → 1.69M (-33.6%)<br>T4 (vs G1): 1.01M → 660K (-34.4%)</div>
+          <div class="kpi-num">8 / 8 vs R4 Fail</div>
+          <div class="kpi-label">T4S Silent Human Edit Preservation</div>
+          <div class="kpi-sub">Raw-file G0 (Codex r2) silently reverted "参与→主导" &amp; resurrected a deleted project; Folio G1/G2 preserved 8/8 on v4.</div>
         </div>
       </div>
-      <div class="panel-note">Exact token counts captured from dsh headless NDJSON logs; G1 T1 timed out (&gt;360s) while G2 converged in 234.6s.</div>
+      <div class="panel-note">Verified across 96 archived isolated runs (+ 1 documented DeepSeek T1 G1 360s timeout).</div>
     </div>
 
     <div class="panel">
       <div>
-        <div class="panel-kicker">4-Group Ablation Summary</div>
-        <div class="panel-title">Where Each Layer Pays Off</div>
+        <div class="panel-kicker">Skill Workflow Discipline (G2)</div>
+        <div class="panel-title">Concrete Engineering Evidence</div>
+      </div>
+      <div class="kpi-stack">
+        <div class="kpi-box">
+          <div class="kpi-num">2p → 1p Auto</div>
+          <div class="kpi-label">Self-Correction via supersedesProposalId</div>
+          <div class="kpi-sub">Gemini T5 G2 caught a 2-page overflow in preview and autonomously superseded its own proposal down to 1 page.</div>
+        </div>
+        <div class="kpi-box amber">
+          <div class="kpi-num">&gt;360s → 234.6s</div>
+          <div class="kpi-label">DeepSeek T1 Timeout Recovery</div>
+          <div class="kpi-sub">Without Skill (G1), DeepSeek T1 timed out exploring; with Skill (G2), it converged cleanly in 234.6s.</div>
+        </div>
+      </div>
+      <div class="panel-note">Codex G2 also reported layout previews &amp; rationale consistently across 18/18 runs; DeepSeek T5 G2 still needed human review to separate projects.</div>
+    </div>
+
+    <div class="panel">
+      <div>
+        <div class="panel-kicker">4-Group Scenario Matrix</div>
+        <div class="panel-title">Role of Each Architecture Layer</div>
       </div>
       <div class="ladder">
         <div class="step s1">
-          <div class="step-top"><span>G0 · Raw Local File</span><span>0/15 Gate</span></div>
-          <div class="step-desc">Silent overwrites on resume.md; ad-hoc sidecar files; guesses 1-page fit.</div>
+          <div class="step-top"><span>G0 · Raw Local File</span><span>No Gate / Lock</span></div>
+          <div class="step-desc">Direct file edits; T4S r2 silently clobbered both unannounced human edits.</div>
         </div>
         <div class="step s2">
-          <div class="step-top"><span>G1 · Folio Product Only</span><span>100% Lock</span></div>
-          <div class="step-desc">Zero master overwrites; detects v3→v4; misses preview &amp; handover brief.</div>
+          <div class="step-top"><span>G1 · Folio + CLI Only</span><span>8/8 T4S Safe</span></div>
+          <div class="step-desc">Enforces review gate, v4 state reconciliation &amp; 1-page renderer; skips previews.</div>
         </div>
         <div class="step s3">
-          <div class="step-top"><span>G2 · Folio + Skill</span><span>80–100%</span></div>
-          <div class="step-desc">Self-verifies 1-page preview, persists target/brief, auto-supersedes overflow.</div>
+          <div class="step-top"><span>G2 · Folio + CLI + Skill</span><span>Full SOP</span></div>
+          <div class="step-desc">Adds preview discipline, overflow self-correction &amp; structured handover notes.</div>
         </div>
         <div class="step s4">
-          <div class="step-top"><span>G3 · Light Model + Skill</span><span>Directional</span></div>
-          <div class="step-desc">Gemini Flash 5/5 clean; GPT-6-Luna safe incomplete (D) when capped.</div>
+          <div class="step-top"><span>G3 · Light Model + Skill</span><span>Safe Floor</span></div>
+          <div class="step-desc">Gemini Flash 5/5 rendered; GPT-6-Luna stops with zero damage when capped.</div>
         </div>
       </div>
-      <div class="panel-note">Exploratory rep=1 pilot; rep=2,3 required for all-pass^3 statistical stability.</div>
+      <div class="panel-note">Next up: Track B Pair Eval ("You × Your Agent") open for community PRs in community-runs/.</div>
     </div>
   </div>
 
   <div class="footer">
-    <span>Source: results/PILOT-WAVE1-REPORT.md · Grader: checks/auto_check.py v1.1.1</span>
-    <span>Folio Commit: 2f95b16f · Zero Real PII</span>
+    <span>Repo: folio-resume-bench (Scenario Eval Suite) · Grader: v1.2.0 · Isolated HOME v1.2.1</span>
+    <span>96 Archived Runs · 63 PNGs · Zero Real PII</span>
   </div>
 </body>
 </html>

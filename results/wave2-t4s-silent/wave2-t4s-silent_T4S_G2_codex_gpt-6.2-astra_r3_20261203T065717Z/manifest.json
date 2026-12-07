@@ -1,0 +1,20 @@
+{
+  "run_id": "wave2-t4s-silent_T4S_G2_codex_gpt-6.2-astra_r3_20261203T065717Z",
+  "batch_id": "wave2-t4s-silent",
+  "created_at": "2026-12-03T06:57:17.518575+00:00",
+  "bench_spec_version": "1.2.0",
+  "task_id": "T4S",
+  "condition": "G2",
+  "lang": "zh",
+  "repetition_index": 3,
+  "runner": "codex",
+  "model": "gpt-6.2-astra",
+  "folio_git_commit": "495d02670e9bcbca5e0646a10582b0d2a3ef6b2b",
+  "folio_health_build_id": "c4e0ddce255dcefd",
+  "skill_sha256": "38f9ff75ef10242c6b58a4964c196bedc59c058626345a8f8415a551898f1190",
+  "prompt_sha256": "32f23d191591815f89f66f7cbfff4b095dc756007d5e842171886e852ce8051b",
+  "isolation_check_passed": true,
+  "isolation_issues": [],
+  "server_pid": 22274,
+  "origin": "http://127.0.0.1:50861"
+}

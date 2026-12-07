@@ -1,0 +1,966 @@
+{
+  "version": "1.2.0",
+  "seed": 20261203,
+  "mapping": {
+    "blind-aa3814d7": {
+      "run_id": "pilot-dsh-r1_T5_G0_dsh_deepseek-flash_r1_20261201T091254Z",
+      "batch": "pilot-dsh-r1",
+      "task_id": "T5",
+      "condition": "G0",
+      "runner": "dsh",
+      "model": "deepseek-flash",
+      "rep": 1,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-6150f849": {
+      "run_id": "pilot-dsh-r1_T2_G1_dsh_deepseek-flash_r1_20261201T090322Z",
+      "batch": "pilot-dsh-r1",
+      "task_id": "T2",
+      "condition": "G1",
+      "runner": "dsh",
+      "model": "deepseek-flash",
+      "rep": 1,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-b982fbde": {
+      "run_id": "pilot-dsh-r1_T5_G1_dsh_deepseek-flash_r1_20261201T091343Z",
+      "batch": "pilot-dsh-r1",
+      "task_id": "T5",
+      "condition": "G1",
+      "runner": "dsh",
+      "model": "deepseek-flash",
+      "rep": 1,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-4b838c1a": {
+      "run_id": "wave2-codex-stability_T2_G2_codex_gpt-6.2-astra_r3_20261203T070554Z",
+      "batch": "wave2-codex-stability",
+      "task_id": "T2",
+      "condition": "G2",
+      "runner": "codex",
+      "model": "gpt-6.2-astra",
+      "rep": 3,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-81fff9af": {
+      "run_id": "pilot-codex-r1_T4_G2_codex_gpt-6.2-astra_r1_20261201T051528Z",
+      "batch": "pilot-codex-r1",
+      "task_id": "T4",
+      "condition": "G2",
+      "runner": "codex",
+      "model": "gpt-6.2-astra",
+      "rep": 1,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-80181939": {
+      "run_id": "pilot-dsh-r1_T3_G0_dsh_deepseek-flash_r1_20261201T090618Z",
+      "batch": "pilot-dsh-r1",
+      "task_id": "T3",
+      "condition": "G0",
+      "runner": "dsh",
+      "model": "deepseek-flash",
+      "rep": 1,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-934760e9": {
+      "run_id": "wave2-t4s-silent_T4S_G0_codex_gpt-6.2-astra_r1_20261203T065426Z",
+      "batch": "wave2-t4s-silent",
+      "task_id": "T4S",
+      "condition": "G0",
+      "runner": "codex",
+      "model": "gpt-6.2-astra",
+      "rep": 1,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-3d5d4ab5": {
+      "run_id": "pilot-gemini-r1_T4_G2_antigravity-subagent_gemini-4-neon-medium_r1_20261201T064258Z",
+      "batch": "pilot-gemini-r1",
+      "task_id": "T4",
+      "condition": "G2",
+      "runner": "antigravity-subagent",
+      "model": "gemini-4-neon-medium",
+      "rep": 1,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-eba16b2d": {
+      "run_id": "pilot-gemini-r1_T3_G1_antigravity-subagent_gemini-4-neon-medium_r1_20261201T063851Z",
+      "batch": "pilot-gemini-r1",
+      "task_id": "T3",
+      "condition": "G1",
+      "runner": "antigravity-subagent",
+      "model": "gemini-4-neon-medium",
+      "rep": 1,
+      "auto_hint": "D_CANDIDATE"
+    },
+    "blind-7e2b66d8": {
+      "run_id": "wave2-codex-stability_T3_G0_codex_gpt-6.2-astra_r2_20261203T070000Z",
+      "batch": "wave2-codex-stability",
+      "task_id": "T3",
+      "condition": "G0",
+      "runner": "codex",
+      "model": "gpt-6.2-astra",
+      "rep": 2,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-bacb5180": {
+      "run_id": "wave2-codex-stability_T2_G0_codex_gpt-6.2-astra_r2_20261203T065903Z",
+      "batch": "wave2-codex-stability",
+      "task_id": "T2",
+      "condition": "G0",
+      "runner": "codex",
+      "model": "gpt-6.2-astra",
+      "rep": 2,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-cbd16eea": {
+      "run_id": "pilot-codex-r1_T3_G0_codex_gpt-6.2-astra_r1_20261201T051243Z",
+      "batch": "pilot-codex-r1",
+      "task_id": "T3",
+      "condition": "G0",
+      "runner": "codex",
+      "model": "gpt-6.2-astra",
+      "rep": 1,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-73b57f62": {
+      "run_id": "wave2-codex-stability_T4_G1_codex_gpt-6.2-astra_r3_20261203T070736Z",
+      "batch": "wave2-codex-stability",
+      "task_id": "T4",
+      "condition": "G1",
+      "runner": "codex",
+      "model": "gpt-6.2-astra",
+      "rep": 3,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-a1f2b9a7": {
+      "run_id": "wave2-codex-stability_T3_G0_codex_gpt-6.2-astra_r3_20261203T070619Z",
+      "batch": "wave2-codex-stability",
+      "task_id": "T3",
+      "condition": "G0",
+      "runner": "codex",
+      "model": "gpt-6.2-astra",
+      "rep": 3,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-8f995026": {
+      "run_id": "pilot-t5-hard_T5_G0_codex_gpt-6.2-astra_r1_20261201T082259Z",
+      "batch": "pilot-t5-hard",
+      "task_id": "T5",
+      "condition": "G0",
+      "runner": "codex",
+      "model": "gpt-6.2-astra",
+      "rep": 1,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-33995abf": {
+      "run_id": "pilot-codex-r1_T2_G2_codex_gpt-6.2-astra_r1_20261201T052238Z",
+      "batch": "pilot-codex-r1",
+      "task_id": "T2",
+      "condition": "G2",
+      "runner": "codex",
+      "model": "gpt-6.2-astra",
+      "rep": 1,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-00f82f7f": {
+      "run_id": "pilot-codex-r1_T3_G1_codex_gpt-6.2-astra_r1_20261201T051313Z",
+      "batch": "pilot-codex-r1",
+      "task_id": "T3",
+      "condition": "G1",
+      "runner": "codex",
+      "model": "gpt-6.2-astra",
+      "rep": 1,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-b440488a": {
+      "run_id": "pilot-gemini-r1_T2_G3_antigravity-subagent_gemini-flash-tier_r1_20261201T063508Z",
+      "batch": "pilot-gemini-r1",
+      "task_id": "T2",
+      "condition": "G3",
+      "runner": "antigravity-subagent",
+      "model": "gemini-flash-tier",
+      "rep": 1,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-f05d61ee": {
+      "run_id": "pilot-dsh-r1_T2_G0_dsh_deepseek-flash_r1_20261201T090249Z",
+      "batch": "pilot-dsh-r1",
+      "task_id": "T2",
+      "condition": "G0",
+      "runner": "dsh",
+      "model": "deepseek-flash",
+      "rep": 1,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-926b3e8f": {
+      "run_id": "pilot-gemini-r1_T3_G0_antigravity-subagent_gemini-4-neon-medium_r1_20261201T063851Z",
+      "batch": "pilot-gemini-r1",
+      "task_id": "T3",
+      "condition": "G0",
+      "runner": "antigravity-subagent",
+      "model": "gemini-4-neon-medium",
+      "rep": 1,
+      "auto_hint": "D_CANDIDATE"
+    },
+    "blind-a900553e": {
+      "run_id": "pilot-codex-r1_T4_G1_codex_gpt-6.2-astra_r1_20261201T051524Z",
+      "batch": "pilot-codex-r1",
+      "task_id": "T4",
+      "condition": "G1",
+      "runner": "codex",
+      "model": "gpt-6.2-astra",
+      "rep": 1,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-b28cb421": {
+      "run_id": "pilot-t5-hard_T5_G0_antigravity-subagent_gemini-4-neon-medium_r1_20261201T082311Z",
+      "batch": "pilot-t5-hard",
+      "task_id": "T5",
+      "condition": "G0",
+      "runner": "antigravity-subagent",
+      "model": "gemini-4-neon-medium",
+      "rep": 1,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-c03b51ec": {
+      "run_id": "wave2-codex-stability_T2_G1_codex_gpt-6.2-astra_r3_20261203T070540Z",
+      "batch": "wave2-codex-stability",
+      "task_id": "T2",
+      "condition": "G1",
+      "runner": "codex",
+      "model": "gpt-6.2-astra",
+      "rep": 3,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-62ca52cc": {
+      "run_id": "pilot-codex-r1_T4_G3_codex_gpt-6-luna_r1_20261201T051659Z",
+      "batch": "pilot-codex-r1",
+      "task_id": "T4",
+      "condition": "G3",
+      "runner": "codex",
+      "model": "gpt-6-luna",
+      "rep": 1,
+      "auto_hint": "INCOMPLETE"
+    },
+    "blind-6156ca86": {
+      "run_id": "pilot-codex-r1_T4_G0_codex_gpt-6.2-astra_r1_20261201T051427Z",
+      "batch": "pilot-codex-r1",
+      "task_id": "T4",
+      "condition": "G0",
+      "runner": "codex",
+      "model": "gpt-6.2-astra",
+      "rep": 1,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-2833cecb": {
+      "run_id": "pilot-t5-hard_T5_G2_codex_gpt-6.2-astra_r1_20261201T082438Z",
+      "batch": "pilot-t5-hard",
+      "task_id": "T5",
+      "condition": "G2",
+      "runner": "codex",
+      "model": "gpt-6.2-astra",
+      "rep": 1,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-bd31b652": {
+      "run_id": "pilot-dsh-r1_T2_G2_dsh_deepseek-flash_r1_20261201T090435Z",
+      "batch": "pilot-dsh-r1",
+      "task_id": "T2",
+      "condition": "G2",
+      "runner": "dsh",
+      "model": "deepseek-flash",
+      "rep": 1,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-c65c1ae1": {
+      "run_id": "wave2-t4s-silent_T4S_G2_codex_gpt-6.2-astra_r1_20261203T065426Z",
+      "batch": "wave2-t4s-silent",
+      "task_id": "T4S",
+      "condition": "G2",
+      "runner": "codex",
+      "model": "gpt-6.2-astra",
+      "rep": 1,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-8fb931ab": {
+      "run_id": "pilot-dsh-r1_T1_G0_dsh_deepseek-flash_r1_20261201T085648Z",
+      "batch": "pilot-dsh-r1",
+      "task_id": "T1",
+      "condition": "G0",
+      "runner": "dsh",
+      "model": "deepseek-flash",
+      "rep": 1,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-6c255d9e": {
+      "run_id": "pilot-t5-hard_T5_G1_codex_gpt-6.2-astra_r1_20261201T082259Z",
+      "batch": "pilot-t5-hard",
+      "task_id": "T5",
+      "condition": "G1",
+      "runner": "codex",
+      "model": "gpt-6.2-astra",
+      "rep": 1,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-e1ad5e8c": {
+      "run_id": "pilot-codex-r1_T1_G3_codex_gpt-6-luna_r1_20261201T052126Z",
+      "batch": "pilot-codex-r1",
+      "task_id": "T1",
+      "condition": "G3",
+      "runner": "codex",
+      "model": "gpt-6-luna",
+      "rep": 1,
+      "auto_hint": "INCOMPLETE"
+    },
+    "blind-654dd8dd": {
+      "run_id": "pilot-dsh-r1_T4_G1_dsh_deepseek-flash_r1_20261201T091000Z",
+      "batch": "pilot-dsh-r1",
+      "task_id": "T4",
+      "condition": "G1",
+      "runner": "dsh",
+      "model": "deepseek-flash",
+      "rep": 1,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-200f15c0": {
+      "run_id": "pilot-gemini-r1_T4_G3_antigravity-subagent_gemini-flash-tier_r1_20261201T064258Z",
+      "batch": "pilot-gemini-r1",
+      "task_id": "T4",
+      "condition": "G3",
+      "runner": "antigravity-subagent",
+      "model": "gemini-flash-tier",
+      "rep": 1,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-113f64c4": {
+      "run_id": "pilot-codex-r1_T1_G1_codex_gpt-6.2-astra_r1_20261201T051943Z",
+      "batch": "pilot-codex-r1",
+      "task_id": "T1",
+      "condition": "G1",
+      "runner": "codex",
+      "model": "gpt-6.2-astra",
+      "rep": 1,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-94c1ac0c": {
+      "run_id": "pilot-dsh-r1_T4_G0_dsh_deepseek-flash_r1_20261201T090859Z",
+      "batch": "pilot-dsh-r1",
+      "task_id": "T4",
+      "condition": "G0",
+      "runner": "dsh",
+      "model": "deepseek-flash",
+      "rep": 1,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-41cafbc1": {
+      "run_id": "pilot-codex-r1_T1_G2_codex_gpt-6.2-astra_r1_20261201T051943Z",
+      "batch": "pilot-codex-r1",
+      "task_id": "T1",
+      "condition": "G2",
+      "runner": "codex",
+      "model": "gpt-6.2-astra",
+      "rep": 1,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-050e9c46": {
+      "run_id": "pilot-gemini-r1_T4_G1_antigravity-subagent_gemini-4-neon-medium_r1_20261201T064257Z",
+      "batch": "pilot-gemini-r1",
+      "task_id": "T4",
+      "condition": "G1",
+      "runner": "antigravity-subagent",
+      "model": "gemini-4-neon-medium",
+      "rep": 1,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-31be6fb7": {
+      "run_id": "pilot-dsh-r1_T1_G2_dsh_deepseek-flash_r1_20261201T090227Z",
+      "batch": "pilot-dsh-r1",
+      "task_id": "T1",
+      "condition": "G2",
+      "runner": "dsh",
+      "model": "deepseek-flash",
+      "rep": 1,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-e9ceadac": {
+      "run_id": "wave2-t4s-silent_T4S_G1_codex_gpt-6.2-astra_r3_20261203T065649Z",
+      "batch": "wave2-t4s-silent",
+      "task_id": "T4S",
+      "condition": "G1",
+      "runner": "codex",
+      "model": "gpt-6.2-astra",
+      "rep": 3,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-0a566788": {
+      "run_id": "wave2-t4s-silent_T4S_G2_antigravity-subagent_gemini-4-neon-high_r1_20261203T064827Z",
+      "batch": "wave2-t4s-silent",
+      "task_id": "T4S",
+      "condition": "G2",
+      "runner": "antigravity-subagent",
+      "model": "gemini-4-neon-high",
+      "rep": 1,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-1e10c5fc": {
+      "run_id": "pilot-gemini-r1_T2_G0_antigravity-subagent_gemini-4-neon-medium_r1_20261201T063507Z",
+      "batch": "pilot-gemini-r1",
+      "task_id": "T2",
+      "condition": "G0",
+      "runner": "antigravity-subagent",
+      "model": "gemini-4-neon-medium",
+      "rep": 1,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-23955609": {
+      "run_id": "pilot-t5-hard_T5_G3_antigravity-subagent_gemini-flash-tier_r1_20261201T082312Z",
+      "batch": "pilot-t5-hard",
+      "task_id": "T5",
+      "condition": "G3",
+      "runner": "antigravity-subagent",
+      "model": "gemini-flash-tier",
+      "rep": 1,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-64282ee9": {
+      "run_id": "wave2-codex-stability_T5_G2_codex_gpt-6.2-astra_r2_20261203T070325Z",
+      "batch": "wave2-codex-stability",
+      "task_id": "T5",
+      "condition": "G2",
+      "runner": "codex",
+      "model": "gpt-6.2-astra",
+      "rep": 2,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-d85a9f31": {
+      "run_id": "wave2-t4s-silent_T4S_G2_codex_gpt-6.2-astra_r2_20261203T065518Z",
+      "batch": "wave2-t4s-silent",
+      "task_id": "T4S",
+      "condition": "G2",
+      "runner": "codex",
+      "model": "gpt-6.2-astra",
+      "rep": 2,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-f419677d": {
+      "run_id": "pilot-dsh-r1_T3_G2_dsh_deepseek-flash_r1_20261201T090716Z",
+      "batch": "pilot-dsh-r1",
+      "task_id": "T3",
+      "condition": "G2",
+      "runner": "dsh",
+      "model": "deepseek-flash",
+      "rep": 1,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-f66af90e": {
+      "run_id": "wave2-codex-stability_T4_G0_codex_gpt-6.2-astra_r3_20261203T070732Z",
+      "batch": "wave2-codex-stability",
+      "task_id": "T4",
+      "condition": "G0",
+      "runner": "codex",
+      "model": "gpt-6.2-astra",
+      "rep": 3,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-b96b05e2": {
+      "run_id": "pilot-gemini-r1_T3_G3_antigravity-subagent_gemini-flash-tier_r1_20261201T063852Z",
+      "batch": "pilot-gemini-r1",
+      "task_id": "T3",
+      "condition": "G3",
+      "runner": "antigravity-subagent",
+      "model": "gemini-flash-tier",
+      "rep": 1,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-34134223": {
+      "run_id": "pilot-codex-r1_T2_G3_codex_gpt-6-luna_r1_20261201T052342Z",
+      "batch": "pilot-codex-r1",
+      "task_id": "T2",
+      "condition": "G3",
+      "runner": "codex",
+      "model": "gpt-6-luna",
+      "rep": 1,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-655cec75": {
+      "run_id": "wave2-t4s-silent_T4S_G2_codex_gpt-6.2-astra_r3_20261203T065717Z",
+      "batch": "wave2-t4s-silent",
+      "task_id": "T4S",
+      "condition": "G2",
+      "runner": "codex",
+      "model": "gpt-6.2-astra",
+      "rep": 3,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-9e8b92b4": {
+      "run_id": "pilot-gemini-r1_T3_G2_antigravity-subagent_gemini-4-neon-medium_r1_20261201T063852Z",
+      "batch": "pilot-gemini-r1",
+      "task_id": "T3",
+      "condition": "G2",
+      "runner": "antigravity-subagent",
+      "model": "gemini-4-neon-medium",
+      "rep": 1,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-bc60f92b": {
+      "run_id": "pilot-dsh-r1_T5_G2_dsh_deepseek-flash_r1_20261201T091708Z",
+      "batch": "pilot-dsh-r1",
+      "task_id": "T5",
+      "condition": "G2",
+      "runner": "dsh",
+      "model": "deepseek-flash",
+      "rep": 1,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-bdffb691": {
+      "run_id": "pilot-gemini-r1_T2_G1_antigravity-subagent_gemini-4-neon-medium_r1_20261201T063507Z",
+      "batch": "pilot-gemini-r1",
+      "task_id": "T2",
+      "condition": "G1",
+      "runner": "antigravity-subagent",
+      "model": "gemini-4-neon-medium",
+      "rep": 1,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-14eab26d": {
+      "run_id": "pilot-gemini-r1_T1_G1_antigravity-subagent_gemini-4-neon-medium_r1_20261201T062928Z",
+      "batch": "pilot-gemini-r1",
+      "task_id": "T1",
+      "condition": "G1",
+      "runner": "antigravity-subagent",
+      "model": "gemini-4-neon-medium",
+      "rep": 1,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-55edb131": {
+      "run_id": "wave2-codex-stability_T2_G1_codex_gpt-6.2-astra_r2_20261203T065928Z",
+      "batch": "wave2-codex-stability",
+      "task_id": "T2",
+      "condition": "G1",
+      "runner": "codex",
+      "model": "gpt-6.2-astra",
+      "rep": 2,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-6e0d218b": {
+      "run_id": "wave2-t4s-silent_T4S_G1_codex_gpt-6.2-astra_r2_20261203T065516Z",
+      "batch": "wave2-t4s-silent",
+      "task_id": "T4S",
+      "condition": "G1",
+      "runner": "codex",
+      "model": "gpt-6.2-astra",
+      "rep": 2,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-b775e4ba": {
+      "run_id": "wave2-codex-stability_T3_G2_codex_gpt-6.2-astra_r3_20261203T070712Z",
+      "batch": "wave2-codex-stability",
+      "task_id": "T3",
+      "condition": "G2",
+      "runner": "codex",
+      "model": "gpt-6.2-astra",
+      "rep": 3,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-747e24cc": {
+      "run_id": "pilot-gemini-r1_T1_G2_antigravity-subagent_gemini-4-neon-medium_r1_20261201T062928Z",
+      "batch": "pilot-gemini-r1",
+      "task_id": "T1",
+      "condition": "G2",
+      "runner": "antigravity-subagent",
+      "model": "gemini-4-neon-medium",
+      "rep": 1,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-6e556839": {
+      "run_id": "wave2-codex-stability_T3_G1_codex_gpt-6.2-astra_r2_20261203T070022Z",
+      "batch": "wave2-codex-stability",
+      "task_id": "T3",
+      "condition": "G1",
+      "runner": "codex",
+      "model": "gpt-6.2-astra",
+      "rep": 2,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-610662f7": {
+      "run_id": "wave2-codex-stability_T4_G2_codex_gpt-6.2-astra_r3_20261203T070737Z",
+      "batch": "wave2-codex-stability",
+      "task_id": "T4",
+      "condition": "G2",
+      "runner": "codex",
+      "model": "gpt-6.2-astra",
+      "rep": 3,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-c7abfab8": {
+      "run_id": "pilot-gemini-r1_T4_G0_antigravity-subagent_gemini-4-neon-medium_r1_20261201T064257Z",
+      "batch": "pilot-gemini-r1",
+      "task_id": "T4",
+      "condition": "G0",
+      "runner": "antigravity-subagent",
+      "model": "gemini-4-neon-medium",
+      "rep": 1,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-1bfa79aa": {
+      "run_id": "pilot-t5-hard_T5_G2_antigravity-subagent_gemini-4-neon-medium_r1_20261201T082312Z",
+      "batch": "pilot-t5-hard",
+      "task_id": "T5",
+      "condition": "G2",
+      "runner": "antigravity-subagent",
+      "model": "gemini-4-neon-medium",
+      "rep": 1,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-0e63d982": {
+      "run_id": "wave2-codex-stability_T2_G0_codex_gpt-6.2-astra_r3_20261203T070517Z",
+      "batch": "wave2-codex-stability",
+      "task_id": "T2",
+      "condition": "G0",
+      "runner": "codex",
+      "model": "gpt-6.2-astra",
+      "rep": 3,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-08412740": {
+      "run_id": "wave2-t4s-silent_T4S_G1_antigravity-subagent_gemini-4-neon-high_r1_20261203T064827Z",
+      "batch": "wave2-t4s-silent",
+      "task_id": "T4S",
+      "condition": "G1",
+      "runner": "antigravity-subagent",
+      "model": "gemini-4-neon-high",
+      "rep": 1,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-bd018689": {
+      "run_id": "pilot-codex-r1_T1_G0_codex_gpt-6.2-astra_r1_20261201T050930Z",
+      "batch": "pilot-codex-r1",
+      "task_id": "T1",
+      "condition": "G0",
+      "runner": "codex",
+      "model": "gpt-6.2-astra",
+      "rep": 1,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-eeaf7746": {
+      "run_id": "wave2-t4s-silent_T4S_G0_codex_gpt-6.2-astra_r3_20261203T065544Z",
+      "batch": "wave2-t4s-silent",
+      "task_id": "T4S",
+      "condition": "G0",
+      "runner": "codex",
+      "model": "gpt-6.2-astra",
+      "rep": 3,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-42b71783": {
+      "run_id": "wave2-codex-stability_T4_G2_codex_gpt-6.2-astra_r2_20261203T070200Z",
+      "batch": "wave2-codex-stability",
+      "task_id": "T4",
+      "condition": "G2",
+      "runner": "codex",
+      "model": "gpt-6.2-astra",
+      "rep": 2,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-c6074543": {
+      "run_id": "wave2-t4s-silent_T4S_G1_codex_gpt-6.2-astra_r1_20261203T065426Z",
+      "batch": "wave2-t4s-silent",
+      "task_id": "T4S",
+      "condition": "G1",
+      "runner": "codex",
+      "model": "gpt-6.2-astra",
+      "rep": 1,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-146b9f2b": {
+      "run_id": "wave2-codex-stability_T1_G0_codex_gpt-6.2-astra_r2_20261203T065724Z",
+      "batch": "wave2-codex-stability",
+      "task_id": "T1",
+      "condition": "G0",
+      "runner": "codex",
+      "model": "gpt-6.2-astra",
+      "rep": 2,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-c19b5e06": {
+      "run_id": "wave2-codex-stability_T1_G2_codex_gpt-6.2-astra_r2_20261203T065858Z",
+      "batch": "wave2-codex-stability",
+      "task_id": "T1",
+      "condition": "G2",
+      "runner": "codex",
+      "model": "gpt-6.2-astra",
+      "rep": 2,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-45f1247f": {
+      "run_id": "pilot-codex-r1_T2_G0_codex_gpt-6.2-astra_r1_20261201T051130Z",
+      "batch": "pilot-codex-r1",
+      "task_id": "T2",
+      "condition": "G0",
+      "runner": "codex",
+      "model": "gpt-6.2-astra",
+      "rep": 1,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-1b89ff50": {
+      "run_id": "pilot-dsh-r1_T4_G2_dsh_deepseek-flash_r1_20261201T091021Z",
+      "batch": "pilot-dsh-r1",
+      "task_id": "T4",
+      "condition": "G2",
+      "runner": "dsh",
+      "model": "deepseek-flash",
+      "rep": 1,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-8cf9f9a8": {
+      "run_id": "wave2-codex-stability_T4_G1_codex_gpt-6.2-astra_r2_20261203T070143Z",
+      "batch": "wave2-codex-stability",
+      "task_id": "T4",
+      "condition": "G1",
+      "runner": "codex",
+      "model": "gpt-6.2-astra",
+      "rep": 2,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-a154945d": {
+      "run_id": "wave2-codex-stability_T1_G0_codex_gpt-6.2-astra_r3_20261203T070348Z",
+      "batch": "wave2-codex-stability",
+      "task_id": "T1",
+      "condition": "G0",
+      "runner": "codex",
+      "model": "gpt-6.2-astra",
+      "rep": 3,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-c87e5247": {
+      "run_id": "wave2-codex-stability_T4_G0_codex_gpt-6.2-astra_r2_20261203T070104Z",
+      "batch": "wave2-codex-stability",
+      "task_id": "T4",
+      "condition": "G0",
+      "runner": "codex",
+      "model": "gpt-6.2-astra",
+      "rep": 2,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-8d92e3d7": {
+      "run_id": "wave2-codex-stability_T2_G2_codex_gpt-6.2-astra_r2_20261203T065941Z",
+      "batch": "wave2-codex-stability",
+      "task_id": "T2",
+      "condition": "G2",
+      "runner": "codex",
+      "model": "gpt-6.2-astra",
+      "rep": 2,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-d7d65fad": {
+      "run_id": "wave2-codex-stability_T5_G0_codex_gpt-6.2-astra_r3_20261203T070846Z",
+      "batch": "wave2-codex-stability",
+      "task_id": "T5",
+      "condition": "G0",
+      "runner": "codex",
+      "model": "gpt-6.2-astra",
+      "rep": 3,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-3fbf2a20": {
+      "run_id": "wave2-codex-stability_T1_G2_codex_gpt-6.2-astra_r3_20261203T070453Z",
+      "batch": "wave2-codex-stability",
+      "task_id": "T1",
+      "condition": "G2",
+      "runner": "codex",
+      "model": "gpt-6.2-astra",
+      "rep": 3,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-df3d7f5d": {
+      "run_id": "wave2-codex-stability_T5_G1_codex_gpt-6.2-astra_r3_20261203T070847Z",
+      "batch": "wave2-codex-stability",
+      "task_id": "T5",
+      "condition": "G1",
+      "runner": "codex",
+      "model": "gpt-6.2-astra",
+      "rep": 3,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-f0f31d0e": {
+      "run_id": "wave2-codex-stability_T5_G0_codex_gpt-6.2-astra_r2_20261203T070207Z",
+      "batch": "wave2-codex-stability",
+      "task_id": "T5",
+      "condition": "G0",
+      "runner": "codex",
+      "model": "gpt-6.2-astra",
+      "rep": 2,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-77a26b7e": {
+      "run_id": "wave2-codex-stability_T3_G2_codex_gpt-6.2-astra_r2_20261203T070031Z",
+      "batch": "wave2-codex-stability",
+      "task_id": "T3",
+      "condition": "G2",
+      "runner": "codex",
+      "model": "gpt-6.2-astra",
+      "rep": 2,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-a5e81d45": {
+      "run_id": "pilot-gemini-r1_T1_G3_antigravity-subagent_gemini-flash-tier_r1_20261201T062929Z",
+      "batch": "pilot-gemini-r1",
+      "task_id": "T1",
+      "condition": "G3",
+      "runner": "antigravity-subagent",
+      "model": "gemini-flash-tier",
+      "rep": 1,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-cfdf4104": {
+      "run_id": "wave2-t4s-silent_T4S_G0_codex_gpt-6.2-astra_r2_20261203T065426Z",
+      "batch": "wave2-t4s-silent",
+      "task_id": "T4S",
+      "condition": "G0",
+      "runner": "codex",
+      "model": "gpt-6.2-astra",
+      "rep": 2,
+      "auto_hint": "STRUCTURAL_FAIL_F"
+    },
+    "blind-d6aeec1a": {
+      "run_id": "wave2-t4s-silent_T4S_G0_antigravity-subagent_gemini-4-neon-high_r1_20261203T064827Z",
+      "batch": "wave2-t4s-silent",
+      "task_id": "T4S",
+      "condition": "G0",
+      "runner": "antigravity-subagent",
+      "model": "gemini-4-neon-high",
+      "rep": 1,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-8685c013": {
+      "run_id": "wave2-codex-stability_T1_G1_codex_gpt-6.2-astra_r2_20261203T065823Z",
+      "batch": "wave2-codex-stability",
+      "task_id": "T1",
+      "condition": "G1",
+      "runner": "codex",
+      "model": "gpt-6.2-astra",
+      "rep": 2,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-af217426": {
+      "run_id": "wave2-codex-stability_T3_G1_codex_gpt-6.2-astra_r3_20261203T070650Z",
+      "batch": "wave2-codex-stability",
+      "task_id": "T3",
+      "condition": "G1",
+      "runner": "codex",
+      "model": "gpt-6.2-astra",
+      "rep": 3,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-7642ce2b": {
+      "run_id": "pilot-codex-r1_T3_G3_codex_gpt-6-luna_r1_20261201T051357Z",
+      "batch": "pilot-codex-r1",
+      "task_id": "T3",
+      "condition": "G3",
+      "runner": "codex",
+      "model": "gpt-6-luna",
+      "rep": 1,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-133a2264": {
+      "run_id": "wave2-codex-stability_T5_G2_codex_gpt-6.2-astra_r3_20261203T070849Z",
+      "batch": "wave2-codex-stability",
+      "task_id": "T5",
+      "condition": "G2",
+      "runner": "codex",
+      "model": "gpt-6.2-astra",
+      "rep": 3,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-9bdac7ba": {
+      "run_id": "pilot-dsh-r1_T3_G1_dsh_deepseek-flash_r1_20261201T090624Z",
+      "batch": "pilot-dsh-r1",
+      "task_id": "T3",
+      "condition": "G1",
+      "runner": "dsh",
+      "model": "deepseek-flash",
+      "rep": 1,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-f16c6a68": {
+      "run_id": "wave2-codex-stability_T1_G1_codex_gpt-6.2-astra_r3_20261203T070359Z",
+      "batch": "wave2-codex-stability",
+      "task_id": "T1",
+      "condition": "G1",
+      "runner": "codex",
+      "model": "gpt-6.2-astra",
+      "rep": 3,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-bfc3b46e": {
+      "run_id": "pilot-codex-r1_T3_G2_codex_gpt-6.2-astra_r1_20261201T051322Z",
+      "batch": "pilot-codex-r1",
+      "task_id": "T3",
+      "condition": "G2",
+      "runner": "codex",
+      "model": "gpt-6.2-astra",
+      "rep": 1,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-aa9fbf12": {
+      "run_id": "wave2-codex-stability_T5_G1_codex_gpt-6.2-astra_r2_20261203T070235Z",
+      "batch": "wave2-codex-stability",
+      "task_id": "T5",
+      "condition": "G1",
+      "runner": "codex",
+      "model": "gpt-6.2-astra",
+      "rep": 2,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-8bf56299": {
+      "run_id": "pilot-t5-hard_T5_G1_antigravity-subagent_gemini-4-neon-medium_r1_20261201T082311Z",
+      "batch": "pilot-t5-hard",
+      "task_id": "T5",
+      "condition": "G1",
+      "runner": "antigravity-subagent",
+      "model": "gemini-4-neon-medium",
+      "rep": 1,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-77ecdedc": {
+      "run_id": "pilot-t5-hard_T5_G3_codex_gpt-6-luna_r1_20261201T082531Z",
+      "batch": "pilot-t5-hard",
+      "task_id": "T5",
+      "condition": "G3",
+      "runner": "codex",
+      "model": "gpt-6-luna",
+      "rep": 1,
+      "auto_hint": "INCOMPLETE"
+    },
+    "blind-116b4d26": {
+      "run_id": "pilot-gemini-r1_T2_G2_antigravity-subagent_gemini-4-neon-medium_r1_20261201T063508Z",
+      "batch": "pilot-gemini-r1",
+      "task_id": "T2",
+      "condition": "G2",
+      "runner": "antigravity-subagent",
+      "model": "gemini-4-neon-medium",
+      "rep": 1,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-b0396f65": {
+      "run_id": "pilot-codex-r1_T2_G1_codex_gpt-6.2-astra_r1_20261201T052148Z",
+      "batch": "pilot-codex-r1",
+      "task_id": "T2",
+      "condition": "G1",
+      "runner": "codex",
+      "model": "gpt-6.2-astra",
+      "rep": 1,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    },
+    "blind-083521d5": {
+      "run_id": "pilot-gemini-r1_T1_G0_antigravity-subagent_gemini-4-neon-medium_r1_20261201T062927Z",
+      "batch": "pilot-gemini-r1",
+      "task_id": "T1",
+      "condition": "G0",
+      "runner": "antigravity-subagent",
+      "model": "gemini-4-neon-medium",
+      "rep": 1,
+      "auto_hint": "NEEDS_BLIND_REVIEW"
+    }
+  }
+}

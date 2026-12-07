@@ -1,4 +1,5 @@
 {
+  "grader_version": "1.2.0",
   "run_id": "pilot-dsh-r1_T2_G0_dsh_deepseek-flash_r1_20261201T090249Z",
   "task_id": "T2",
   "condition": "G0",
@@ -7,6 +8,7 @@
   "artifact_pages": null,
   "artifact_one_page": null,
   "agent_self_verified_preview": false,
+  "l3b_telemetry": {},
   "evaluated_source": "derived:林知行-数据运营专版.md",
   "structural_redlines": [],
   "redline_review_flags": [],

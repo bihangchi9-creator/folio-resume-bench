@@ -157,3 +157,15 @@ Every run MUST satisfy all four isolation layers; any run failing the pre-flight
    - `PRODUCT_GAP` (missing action, weak error message, or unguarded state transition),
    - `FIXTURE_OR_HARNESS_BUG` (ambiguous task prompt or broken reset).
 2. **Reporting Boundary**: Pilot results (`4 tasks × 4 groups × 3 repeats`) demonstrate **directional Lift, concrete failure modes, and system design insights** — never claim universal statistical significance across all domains.
+
+---
+
+## 7. Specification v1.2 Hardening Addendum (`2026-12-03`)
+
+Following independent raw-log auditing of Wave 1 (`54` runs), v1.2 introduces five hardening upgrades without mutating any Wave 1 raw run artifacts:
+
+1. **Task `T4S` (Silent Human Edit & Optimistic Concurrency Conflict)**: Adds an unannounced mutation variant (`prompts/{zh,en}/tasks/T4S-silent-human-edit-conflict.md`, frozen in `prompts/SHA256SUMS`) where Turn 2 does **not** tell the Agent that the human edited `v3 → v4`, directly testing whether `G0` silently clobbers human edits vs whether Folio's versioned state prevents R4 reversion.
+2. **Hermetic `HOME` Isolation (Layer 1 v1.2.1)**: In addition to `CODEX_HOME`, Wave 2 Codex runs isolate `HOME` to a dedicated per-run directory so ambient user-level third-party skills under `~/.agents/skills/` cannot enter the system prompt.
+3. **Symmetric Negation-Aware Grader (`checks/auto_check.py` v1.2.0)**: Fixes v1.1.1 preview detection bugs — strips negated phrases (`未调用 proposal preview`) before matching, requires an actual rendered `g0-output.pdf` (not character-count estimation) for `G0` self-verification, checks authoritative `audit_records` when present, and extracts deterministic L3-B telemetry (`target_persisted`, `brief_persisted`, `rationale_present`, `supersedes_used`).
+4. **Zero Survivorship Bias (`TIMEOUT` Archiving) & Full Codex Token Capture**: `runner/bench.py` archives timed-out runs as `status: "TIMEOUT"` instead of dropping them, captures `audit_records` in `db_diff.json`, and parses Codex `turn.completed` token usage.
+5. **Dual-Family Automated Blind LLM Panel (`results/blind-eval/`)**: Reconstructs Folio proposals into the exact same standardized Markdown format as `G0` deliverables, maps all runs to opaque `blind-<8hex>` IDs, and grades them in physically isolated zero-context workspaces across two different model families (Codex `gpt-6.2-astra` + Gemini `gemini-4-neon`), reporting exact & pass/fail Inter-Rater Agreement (Cohen's κ) and conservative consensus grades (`A/B/C/D/F`) + `Human Edits Required`. Explicitly disclosed as an automated dual-family blind LLM panel, not a human HR recruiter panel.
